@@ -1089,6 +1089,7 @@
 - [BracePaste](https://github.com/vishalnarkhede/BracePaste) <img align="bottom" height="13" src="https://badgen.net/github/stars/vishalnarkhede/BracePaste?style=flat&label=" /> - 双击 ⌘C 即可格式化剪贴板中的 JSON 和 SQL。
 - [CaffeinateCat](https://github.com/PremPoddar/CaffeinateCat) <img align="bottom" height="13" src="https://badgen.net/github/stars/PremPoddar/CaffeinateCat?style=flat&label=" /> - 菜单栏防休眠工具，即使合盖且未接电源也能保持电脑运行。
 - [Caffeinator](https://github.com/Pranav435/caffeinator) <img align="bottom" height="13" src="https://badgen.net/github/stars/Pranav435/caffeinator?style=flat&label=" /> - 菜单栏工具，可防止 Mac 休眠并定时睡眠、重启或关机。
+- [CapyBar](https://github.com/stepn1k/CapyBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/stepn1k/CapyBar?style=flat&label=" /> - 菜单栏图标管理工具，可隐藏和整理图标，方便快速访问。
 - [ChargeWatching](https://github.com/TY-teo/ChargeWatching) <img align="bottom" height="13" src="https://badgen.net/github/stars/TY-teo/ChargeWatching?style=flat&label=" /> - 菜单栏充电监控工具，实时显示充电功率并支持电池充电上限，达到阈值后改为电源直供。
 - [ClamDown](https://github.com/delef/ClamDown) <img align="bottom" height="13" src="https://badgen.net/github/stars/delef/ClamDown?style=flat&label=" /> - 让合上盖子的 MacBook 继续运行编程代理：按 CPU 温度调节风扇、锁定屏幕，并在电量过低或温度过高之前让 Mac 进入睡眠。
 - [Clip](https://github.com/corvid-agent/Clip) <img align="bottom" height="13" src="https://badgen.net/github/stars/corvid-agent/Clip?style=flat&label=" /> - 轻量级剪贴板历史管理器，驻留在菜单栏中。
