@@ -656,6 +656,7 @@
 - [Switzy](https://github.com/yefga/Switzy) <img align="bottom" height="13" src="https://badgen.net/github/stars/yefga/Switzy?style=flat&label=" /> - 用于切换 Git 身份、邮箱和 SSH 密钥的管理工具。
 - [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/Stmol/ssh-keys-manager-macos-app?style=flat&label=" /> - 集中浏览、复制、生成和整理 SSH 密钥及 SSH 配置条目的工具。
 - [SSH Tunnel Manager](https://github.com/0fuz/ssh-tunnel-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/0fuz/ssh-tunnel-manager?style=flat&label=" /> - 用于管理 SSH 端口转发（本地转发、远程转发、SOCKS 代理、跳板机）的菜单栏应用，连接中断时可自动重连。
+- [PortPup](https://github.com/xiaokaRepo/PortPup) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiaokaRepo/PortPup?style=flat&label=" /> - 极致轻量的纯原生 AppKit 菜单栏端口管理工具（看门狗，仅 ~650 KB），深度识别监听进程并安全关闭端口。
 
 ### Web 开发
 

@@ -658,6 +658,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Switzy](https://github.com/yefga/Switzy) <img align="bottom" height="13" src="https://badgen.net/github/stars/yefga/Switzy?style=flat&label=" /> - Profiller, e-postalar ve SSH anahtarları arasında geçiş yapmak için Git kimlik yöneticisi.
 - [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/Stmol/ssh-keys-manager-macos-app?style=flat&label=" /> - SSH anahtarlarına ve SSH yapılandırma girişlerine tek yerden göz atın, kopyalayın, oluşturun ve düzenleyin.
 - [SSH Tunnel Manager](https://github.com/0fuz/ssh-tunnel-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/0fuz/ssh-tunnel-manager?style=flat&label=" /> - Bağlantı koptuğunda otomatik yeniden bağlanan, SSH port yönlendirmelerini (yerel, uzak, SOCKS, atlama sunucusu) yönetmeye yönelik menü çubuğu uygulaması.
+- [PortPup](https://github.com/xiaokaRepo/PortPup) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiaokaRepo/PortPup?style=flat&label=" /> - Dinleyen süreçleri derinlemesine inceleyen ve güvenli bir şekilde durduran ultra hafif (~650 KB) yerel AppKit menü çubuğu port yöneticisi.
 
 ### Web Geliştirme
 

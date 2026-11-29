@@ -658,6 +658,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Switzy](https://github.com/yefga/Switzy) <img align="bottom" height="13" src="https://badgen.net/github/stars/yefga/Switzy?style=flat&label=" /> - Git identity manager for switching profiles, emails, and SSH keys.
 - [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/Stmol/ssh-keys-manager-macos-app?style=flat&label=" /> - Browse, copy, generate, and organize SSH keys and SSH config entries in one place.
 - [SSH Tunnel Manager](https://github.com/0fuz/ssh-tunnel-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/0fuz/ssh-tunnel-manager?style=flat&label=" /> - Menu bar app for managing SSH port forwards (local, remote, SOCKS, jump host) that auto-reconnects when the connection drops.
+- [PortPup](https://github.com/xiaokaRepo/PortPup) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiaokaRepo/PortPup?style=flat&label=" /> - Ultra-lightweight (~650 KB) native AppKit menu bar port manager that inspects listening processes and stops them gracefully.
 
 ### Web Development
 
