@@ -1263,6 +1263,7 @@
 - [GravityNotch](https://github.com/adrielakak/GravityNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/adrielakak/GravityNotch?style=flat&label=" /> - 将刘海变成灵动岛，提供系统 HUD、带同步歌词的锁屏播放器、AirPods 电量、剪贴板历史、屏幕 OCR 以及 Claude Code 智能体状态追踪。
 - [HideNotch](https://github.com/niklasravnsborg/HideNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/niklasravnsborg/HideNotch?style=flat&label=" /> - 将菜单栏变黑以隐藏刘海，也可为屏幕边角添加圆角。
 - [Ledge](https://github.com/egemertbalcik/Ledge) <img align="bottom" height="13" src="https://badgen.net/github/stars/egemertbalcik/Ledge?style=flat&label=" /> - 在刘海中显示正在播放的音乐、计时器和即将开始的会议等信息。
+- [Music Notch](https://github.com/ryan-helou/MusicNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/ryan-helou/MusicNotch?style=flat&label=" /> - 在刘海中显示专辑封面与实时均衡器，并控制 Spotify 和 Apple Music 播放。
 - [Peninsula](https://github.com/Celve/Peninsula) <img align="bottom" height="13" src="https://badgen.net/github/stars/Celve/Peninsula?style=flat&label=" /> - 基于 macOS 刘海的窗口管理器和消息中心
 - [Perch](https://github.com/asafofer/perch) <img align="bottom" height="13" src="https://badgen.net/github/stars/asafofer/perch?style=flat&label=" /> - 在 Mac 刘海中查看编程代理动态、回复消息，并快速返回会话。
 - [Perry](https://github.com/hridaya423/perry) <img align="bottom" height="13" src="https://badgen.net/github/stars/hridaya423/perry?style=flat&label=" /> - 在任意应用中提问如何操作，Perry 会从刘海处指出要点的按钮，也可以替你点击。
