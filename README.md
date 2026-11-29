@@ -1553,6 +1553,8 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Security
 
+- [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Zero-telemetry native content and tracker blocker for macOS and Safari powered by an O(1) C11 mmap hash engine.
+- [Kage](https://gitlab.com/YKupriyanov/Kage) - Deniable zero-trace encrypted vault and MP4/PNG steganography utility with ARM64 NEON acceleration and USB kill-switch protection.
 - [fob](https://github.com/olivierzol/fob) <img align="bottom" height="13" src="https://badgen.net/github/stars/olivierzol/fob?style=flat&label=" /> - Secure Enclave-backed SSH key manager that restricts keys to approved hosts and authenticates with a single touch.
 - [hostflip](https://github.com/heronapp/hostflip) <img align="bottom" height="13" src="https://badgen.net/github/stars/heronapp/hostflip?style=flat&label=" /> - Hosts switcher that flips between /etc/hosts profiles from the menu bar — no password prompt, no web view.
 - [ClearanceKit](https://github.com/craigjbass/clearancekit) <img align="bottom" height="13" src="https://badgen.net/github/stars/craigjbass/clearancekit?style=flat&label=" /> - File access control tool for protecting paths from unauthorized processes.
