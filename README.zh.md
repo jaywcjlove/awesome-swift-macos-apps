@@ -1640,6 +1640,7 @@
 - [Breaker](https://github.com/wata/Breaker) <img align="bottom" height="13" src="https://badgen.net/github/stars/wata/Breaker?style=flat&label=" /> - 监控你自己设置的 launchd 任务、cron 任务、文件夹操作和 SwiftBar 插件，出问题时立即通知。
 - [ChargeMonitor](https://github.com/CrashSystemZ/ChargeMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/CrashSystemZ/ChargeMonitor?style=flat&label=" /> - 用于查看电量状态、健康度和电源指标的电池监控工具。
 - [Core-Monitor](https://github.com/offyotto/Core-Monitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/offyotto/Core-Monitor?style=flat&label=" /> - 适用于 macOS 的开源 Apple Silicon 系统监视器。
+- [Devtop](https://github.com/islandboymv/devtop) <img align="bottom" height="13" src="https://badgen.net/github/stars/islandboymv/devtop?style=flat&label=" /> - 面向开发者的系统监控工具，可管理进程、项目和端口。
 - [FixStat](https://github.com/BurakFixLab/fixstat) <img align="bottom" height="13" src="https://badgen.net/github/stars/BurakFixLab/fixstat?style=flat&label=" /> - 面向 Mac 维修的监控诊断工具，涵盖传感器、电池、SSD 健康、崩溃记录和硬件测试。
 - [ftop](https://github.com/Nongfsq/ftop) <img align="bottom" height="13" src="https://badgen.net/github/stars/Nongfsq/ftop?style=flat&label=" /> - 适用于 Apple Silicon Mac 的轻量级系统监视器，采用可调整大小的悬浮玻璃面板。
 - [HagimiMonitor](https://github.com/Acerola-1/hagimi-monitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/Acerola-1/hagimi-monitor?style=flat&label=" /> - 菜单栏系统监视器，查看硬件状态、历史统计与健康评分。
