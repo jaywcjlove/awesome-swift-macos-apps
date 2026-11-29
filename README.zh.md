@@ -1523,7 +1523,6 @@
 ## 安全
 
 - [fob](https://github.com/olivierzol/fob) <img align="bottom" height="13" src="https://badgen.net/github/stars/olivierzol/fob?style=flat&label=" /> - 基于 Secure Enclave 的 SSH 密钥管理工具，可将密钥限制在指定主机并通过一次触控完成认证。
-- [hostflip](https://github.com/heronapp/hostflip) <img align="bottom" height="13" src="https://badgen.net/github/stars/heronapp/hostflip?style=flat&label=" /> - 菜单栏 hosts 切换工具，可快速在多个 /etc/hosts 配置间切换，无需输入密码、没有网页视图。
 - [ClearanceKit](https://github.com/craigjbass/clearancekit) <img align="bottom" height="13" src="https://badgen.net/github/stars/craigjbass/clearancekit?style=flat&label=" /> - 用于保护指定路径免受未授权进程访问的文件访问控制工具。
 - [Copy 2FA](https://github.com/stanczykwyatt/copy-2fa) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/copy-2fa?style=flat&label=" /> - 一个快捷键即可复制「邮件」或「信息」中最新的两步验证码，并内置受触控 ID 保护的验证器。
 - [Envkeep](https://github.com/jackofshadowz/envkeep) <img align="bottom" height="13" src="https://badgen.net/github/stars/jackofshadowz/envkeep?style=flat&label=" /> - 为 AI 编码助手提供 ENV 环境变量管理和按需读取功能。
@@ -1532,6 +1531,8 @@
 - [FaceUnlock](https://github.com/HasBrain/FaceUnlock) <img align="bottom" height="13" src="https://badgen.net/github/stars/HasBrain/FaceUnlock?style=flat&label=" /> - 通过人脸识别解锁电脑，免费、离线、无需额外硬件。
 - [Glance](https://github.com/jonnyoo/glance) <img align="bottom" height="13" src="https://badgen.net/github/stars/jonnyoo/glance?style=flat&label=" /> - 基于设备端人脸识别，看一眼刘海区灵动岛即可解锁 Mac，无需输入密码或触碰 Touch ID。
 - [Hey Mac](https://github.com/iharshitmaurya/HeyMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/iharshitmaurya/HeyMac?style=flat&label=" /> - 通过本地人脸识别解锁屏幕，并为选定应用提供隐私遮罩。
+- [hostflip](https://github.com/heronapp/hostflip) <img align="bottom" height="13" src="https://badgen.net/github/stars/heronapp/hostflip?style=flat&label=" /> - 菜单栏 hosts 切换工具，可快速在多个 /etc/hosts 配置间切换，无需输入密码、没有网页视图。
+- [Hostwatch](https://github.com/everythings-gonna-be-alright/Hostwatch) <img align="bottom" height="13" src="https://badgen.net/github/stars/everythings-gonna-be-alright/Hostwatch?style=flat&label=" /> - 基于行为的入侵检测工具，可阻止网络连接和危险的 Claude Code 命令。
 - [Keyholdr](https://github.com/OlixIgnacious/keyholdr) <img align="bottom" height="13" src="https://badgen.net/github/stars/OlixIgnacious/keyholdr?style=flat&label=" /> - 轻量安全的密钥存储管理工具。
 - [Keynod](https://github.com/OnurrUgur/keynod) <img align="bottom" height="13" src="https://badgen.net/github/stars/OnurrUgur/keynod?style=flat&label=" /> - 生物识别密钥保险箱，可控制 AI 编程助手对凭据的访问。
 - [Lockpaw](https://github.com/sorkila/lockpaw) <img align="bottom" height="13" src="https://badgen.net/github/stars/sorkila/lockpaw?style=flat&label=" /> - 菜单栏屏幕守卫 — 使用快捷键锁定/解锁显示器，支持 Touch ID 备用解锁。
