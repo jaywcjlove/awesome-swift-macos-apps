@@ -1203,7 +1203,6 @@
 - [Performance Monitor](https://github.com/inequitas/performancemonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/inequitas/performancemonitor?style=flat&label=" /> - 在简洁弹出面板中实时展示 CPU、内存、网络、磁盘、GPU、电池和蓝牙等系统指标。
 - [PiBar](https://github.com/amiantos/pibar) <img align="bottom" height="13" src="https://badgen.net/github/stars/amiantos/pibar?style=flat&label=" /> - 在菜单栏中管理你的 Pi-hole 实例。
 - [Pindrop](https://github.com/watzon/pindrop) <img align="bottom" height="13" src="https://badgen.net/github/stars/watzon/pindrop?style=flat&label=" /> - 菜单栏听写应用，将语音离线转换为文本，完全私有。
-- [PortPup（看门狗）](https://github.com/xiaokaRepo/PortPup) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiaokaRepo/PortPup?style=flat&label=" /> - 菜单栏端口管理工具，可识别本地服务背后的项目。
 - [Ports](https://github.com/CorvidLabs/Ports) <img align="bottom" height="13" src="https://badgen.net/github/stars/CorvidLabs/Ports?style=flat&label=" /> - macOS 菜单栏端口查看器和管理器。
 - [PortRadar](https://github.com/joeystdio/PortRadar) <img align="bottom" height="13" src="https://badgen.net/github/stars/joeystdio/PortRadar?style=flat&label=" /> - 在菜单栏查看和管理本地及开发端口。
 - [Portside](https://github.com/brentc22/portside) <img align="bottom" height="13" src="https://badgen.net/github/stars/brentc22/portside?style=flat&label=" /> - 在菜单栏按仓库与 Git worktree 分组查看开发服务器，并可一键停止。
