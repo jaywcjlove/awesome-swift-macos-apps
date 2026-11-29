@@ -1020,10 +1020,11 @@
 - [iCanHazShortcut](https://github.com/deseven/iCanHazShortcut) <img align="bottom" height="13" src="https://badgen.net/github/stars/deseven/iCanHazShortcut?style=flat&label=" /> - 用组合键执行终端命令的快捷键管理工具。
 - [InputConfig](https://github.com/ryleighnewman/InputConfig) <img align="bottom" height="13" src="https://badgen.net/github/stars/ryleighnewman/InputConfig?style=flat&label=" /> - 将手柄、摇杆和 MIDI 控制器映射为键盘与鼠标操作。
 - [Kawa](https://github.com/hatashiro/kawa) <img align="bottom" height="13" src="https://badgen.net/github/stars/hatashiro/kawa?style=flat&label=" /> - 更好的输入源切换器，适用于 macOS。
+- [Keyameleon](https://github.com/mastro993/keyameleon) <img align="bottom" height="13" src="https://badgen.net/github/stars/mastro993/keyameleon?style=flat&label=" /> - 根据当前使用的物理键盘自动切换输入法。
 - [Keyboard Backlight Limiter](https://github.com/dmartoon/MacBook-Keyboard-Backlight-Limiter) <img align="bottom" height="13" src="https://badgen.net/github/stars/dmartoon/MacBook-Keyboard-Backlight-Limiter?style=flat&label=" /> - 菜单栏工具，可限制键盘背光最高亮度，并通过环境光传感器决定背光的开启时机。
 - [Keyboard Overlay](https://github.com/zorth64/KeyboardOverlay) <img align="bottom" height="13" src="https://badgen.net/github/stars/zorth64/KeyboardOverlay?style=flat&label=" /> - 用于显示键盘布局和快捷键的透明屏幕覆盖层。
+- [KeyTandem](https://github.com/LONAHOM23/KeyTandem) <img align="bottom" height="13" src="https://badgen.net/github/stars/LONAHOM23/KeyTandem?style=flat&label=" /> - 按应用自动切换输入法，并通过全局快捷键打开应用或文件夹。
 - [Keyty](https://github.com/keytyapp/Keyty) <img align="bottom" height="13" src="https://badgen.net/github/stars/keytyapp/Keyty?style=flat&label=" /> - 用于录屏、演示和讲解场景的键盘与鼠标可视化工具。
-- [Keyameleon](https://github.com/mastro993/keyameleon) <img align="bottom" height="13" src="https://badgen.net/github/stars/mastro993/keyameleon?style=flat&label=" /> - 根据当前使用的物理键盘自动切换输入法。
 - [LockIME](https://github.com/oomol-lab/LockIME) <img align="bottom" height="13" src="https://badgen.net/github/stars/oomol-lab/LockIME?style=flat&label=" /> - 输入源锁定工具，可按全局、应用或浏览器 URL 固定输入法。
 - [CmdIME](https://github.com/ShunmeiCho/cmd-ime) <img align="bottom" height="13" src="https://badgen.net/github/stars/ShunmeiCho/cmd-ime?style=flat&label=" /> - 为每个输入源绑定一个修饰键，直接切换并在光标旁显示指示器。
 - [MacTap](https://github.com/jaskirat1616/mactap-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/jaskirat1616/mactap-app?style=flat&label=" /> - 将敲击笔记本机身（或桌面）的动作转化为快捷键，一到三下敲击即可映射为复制、粘贴、截图、媒体等操作。
