@@ -327,6 +327,7 @@
 - [Detour](https://github.com/ten50-nl/detour) <img align="bottom" height="13" src="https://badgen.net/github/stars/ten50-nl/detour?style=flat&label=" /> - 根据链接内容、来源应用、浏览历史和工作区自动选择浏览器与配置文件。
 - [Finicky](https://github.com/johnste/finicky) <img align="bottom" height="13" src="https://badgen.net/github/stars/johnste/finicky?style=flat&label=" /> - 始终打开正确的浏览器。
 - [Lilo](https://github.com/Alexays/Lilo) <img align="bottom" height="13" src="https://badgen.net/github/stars/Alexays/Lilo?style=flat&label=" /> - 轻巧、注重隐私的 macOS 浏览器。
+- [Lun](https://github.com/petterblaasmo/lun) <img align="bottom" height="13" src="https://badgen.net/github/stars/petterblaasmo/lun?style=flat&label=" /> - 轻量级浏览器，支持垂直标签页、空间和分屏。
 - [Ora Browser](https://github.com/the-ora/browser) <img align="bottom" height="13" src="https://badgen.net/github/stars/the-ora/browser?style=flat&label=" /> - 更少干扰，更专注浏览。
 - [Plash](https://github.com/sindresorhus/Plash) <img align="bottom" height="13" src="https://badgen.net/github/stars/sindresorhus/Plash?style=flat&label=" /> - 将任何网站设置为桌面壁纸。
 - [Privacy Redirect for Safari](https://github.com/smmr-software/privacy-redirect-safari) <img align="bottom" height="13" src="https://badgen.net/github/stars/smmr-software/privacy-redirect-safari?style=flat&label=" /> - 重定向到隐私友好的替代品。
