@@ -1915,6 +1915,7 @@
 - [iGestures](https://github.com/ron159/iGestures) <img align="bottom" height="13" src="https://badgen.net/github/stars/ron159/iGestures?style=flat&label=" /> - 原生轻量鼠标手势工具，按住拖拽松开即可触发快捷命令。
 - [InputBattery](https://github.com/dirkkredinger/InputBattery) <img align="bottom" height="13" src="https://badgen.net/github/stars/dirkkredinger/InputBattery?style=flat&label=" /> - 在菜单栏和小组件中监控蓝牙键盘、鼠标和耳机的剩余电量。
 - [InvertedCursor](https://github.com/WicioW/inverted-cursor) <img align="bottom" height="13" src="https://badgen.net/github/stars/WicioW/inverted-cursor?style=flat&label=" /> - 菜单栏工具，让鼠标指针根据背景颜色反色。
+- [iRemote](https://github.com/jono-shaw/iRemote) <img align="bottom" height="13" src="https://badgen.net/github/stars/jono-shaw/iRemote?style=flat&label=" /> - 将 Apple TV Siri Remote 变为 Mac 无线输入设备，可用作触控板和按键控制器。
 - [Iris](https://github.com/harshwardhangalande/Iris) <img align="bottom" height="13" src="https://badgen.net/github/stars/harshwardhangalande/Iris?style=flat&label=" /> - 菜单栏护眼工具，支持 20-20-20 休息规则与智能提醒。
 - [Keyden](https://github.com/tasselx/Keyden) <img align="bottom" height="13" src="https://badgen.net/github/stars/tasselx/Keyden?style=flat&label=" /> - 简洁优雅的 macOS 菜单栏 TOTP 验证。
 - [Kipless](https://github.com/ShiinaLabs/Kipless) <img align="bottom" height="13" src="https://badgen.net/github/stars/ShiinaLabs/Kipless?style=flat&label=" /> - 菜单栏防休眠工具，提供 System、Display 和 Closed Lid 三种模式。
