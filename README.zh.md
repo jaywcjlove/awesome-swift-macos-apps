@@ -839,6 +839,7 @@
 - [Rascal](https://github.com/chang-07/rascal) <img align="bottom" height="13" src="https://badgen.net/github/stars/chang-07/rascal?style=flat&label=" /> - 键盘优先的 Finder 替代品，支持双面板、命令面板、Vim 键位与内联终端。
 - [RClick](https://github.com/wflixu/RClick) <img align="bottom" height="13" src="https://badgen.net/github/stars/wflixu/RClick?style=flat&label=" /> - 使用最新的 Swift 和 SwiftUl 配置 MacOS 上下文菜单项。
 - [Right Folder](https://github.com/stanczykwyatt/right-folder) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/right-folder?style=flat&label=" /> - 在每个“打开”和“存储”对话框旁边列出 Finder 中打开的文件夹、最近和收藏的文件夹，点一下或按快捷键即可跳转。
+- [Rover](https://github.com/aluz123/rover) <img align="bottom" height="13" src="https://badgen.net/github/stars/aluz123/rover?style=flat&label=" /> - 快速文件搜索工具，支持自然语言、拼写纠错和日期筛选。
 - [SaneClick](https://github.com/sane-apps/SaneClick) <img align="bottom" height="13" src="https://badgen.net/github/stars/sane-apps/SaneClick?style=flat&label=" /> - 在 Finder 右键菜单中运行脚本，提供 62 个即用操作。
 - [Shark](https://github.com/andronasef/shark) <img align="bottom" height="13" src="https://badgen.net/github/stars/andronasef/shark?style=flat&label=" /> - 以文件夹浏览为核心的原生 Mac 文件管理器。
 - [SwiftyMenu](https://github.com/lexrus/SwiftyMenu) <img align="bottom" height="13" src="https://badgen.net/github/stars/lexrus/SwiftyMenu?style=flat&label=" /> - 缺失的 Finder 菜单让你的日常工作更轻松。

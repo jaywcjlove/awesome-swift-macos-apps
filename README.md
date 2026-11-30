@@ -842,6 +842,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Rascal](https://github.com/chang-07/rascal) <img align="bottom" height="13" src="https://badgen.net/github/stars/chang-07/rascal?style=flat&label=" /> - Keyboard-first Finder replacement with dual panes, command palette, vim keys, and inline terminal.
 - [RClick](https://github.com/wflixu/RClick) <img align="bottom" height="13" src="https://badgen.net/github/stars/wflixu/RClick?style=flat&label=" /> - Config you MacOS ContextMenu items, useing Latest Swift and SwiftUI.
 - [Right Folder](https://github.com/stanczykwyatt/right-folder) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/right-folder?style=flat&label=" /> - Folders open in Finder, recent folders and favorites beside every Open and Save dialog, one click or a shortcut away.
+- [Rover](https://github.com/aluz123/rover) <img align="bottom" height="13" src="https://badgen.net/github/stars/aluz123/rover?style=flat&label=" /> - Fast file search that understands plain English, typos and dates, with Quick Look and undo.
 - [SaneClick](https://github.com/sane-apps/SaneClick) <img align="bottom" height="13" src="https://badgen.net/github/stars/sane-apps/SaneClick?style=flat&label=" /> - Run scripts from Finder's context menu with 62 ready-to-use actions.
 - [Shark](https://github.com/andronasef/shark) <img align="bottom" height="13" src="https://badgen.net/github/stars/andronasef/shark?style=flat&label=" /> - Native Mac file manager built around folder-based browsing.
 - [Spyglass](https://github.com/magicelk235/spyglass) <img align="bottom" height="13" src="https://badgen.net/github/stars/magicelk235/spyglass?style=flat&label=" /> - Quick Look enhancer for Google Workspace stub files — shows real document previews instead of raw JSON for .gdoc, .gsheet, and more.
@@ -857,7 +858,6 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [YummyOrange](https://github.com/furqan4545/yummyorange) <img align="bottom" height="13" src="https://badgen.net/github/stars/furqan4545/yummyorange?style=flat&label=" /> - Drag a file, tap a modifier key and drop it on a radial wheel to convert, edit, compress or trim it, or save a video from a browser link.
 - [FinderSearch](https://github.com/zeusinsight/FinderSearch) <img align="bottom" height="13" src="https://badgen.net/github/stars/zeusinsight/FinderSearch?style=flat&label=" /> - Native Mac file browser with fast fuzzy filename search, folder browsing, and previews.
 - [Shark - Better Finder](https://github.com/andronasef/shark) <img align="bottom" height="13" src="https://badgen.net/github/stars/andronasef/shark?style=flat&label=" /> - File manager with tabs, split panes, a built-in terminal, and hover previews.
-- [Rover](https://github.com/aluz123/rover) <img align="bottom" height="13" src="https://badgen.net/github/stars/aluz123/rover?style=flat&label=" /> - Fast file search that understands plain English, typos and dates, with Quick Look and undo.
 
 ## Games
 
