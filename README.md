@@ -564,6 +564,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## AI Agent Monitoring
 
+- [Agent Companion](https://github.com/Insourcia/agent-companion) <img align="bottom" height="13" src="https://badgen.net/github/stars/Insourcia/agent-companion?style=flat&label=" /> - Claude Code session manager with workspace browsing and quota monitoring.
 - [Airbag](https://github.com/a1murt/airbag) <img align="bottom" height="13" src="https://badgen.net/github/stars/a1murt/airbag?style=flat&label=" /> - Menu bar app and CLI that snapshots a project before each shell command an AI coding agent runs that can change files, so deleted files and a wiped .env can be undone from the menu bar.
 - [bodycam](https://github.com/omlahore/bodycam) <img align="bottom" height="13" src="https://badgen.net/github/stars/omlahore/bodycam?style=flat&label=" /> - Menu bar app and CLI recording what AI coding agents do, including the files and secrets they read.
 - [Flockbook](https://github.com/minchenlee/flockbook) <img align="bottom" height="13" src="https://badgen.net/github/stars/minchenlee/flockbook?style=flat&label=" /> - Reading view for Herdr coding agents that shows each agent's terminal as a chat and lets you answer approvals and questions from a card.

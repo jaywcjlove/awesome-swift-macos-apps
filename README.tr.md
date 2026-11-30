@@ -564,6 +564,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 ## Yapay Zeka Ajanı İzleme
 
+- [Agent Companion](https://github.com/Insourcia/agent-companion) <img align="bottom" height="13" src="https://badgen.net/github/stars/Insourcia/agent-companion?style=flat&label=" /> - Çalışma alanı gezgini ve kota takibi sunan Claude Code oturum yöneticisi.
 - [Airbag](https://github.com/a1murt/airbag) <img align="bottom" height="13" src="https://badgen.net/github/stars/a1murt/airbag?style=flat&label=" /> - Yapay zeka kodlama ajanının dosya değiştirebilecek her kabuk komutunu çalıştırmadan önce projenin anlık görüntüsünü alan menü çubuğu uygulaması ve CLI; böylece silinen dosyalar ve sıfırlanan `.env` menü çubuğundan geri alınabilir.
 - [bodycam](https://github.com/omlahore/bodycam) <img align="bottom" height="13" src="https://badgen.net/github/stars/omlahore/bodycam?style=flat&label=" /> - Yapay zeka kodlama ajanlarının okudukları dosyalar ve gizli anahtarlar dahil neler yaptığını kaydeden menü çubuğu uygulaması ve CLI.
 - [Flockbook](https://github.com/minchenlee/flockbook) <img align="bottom" height="13" src="https://badgen.net/github/stars/minchenlee/flockbook?style=flat&label=" /> - Her ajanın terminalini sohbet olarak gösteren ve onayları ve soruları bir karttan yanıtlamanızı sağlayan Herdr kodlama ajanları okuma görünümü.

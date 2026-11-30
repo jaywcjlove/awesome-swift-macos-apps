@@ -561,6 +561,7 @@
 
 ### AI 代理监控
 
+- [Agent Companion](https://github.com/Insourcia/agent-companion) <img align="bottom" height="13" src="https://badgen.net/github/stars/Insourcia/agent-companion?style=flat&label=" /> - Claude Code 会话管理工具，支持工作区浏览与额度监控。
 - [Airbag](https://github.com/a1murt/airbag) <img align="bottom" height="13" src="https://badgen.net/github/stars/a1murt/airbag?style=flat&label=" /> - 在 AI 编程代理执行可能修改文件的 shell 命令前为项目创建快照的菜单栏应用和命令行工具，可从菜单栏撤销误删的文件和被清空的 .env。
 - [bodycam](https://github.com/omlahore/bodycam) <img align="bottom" height="13" src="https://badgen.net/github/stars/omlahore/bodycam?style=flat&label=" /> - 记录 AI 编程代理在你的 Mac 上的行为，包括读取的文件和密钥。
 - [Flockbook](https://github.com/minchenlee/flockbook) <img align="bottom" height="13" src="https://badgen.net/github/stars/minchenlee/flockbook?style=flat&label=" /> - Herdr 编码代理的阅读视图，把每个代理的终端显示为对话，并可在卡片上回答权限请求和提问。
