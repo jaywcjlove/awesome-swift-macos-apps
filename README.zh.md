@@ -223,6 +223,7 @@
 - [MacMix](https://github.com/ljmng7/MacMix) <img align="bottom" height="13" src="https://badgen.net/github/stars/ljmng7/MacMix?style=flat&label=" /> - 菜单栏音频混音器，可调节系统音量、音频设备、麦克风及各应用音量。
 - [Mesmer](https://github.com/samirpatil2000/mesmer) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirpatil2000/mesmer?style=flat&label=" /> - 带有浮动工具栏的语音听写与文本重写工具。
 - [Mouthy](https://github.com/LayerMakerLab/mouthy) <img align="bottom" height="13" src="https://badgen.net/github/stars/LayerMakerLab/mouthy?style=flat&label=" /> - 离线语音听写工具，将文字输入光标所在位置，无需账户或云端服务。
+- [Murmur](https://github.com/theaakashb/Murmur) <img align="bottom" height="13" src="https://badgen.net/github/stars/theaakashb/Murmur?style=flat&label=" /> - 免费的离线语音输入工具，可将识别出的文字直接输入当前应用。
 - [NativeVoice](https://github.com/trustbe/nativevoice) <img align="bottom" height="13" src="https://badgen.net/github/stars/trustbe/nativevoice?style=flat&label=" /> - 快捷键语音听写工具，重点支持 Mac 内置听写覆盖不足的语言。
 - [Mixio](https://github.com/RadixIV/Mixio) <img align="bottom" height="13" src="https://badgen.net/github/stars/RadixIV/Mixio?style=flat&label=" /> - 菜单栏音量控制应用，可为每个应用单独调节音量，支持浏览器按标签页调节并提供 10 段均衡器。
 - [MonitorControl](https://github.com/MonitorControl/MonitorControl) <img align="bottom" height="13" src="https://badgen.net/github/stars/MonitorControl/MonitorControl?style=flat&label=" /> - 外接显示器亮度/音量调节。
