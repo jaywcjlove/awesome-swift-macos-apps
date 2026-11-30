@@ -2055,6 +2055,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [NetMeter](https://github.com/pr4th4meshh/net-meter) <img align="bottom" height="13" src="https://badgen.net/github/stars/pr4th4meshh/net-meter?style=flat&label=" /> - Menu bar monitor for live upload and download speeds.
 - [NetworkMonitor](https://github.com/kevinabouhanna/NetworkMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/kevinabouhanna/NetworkMonitor?style=flat&label=" /> - Menu bar monitor for live network speed and per-app daily data usage.
 - [OpenScreens](https://github.com/burakgon/OpenScreens) <img align="bottom" height="13" src="https://badgen.net/github/stars/burakgon/OpenScreens?style=flat&label=" /> - Remote desktop client for Macs and VNC-enabled Windows, Linux, and Raspberry Pi computers.
+- [paneshare](https://github.com/nexobe/paneshare) <img align="bottom" height="13" src="https://badgen.net/github/stars/nexobe/paneshare?style=flat&label=" /> - Share individual windows between Macs as native windows.
 - [Ping Warden](https://github.com/oliverames/ping-warden) <img align="bottom" height="13" src="https://badgen.net/github/stars/oliverames/ping-warden?style=flat&label=" /> - Menu bar Mac app that keeps Apple Wireless Direct Link paused to cut latency during games and calls
 - [TCP Viewer](https://github.com/ProxymanApp/TCPViewer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxymanApp/TCPViewer?style=flat&label=" /> - Captures and inspects network packets on macOS.
 
