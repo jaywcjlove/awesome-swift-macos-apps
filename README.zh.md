@@ -867,6 +867,7 @@
 - [LumaDock](https://github.com/Xc1Ym/LumaDock) <img align="bottom" height="13" src="https://badgen.net/github/stars/Xc1Ym/LumaDock?style=flat&label=" /> - 适用于 Apple Silicon Mac 的 Switch 游戏启动器，可导入自备游戏文件。
 - [NX2Apple](https://github.com/LNPANDY/NX2Apple) <img align="bottom" height="13" src="https://badgen.net/github/stars/LNPANDY/NX2Apple?style=flat&label=" /> - 将自备的 Switch 游戏文件转换为 Apple 芯片设备上的原生应用并启动。
 - [OpenEmu](https://github.com/OpenEmu/OpenEmu) <img align="bottom" height="13" src="https://badgen.net/github/stars/OpenEmu/OpenEmu?style=flat&label=" /> - 适用于 macOS 的复古视频游戏模拟器
+- [Pause Anything](https://github.com/hollowbit-dev/pause-anything) <img align="bottom" height="13" src="https://badgen.net/github/stars/hollowbit-dev/pause-anything?style=flat&label=" /> - 菜单栏应用，一键暂停任何离线 Mac 或 Wine 游戏，包括过场动画和没有暂停按钮的游戏。
 - [PlayCover](https://github.com/PlayCover/PlayCover) <img align="bottom" height="13" src="https://badgen.net/github/stars/PlayCover/PlayCover?style=flat&label=" /> - 用桌面控制方式运行 iOS 应用和游戏的工具。
 - [Quest for Duskara](https://github.com/Dbhardwaj99/Quest-For-Duskara) <img align="bottom" height="13" src="https://badgen.net/github/stars/Dbhardwaj99/Quest-For-Duskara?style=flat&label=" /> - 单人岛屿战略游戏：从一座小岛起家，发展经济、组建军队，逐岛攻占直至夺取 Duskara。
 - [Rookie](https://github.com/jordanpainter/rookie) <img align="bottom" height="13" src="https://badgen.net/github/stars/jordanpainter/rookie?style=flat&label=" /> - 一款能在对局中实时指导的国际象棋教练应用。
