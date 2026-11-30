@@ -687,7 +687,7 @@
 - [Baguette](https://github.com/tddworks/baguette) <img align="bottom" height="13" src="https://badgen.net/github/stars/tddworks/baguette?style=flat&label=" /> - 无头 iOS 模拟器管理与输入注入工具。
 - [Blitz](https://github.com/blitzdotdev/blitz-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/blitzdotdev/blitz-mac?style=flat&label=" /> - 用于构建、测试和发布 iOS 应用的 AI 驱动交付工具。
 - [Brisk](https://github.com/br1sk/brisk) <img align="bottom" height="13" src="https://badgen.net/github/stars/br1sk/brisk?style=flat&label=" /> - 用于提交 radar 的 macOS 应用。
-- [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) <img align="bottom" height="13" src="https://badgen.net/github/stars/didisouzacosta/CleanerXcode?style=flat&label=" /> - 释放 Xcode 留下的磁盘空间，清理 DerivedData、缓存、归档以及旧的模拟器和运行时。
+- [CleanerXcode](https://github.com/didisouzacosta/CleanerXcode) <img align="bottom" height="13" src="https://badgen.net/github/stars/didisouzacosta/CleanerXcode?style=flat&label=" /> - 清理 Xcode 的 DerivedData、缓存、归档及旧模拟器，释放磁盘空间。
 - [CoreDataBrowser](https://github.com/kyletaylor94/CoreDataBrowser) <img align="bottom" height="13" src="https://badgen.net/github/stars/kyletaylor94/CoreDataBrowser?style=flat&label=" /> - 浏览任意 iOS 模拟器设备的 Core Data、SwiftData 和 UserDefaults 数据。
 - [calabash-launcher](https://github.com/xing/calabash-launcher) <img align="bottom" height="13" src="https://badgen.net/github/stars/xing/calabash-launcher?style=flat&label=" /> - 用于运行和管理 Calabash 测试的启动工具。
 - [Corona Tracker](https://github.com/MhdHejazi/CoronaTracker) <img align="bottom" height="13" src="https://badgen.net/github/stars/MhdHejazi/CoronaTracker?style=flat&label=" /> - 针对 iOS 和 macOS 的冠状病毒跟踪应用，具有地图和图表功能。
