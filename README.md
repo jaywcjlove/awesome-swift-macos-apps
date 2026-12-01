@@ -933,6 +933,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 ## Screenshot / Screen Recording
 
 - [TetherShot](https://github.com/apoorvdarshan/TetherShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/apoorvdarshan/TetherShot?style=flat&label=" /> - Captures the actual iPhone display over USB or Wi-Fi and saves pixel-perfect PNGs locally.
+- [AgentCut](https://github.com/AmirS2411/agentcut) <img align="bottom" height="13" src="https://badgen.net/github/stars/AmirS2411/agentcut?style=flat&label=" /> - Screen recorder for AI agents: an agent drives it over MCP or a local API and gets a video with auto-zoom and step captions, plus a written step-by-step guide.
 - [BetterCapture](https://github.com/jsattler/BetterCapture) <img align="bottom" height="13" src="https://badgen.net/github/stars/jsattler/BetterCapture?style=flat&label=" /> - Free and open source screen recorder with professional encoding support.
 - [Mac-Monologue](https://github.com/alexanderpuschkinberlin/Mac-Monologue) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexanderpuschkinberlin/Mac-Monologue?style=flat&label=" /> - One-key video of yourself or your screen, with green screen, pause/resume, and on-device subtitles.
 - [Capso](https://github.com/lzhgus/Capso) <img align="bottom" height="13" src="https://badgen.net/github/stars/lzhgus/Capso?style=flat&label=" /> - Screenshot and screen recording tool with annotation, OCR, and pin-to-screen support.
