@@ -1137,6 +1137,7 @@
 - [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) <img align="bottom" height="13" src="https://badgen.net/github/stars/rkbhochalya/grayscale-mode?style=flat&label=" /> - 从菜单栏管理灰度模式。
 - [gSwitch](https://github.com/CodySchrank/gSwitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/CodySchrank/gSwitch?style=flat&label=" /> - macOS 状态栏应用程序，允许控制双 GPU MacBook 上的 GPU。
 - [Hidden Bar](https://github.com/dwarvesf/hidden) <img align="bottom" height="13" src="https://badgen.net/github/stars/dwarvesf/hidden?style=flat&label=" /> - 一款超轻的 macOS 工具，帮助隐藏菜单栏图标。
+- [Hmunmawi](https://github.com/priyevsingh/hmunmawi) <img align="bottom" height="13" src="https://badgen.net/github/stars/priyevsingh/hmunmawi?style=flat&label=" /> - 面向独立创作者的免费开源命令中心，展示已取得的成果、需要关注的事项以及下一步行动。
 - [horita](https://github.com/cordwainersmith/horita) <img align="bottom" height="13" src="https://badgen.net/github/stars/cordwainersmith/horita?style=flat&label=" /> - 菜单栏显示下一场会议与倒计时，点击即可一键加入通话，不读取额外日历数据。
 - [Holeberry](https://github.com/pedrovieira/Holeberry) <img align="bottom" height="13" src="https://badgen.net/github/stars/pedrovieira/Holeberry?style=flat&label=" /> - 原生 macOS 菜单栏应用，用于监控和控制你的 Pi-hole 实例。
 - [holzBar](https://github.com/holzcloud/holzBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/holzcloud/holzBar?style=flat&label=" /> - 支持配置方案、快捷键、自动化、小组件和系统读数的菜单栏管理器，派生自 Ice。
