@@ -1057,6 +1057,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [WE KeySwitcher](https://github.com/JaffarSk24/WE-KeySwitcher) <img align="bottom" height="13" src="https://badgen.net/github/stars/JaffarSk24/WE-KeySwitcher?style=flat&label=" /> - Corrects wrong-layout text between Russian and English or Slovak on Apple Silicon Macs.
 - [WinKeys](https://github.com/neural-beat/winkeys) <img align="bottom" height="13" src="https://badgen.net/github/stars/neural-beat/winkeys?style=flat&label=" /> - Open-source keyboard shortcut remapping tool that brings Windows shortcut habits to Mac for users switching from Windows.
 - [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/vChewing/vChewing-macOS?style=flat&label=" /> - Open-source Chinese input method supporting Pinyin and Zhuyin.
+- [WindInput](https://github.com/huanfeng/WindInput) <img align="bottom" height="13" src="https://badgen.net/github/stars/huanfeng/WindInput?style=flat&label=" /> - Lightweight, open-source Chinese input method with Wubi, code tables, and custom schemes.
 - [Yahoo! KeyKey 2](https://github.com/teddychan/yahoo-keykey-2) <img align="bottom" height="13" src="https://badgen.net/github/stars/teddychan/yahoo-keykey-2?style=flat&label=" /> - Traditional Chinese Cangjie and Simplex input method.
 
 ## Mail

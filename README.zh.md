@@ -1054,6 +1054,7 @@
 - [WE KeySwitcher](https://github.com/JaffarSk24/WE-KeySwitcher) <img align="bottom" height="13" src="https://badgen.net/github/stars/JaffarSk24/WE-KeySwitcher?style=flat&label=" /> - 在 Apple Silicon Mac 上修正俄语与英语或斯洛伐克语键盘布局输错的文本。
 - [WinKeys](https://github.com/neural-beat/winkeys) <img align="bottom" height="13" src="https://badgen.net/github/stars/neural-beat/winkeys?style=flat&label=" /> - 开源键盘快捷键重映射工具，将 Windows 的快捷键习惯搬到 Mac，适合刚从 Windows 切换过来的用户。
 - [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/vChewing/vChewing-macOS?style=flat&label=" /> - 支持拼音与注音输入的开源中文输入法。
+- [清风输入法（WindInput）](https://github.com/huanfeng/WindInput) <img align="bottom" height="13" src="https://badgen.net/github/stars/huanfeng/WindInput?style=flat&label=" /> - 轻量开源的中文输入法，支持五笔、码表和自定义输入方案。
 - [Yahoo! KeyKey 2](https://github.com/teddychan/yahoo-keykey-2) <img align="bottom" height="13" src="https://badgen.net/github/stars/teddychan/yahoo-keykey-2?style=flat&label=" /> - 繁体中文仓颉与速成输入法。
 
 ## 邮件

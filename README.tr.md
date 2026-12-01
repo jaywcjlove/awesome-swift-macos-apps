@@ -1057,6 +1057,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [WE KeySwitcher](https://github.com/JaffarSk24/WE-KeySwitcher) <img align="bottom" height="13" src="https://badgen.net/github/stars/JaffarSk24/WE-KeySwitcher?style=flat&label=" /> - Apple Silicon Mac'lerde Rusça ile İngilizce veya Slovakça arasındaki yanlış düzen metnini düzeltir.
 - [WinKeys](https://github.com/neural-beat/winkeys) <img align="bottom" height="13" src="https://badgen.net/github/stars/neural-beat/winkeys?style=flat&label=" /> - Windows'tan geçiş yapan kullanıcılar için Windows kısayol alışkanlıklarını Mac'e getiren açık kaynaklı klavye kısayolu yeniden eşleme aracı.
 - [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/vChewing/vChewing-macOS?style=flat&label=" /> - Pinyin ve Zhuyin destekli açık kaynaklı Çince giriş yöntemi.
+- [WindInput](https://github.com/huanfeng/WindInput) <img align="bottom" height="13" src="https://badgen.net/github/stars/huanfeng/WindInput?style=flat&label=" /> - Wubi ve özelleştirilebilir şemaları destekleyen hafif, açık kaynaklı Çince giriş yöntemi.
 - [Yahoo! KeyKey 2](https://github.com/teddychan/yahoo-keykey-2) <img align="bottom" height="13" src="https://badgen.net/github/stars/teddychan/yahoo-keykey-2?style=flat&label=" /> - Geleneksel Çince Cangjie ve Simplex giriş yöntemi.
 
 ## E-posta
