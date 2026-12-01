@@ -1626,6 +1626,7 @@
 - [Uninstally](https://github.com/gostonx/uninstally) <img align="bottom" height="13" src="https://badgen.net/github/stars/gostonx/uninstally?style=flat&label=" /> - 卸载应用并清理残留文件，支持 Homebrew 包管理与 Finder 右键卸载。
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) <img align="bottom" height="13" src="https://badgen.net/github/stars/alienator88/Pearcleaner?style=flat&label=" /> - 应用清理卸载工具
 - [Peel](https://github.com/TuguiDragos/Peel) <img align="bottom" height="13" src="https://badgen.net/github/stars/TuguiDragos/Peel?style=flat&label=" /> - 连同应用留下的所有文件一起移除，告诉你每个文件为什么属于它，并把一切移到废纸篓，需要时还能放回。([Homepage](https://peel.tuguidragos.com/))
+- [Plenty](https://github.com/klar-run/plenty) <img align="bottom" height="13" src="https://badgen.net/github/stars/klar-run/plenty?style=flat&label=" /> - 诚实、安全的 Mac 清理与性能监控工具，只处理实际问题。
 - [PureMac](https://github.com/momenbasel/PureMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/momenbasel/PureMac?style=flat&label=" /> - 免费开源系统清理工具，注重隐私保护。
 - [Purge](https://github.com/jithin-sabu/purge-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/jithin-sabu/purge-app?style=flat&label=" /> - 面向开发者的磁盘清理工具，一键扫描系统缓存、编译产物和开发工具垃圾，标注安全等级防误删。
 - [小清(Qingo)](https://github.com/chenmozhe008/qingo) <img align="bottom" height="13" src="https://badgen.net/github/stars/chenmozhe008/qingo?style=flat&label=" /> - 可识别并可撤销清理 60 余款创作与开发工具缓存的 Mac 清理应用。
