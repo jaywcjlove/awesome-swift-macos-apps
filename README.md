@@ -577,7 +577,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Resume Bar](https://github.com/porco-rs/resume-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/porco-rs/resume-bar?style=flat&label=" /> - Locally saves and quickly resumes Claude Code and Codex sessions from the menu bar.
 - [SpawnSweep](https://github.com/samirmaikap/spawnsweep) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirmaikap/spawnsweep?style=flat&label=" /> - Menu bar app showing the dev servers, simulators and build data AI coding agents leave running, with a preview-first cleanup.
 - [Spyhop](https://github.com/leeleelee3264/spyhop) <img align="bottom" height="13" src="https://badgen.net/github/stars/leeleelee3264/spyhop?style=flat&label=" /> - Dashboard showing progress and next steps for running Claude Code, Codex, and OMP sessions.
-- [SwitchStation Rail](https://github.com/sssflow/switchstation-rail-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/sssflow/switchstation-rail-mac?style=flat&label=" /> - Menu bar dashboard for monitoring Claude Code, Codex, and other AI agent sessions.
+- [SwitchStation Rail](https://github.com/sssflow/switchstation-rail-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/sssflow/switchstation-rail-mac?style=flat&label=" /> - Menu bar app that shows which Claude Code, Codex or Antigravity session is waiting for you and raises its window in one click.
 
 ## Cryptocurrency
 
