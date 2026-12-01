@@ -283,6 +283,7 @@
 - [Steno](https://github.com/Thesimpleex/steno) <img align="bottom" height="13" src="https://badgen.net/github/stars/Thesimpleex/steno?style=flat&label=" /> - 按住快捷键说话，松开后文字即粘贴到光标处，由 Whisper 在本机转写。还能根据麦克风和系统声音生成带时间戳的会议记录。
 - [Tagara](https://github.com/mateusfonsek/tagara) <img align="bottom" height="13" src="https://badgen.net/github/stars/mateusfonsek/tagara?style=flat&label=" /> - macOS 离线语音听写工具，将文字直接输入光标所在位置。
 - [Talkify](https://github.com/tornikegomareli/Talkify) <img align="bottom" height="13" src="https://badgen.net/github/stars/tornikegomareli/Talkify?style=flat&label=" /> - 免费快速的本地语音听写工具，使用设备端转写。
+- [Transcripted](https://github.com/r3dbars/transcripted) <img align="bottom" height="13" src="https://badgen.net/github/stars/r3dbars/transcripted?style=flat&label=" /> - 免费开源的本地录音转文字工具，支持会议记录、语音听写和自动生成纪要。
 - [Typester](https://github.com/nickustinov/typester-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/nickustinov/typester-macos?style=flat&label=" /> - 使用 Soniox 或 Deepgram 实现语音转文字听写。
 - [TypeNo](https://github.com/marswaveai/TypeNo) <img align="bottom" height="13" src="https://badgen.net/github/stars/marswaveai/TypeNo?style=flat&label=" /> - 本地语音输入工具，可将语音转写后直接粘贴到当前应用。
 - [jmc](https://github.com/jcm93/jmc) <img align="bottom" height="13" src="https://badgen.net/github/stars/jcm93/jmc?style=flat&label=" /> - macOS 媒体管理器。
@@ -571,9 +572,10 @@
 - [mcpock](https://github.com/aka-kika/mcpock) <img align="bottom" height="13" src="https://badgen.net/github/stars/aka-kika/mcpock?style=flat&label=" /> - 检查 AI 代理使用的 MCP 服务器是否可用、响应速度及配置是否一致。
 - [PandaPal](https://github.com/luffy2095/pandapal) <img align="bottom" height="13" src="https://badgen.net/github/stars/luffy2095/pandapal?style=flat&label=" /> - 桌面熊猫会在编码代理需要你处理时提醒，并提示适时休息。
 - [Resume Bar](https://github.com/porco-rs/resume-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/porco-rs/resume-bar?style=flat&label=" /> - 在菜单栏本地保存并快速恢复 Claude Code 和 Codex 会话。
+- [Sorcerer](https://github.com/gbrasil720/sorcerer) <img align="bottom" height="13" src="https://badgen.net/github/stars/gbrasil720/sorcerer?style=flat&label=" /> - 模拟一群 AI 智能体对“如果……会怎样？”问题的反应，支持分支、投票和报告，基于 Claude Code、Codex CLI 或本地 Ollama。
 - [SpawnSweep](https://github.com/samirmaikap/spawnsweep) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirmaikap/spawnsweep?style=flat&label=" /> - 菜单栏应用，显示 AI 编程代理遗留运行的开发服务器、模拟器和构建数据，清理前先预览。
 - [Spyhop](https://github.com/leeleelee3264/spyhop) <img align="bottom" height="13" src="https://badgen.net/github/stars/leeleelee3264/spyhop?style=flat&label=" /> - 展示 Claude Code、Codex 和 OMP 会话进度及下一步的看板。
-- [Sorcerer](https://github.com/gbrasil720/sorcerer) <img align="bottom" height="13" src="https://badgen.net/github/stars/gbrasil720/sorcerer?style=flat&label=" /> - 模拟一群 AI 智能体对“如果……会怎样？”问题的反应，支持分支、投票和报告，基于 Claude Code、Codex CLI 或本地 Ollama。
+- [SwitchStation Rail](https://github.com/sssflow/switchstation-rail-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/sssflow/switchstation-rail-mac?style=flat&label=" /> - 菜单栏会话看板，实时查看 Claude Code、Codex 等 AI 编程代理的任务状态。
 
 ## 加密货币
 
