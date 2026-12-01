@@ -283,6 +283,7 @@
 - [Steno](https://github.com/Thesimpleex/steno) <img align="bottom" height="13" src="https://badgen.net/github/stars/Thesimpleex/steno?style=flat&label=" /> - 按住快捷键说话，松开后文字即粘贴到光标处，由 Whisper 在本机转写。还能根据麦克风和系统声音生成带时间戳的会议记录。
 - [Tagara](https://github.com/mateusfonsek/tagara) <img align="bottom" height="13" src="https://badgen.net/github/stars/mateusfonsek/tagara?style=flat&label=" /> - macOS 离线语音听写工具，将文字直接输入光标所在位置。
 - [Talkify](https://github.com/tornikegomareli/Talkify) <img align="bottom" height="13" src="https://badgen.net/github/stars/tornikegomareli/Talkify?style=flat&label=" /> - 免费快速的本地语音听写工具，使用设备端转写。
+- [Transcripted](https://github.com/r3dbars/transcripted) <img align="bottom" height="13" src="https://badgen.net/github/stars/r3dbars/transcripted?style=flat&label=" /> - 免费开源的本地录音转文字工具，支持会议记录、语音听写和自动生成纪要。
 - [Typester](https://github.com/nickustinov/typester-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/nickustinov/typester-macos?style=flat&label=" /> - 使用 Soniox 或 Deepgram 实现语音转文字听写。
 - [TypeNo](https://github.com/marswaveai/TypeNo) <img align="bottom" height="13" src="https://badgen.net/github/stars/marswaveai/TypeNo?style=flat&label=" /> - 本地语音输入工具，可将语音转写后直接粘贴到当前应用。
 - [jmc](https://github.com/jcm93/jmc) <img align="bottom" height="13" src="https://badgen.net/github/stars/jcm93/jmc?style=flat&label=" /> - macOS 媒体管理器。
