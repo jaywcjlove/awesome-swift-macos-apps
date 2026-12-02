@@ -1495,6 +1495,7 @@
 - [Ultra TabSaver](https://github.com/Swift-open-source/UltraTabSaver) <img align="bottom" height="13" src="https://badgen.net/github/stars/Swift-open-source/UltraTabSaver?style=flat&label=" /> - Ultra TabSaver 是一个开源的 Safari 标签管理器。
 - [UMST](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) <img align="bottom" height="13" src="https://badgen.net/github/stars/nicoleyangcoding/UMST-UltimateMacSchedulingTool?style=flat&label=" /> - 桌面日历小组件，汇总 Google、iCloud、Outlook、Apple 提醒事项、Canvas 等学习平台截止日期以及 Todoist、Asana、Trello，支持菜单栏快速添加。
 - [Vauta](https://github.com/MaquinaTech/Vauta) <img align="bottom" height="13" src="https://badgen.net/github/stars/MaquinaTech/Vauta?style=flat&label=" /> - 本地会议转写与纪要工具，可搜索会议内容、决策和待办事项。
+- [Veil](https://github.com/Yvsleyen00941/Veil) <img align="bottom" height="13" src="https://badgen.net/github/stars/Yvsleyen00941/Veil?style=flat&label=" /> - 专注工具，为整个屏幕覆上冰霜，只留下正在使用的一两个应用。
 - [Viz](https://github.com/alienator88/Viz) <img align="bottom" height="13" src="https://badgen.net/github/stars/alienator88/Viz?style=flat&label=" /> - 从屏幕片段中捕获文本/二维码/条形码
 - [WebWatcher](https://github.com/ivg-design/web-watcher) <img align="bottom" height="13" src="https://badgen.net/github/stars/ivg-design/web-watcher?style=flat&label=" /> - 监控网页更新并发送通知。
 - [Whytap](https://github.com/AbsoluteMode/whytap) <img align="bottom" height="13" src="https://badgen.net/github/stars/AbsoluteMode/whytap?style=flat&label=" /> - 在 Mac 刘海区域提供语音听写、会议纪要和桌面 AI 助手的效率工具。
