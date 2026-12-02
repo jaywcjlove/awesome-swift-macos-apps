@@ -603,6 +603,7 @@
 - [Scene](https://github.com/InsaneArts/Scene) <img align="bottom" height="13" src="https://badgen.net/github/stars/InsaneArts/Scene?style=flat&label=" /> - 一键同步 macOS、终端、编辑器和命令行工具的主题，并可恢复原始配置。
 - [Stringz](https://github.com/mohakapt/Stringz) <img align="bottom" height="13" src="https://badgen.net/github/stars/mohakapt/Stringz?style=flat&label=" /> - 应用字符串本地化编辑器。
 - [Vesalius](https://github.com/haplollc/Vesalius) <img align="bottom" height="13" src="https://badgen.net/github/stars/haplollc/Vesalius?style=flat&label=" /> - 为 Claude Code 提供本地代码库关系图，集成 MCP、CLI、Mac 应用和 VS Code 扩展。
+- [vsux](https://github.com/shadowDragons/vsux) <img align="bottom" height="13" src="https://badgen.net/github/stars/shadowDragons/vsux?style=flat&label=" /> - 集中管理多个开发项目终端、文件、Git 工具与后台服务的项目工作台。
 
 ### Git
 

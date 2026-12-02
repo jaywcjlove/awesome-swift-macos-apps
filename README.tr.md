@@ -605,6 +605,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Scene](https://github.com/InsaneArts/Scene) <img align="bottom" height="13" src="https://badgen.net/github/stars/InsaneArts/Scene?style=flat&label=" /> - macOS, terminal, düzenleyici ve CLI temalarını senkronize edin; orijinal ayarlara tek tıkla geri dönün.
 - [Stringz](https://github.com/mohakapt/Stringz) <img align="bottom" height="13" src="https://badgen.net/github/stars/mohakapt/Stringz?style=flat&label=" /> - Uygulama metin dosyaları için yerelleştirme düzenleyicisi.
 - [Vesalius](https://github.com/haplollc/Vesalius) <img align="bottom" height="13" src="https://badgen.net/github/stars/haplollc/Vesalius?style=flat&label=" /> - Claude Code için kod tabanınızın haritası: MCP sunucusu, CLI, Mac uygulaması ve VS Code eklentisi ile cihaz içi kod grafiği.
+- [vsux](https://github.com/shadowDragons/vsux) <img align="bottom" height="13" src="https://badgen.net/github/stars/shadowDragons/vsux?style=flat&label=" /> - Terminal, dosya, Git araçları ve servisleri yöneten proje çalışma alanı.
 
 ### Git
 
