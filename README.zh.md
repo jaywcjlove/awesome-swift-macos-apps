@@ -1559,6 +1559,7 @@
 - [PureSnitch](https://github.com/momenbasel/puresnitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/momenbasel/puresnitch?style=flat&label=" /> - 开源应用防火墙，提供地图流量视图、规则管理、DNS over HTTPS 与基于 pf 的拦截能力。
 - [Privacy Redirect for Safari](https://github.com/smmr-software/privacy-redirect-safari) <img align="bottom" height="13" src="https://badgen.net/github/stars/smmr-software/privacy-redirect-safari?style=flat&label=" /> - 重定向到隐私友好的替代品。
 - [QuickPass](https://github.com/jessekhach/QuickPass) <img align="bottom" height="13" src="https://badgen.net/github/stars/jessekhach/QuickPass?style=flat&label=" /> - 通过快捷键搜索 Apple 密码，并快速复制登录信息、验证码或生成的密码。
+- [RecognizeMe](https://github.com/RyouDYFZ/RecognizeMe) <img align="bottom" height="13" src="https://badgen.net/github/stars/RyouDYFZ/RecognizeMe?style=flat&label=" /> - 通过锁屏面容识别解锁 Mac 的原生应用。
 - [SaneHosts](https://github.com/sane-apps/SaneHosts) <img align="bottom" height="13" src="https://badgen.net/github/stars/sane-apps/SaneHosts?style=flat&label=" /> - 用于拦截广告、跟踪器和恶意域名的 hosts 文件管理工具。
 - [Sentry](https://github.com/Lakr233/Sentry) <img align="bottom" height="13" src="https://badgen.net/github/stars/Lakr233/Sentry?style=flat&label=" /> - 在你离开时对异常活动发出提醒的安全监控工具。
 - [Shieldxy](https://github.com/RockxyApp/Shieldxy) <img align="bottom" height="13" src="https://badgen.net/github/stars/RockxyApp/Shieldxy?style=flat&label=" /> - 可审计的开源应用防火墙，按应用、域名和策略监控并控制出站连接。
