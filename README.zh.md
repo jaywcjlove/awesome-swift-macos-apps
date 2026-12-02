@@ -1909,6 +1909,7 @@
 - [Translate Like Me](https://github.com/wiltodelta/translate-like-me) <img align="bottom" height="13" src="https://badgen.net/github/stars/wiltodelta/translate-like-me?style=flat&label=" /> - 快捷键翻译选中文本并原地替换，译文还会模仿你的写作风格。
 - [EasyYeelight](https://github.com/xs0521/EasyYeelight) <img align="bottom" height="13" src="https://badgen.net/github/stars/xs0521/EasyYeelight?style=flat&label=" /> - 非官方软件，支持便捷操作和控制 Yeelight 灯泡。
 - [ECheck](https://github.com/josejuanqm/ECheck) <img align="bottom" height="13" src="https://badgen.net/github/stars/josejuanqm/ECheck?style=flat&label=" /> - 用于 macOS 的小型工具，用于验证 epub 文件。
+- [Exeunt](https://github.com/Gentatsu/exeunt) <img align="bottom" height="13" src="https://badgen.net/github/stars/Gentatsu/exeunt?style=flat&label=" /> - 菜单栏工具，关闭应用最后一个窗口时自动退出整个应用。
 - [ExtendFS](https://github.com/kthchew/ExtendFS) <img align="bottom" height="13" src="https://badgen.net/github/stars/kthchew/ExtendFS?style=flat&label=" /> - 在 macOS Sequoia 及更高版本中，提供对 Linux ext2/3/4 文件系统的只读访问，无需内核扩展。
 - [FilePilot](https://github.com/birdyzzz/FilePilot) <img align="bottom" height="13" src="https://badgen.net/github/stars/birdyzzz/FilePilot?style=flat&label=" /> - 浏览、搜索与更换各类文件的默认打开程序，支持配置备份与恢复。
 - [FingerChord](https://github.com/heruoxin/FingerChord.app) <img align="bottom" height="13" src="https://badgen.net/github/stars/heruoxin/FingerChord.app?style=flat&label=" /> - 触控板手势工具，用原生手势完成 ⌘ 点击、关闭窗口和退出应用，带振动反馈，且不占用 Dock 或菜单栏图标。
