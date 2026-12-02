@@ -934,6 +934,7 @@
 ## 截图/屏幕录制
 
 - [TetherShot](https://github.com/apoorvdarshan/TetherShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/apoorvdarshan/TetherShot?style=flat&label=" /> - 通过 USB 或 Wi-Fi 捕获 iPhone 真实屏幕，并将像素级清晰的 PNG 图片保存到本地。
+- [Avora](https://github.com/halitsever/avora-screen-recorder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halitsever/avora-screen-recorder?style=flat&label=" /> - 屏幕录制工具，每次点击自动放大画面，平滑光标并可添加背景，支持字幕、摄像头和剪辑编辑。
 - [BetterCapture](https://github.com/jsattler/BetterCapture) <img align="bottom" height="13" src="https://badgen.net/github/stars/jsattler/BetterCapture?style=flat&label=" /> - 免费开源的专业屏幕录制工具。
 - [Mac-Monologue](https://github.com/alexanderpuschkinberlin/Mac-Monologue) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexanderpuschkinberlin/Mac-Monologue?style=flat&label=" /> - 一键录制个人出镜或带画中画的屏幕视频，支持绿幕抠像、暂停续录与端侧字幕。
 - [Capso](https://github.com/lzhgus/Capso) <img align="bottom" height="13" src="https://badgen.net/github/stars/lzhgus/Capso?style=flat&label=" /> - 集截图、录屏、标注、OCR 和贴屏展示于一体的工具。
