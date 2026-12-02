@@ -1321,6 +1321,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [MacPacker](https://github.com/sarensw/macpacker) <img align="bottom" height="13" src="https://badgen.net/github/stars/sarensw/macpacker?style=flat&label=" /> - Browse archives like folders, preview files without extracting, and drag out only the ones you need.
 - [Keka](https://github.com/aonez/Keka) <img align="bottom" height="13" src="https://badgen.net/github/stars/aonez/Keka?style=flat&label=" /> - Keka is a full featured file archiver, as easy as it can be.
 - [ShichiZip](https://github.com/idawnlight/ShichiZip) <img align="bottom" height="13" src="https://badgen.net/github/stars/idawnlight/ShichiZip?style=flat&label=" /> - 7-Zip-derived file archiver for compressing and extracting archives.
+- [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) <img align="bottom" height="13" src="https://badgen.net/github/stars/Camponotus-vagus/Squeeze7z?style=flat&label=" /> - Recompresses folders and archives into smaller 7z files after verifying content and size.
 - [Zipper](https://github.com/kshah00/zipper) <img align="bottom" height="13" src="https://badgen.net/github/stars/kshah00/zipper?style=flat&label=" /> - A simple and powerful file compression and decompression tool.
 
 ## Color Picker

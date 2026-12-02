@@ -1318,6 +1318,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [MacPacker](https://github.com/sarensw/macpacker) <img align="bottom" height="13" src="https://badgen.net/github/stars/sarensw/macpacker?style=flat&label=" /> - Arşivleri klasör gibi gezin, dosyaları çıkarmadan önizleyin ve yalnızca ihtiyacınız olanları sürükleyip dışarı alın.
 - [Keka](https://github.com/aonez/Keka) <img align="bottom" height="13" src="https://badgen.net/github/stars/aonez/Keka?style=flat&label=" /> - Keka, olabildiğince kolay kullanıma sahip tam özellikli bir dosya arşivleyicisidir.
 - [ShichiZip](https://github.com/idawnlight/ShichiZip) <img align="bottom" height="13" src="https://badgen.net/github/stars/idawnlight/ShichiZip?style=flat&label=" /> - Arşivleri sıkıştırmak ve çıkarmak için 7-Zip türevi dosya arşivleyici.
+- [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) <img align="bottom" height="13" src="https://badgen.net/github/stars/Camponotus-vagus/Squeeze7z?style=flat&label=" /> - İçeriği ve boyutu doğrulayıp klasörleri ve arşivleri daha küçük 7z dosyalarına sıkıştırır.
 - [Zipper](https://github.com/kshah00/zipper) <img align="bottom" height="13" src="https://badgen.net/github/stars/kshah00/zipper?style=flat&label=" /> - Basit ve güçlü bir dosya sıkıştırma ve açma aracı.
 
 ## Renk Seçiciler

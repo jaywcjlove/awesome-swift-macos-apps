@@ -2045,6 +2045,7 @@
 - [MacPacker](https://github.com/sarensw/macpacker) <img align="bottom" height="13" src="https://badgen.net/github/stars/sarensw/macpacker?style=flat&label=" /> - 像浏览文件夹一样浏览压缩包，无需解压即可预览文件，拖拽提取所需内容。
 - [Keka](https://github.com/aonez/Keka) <img align="bottom" height="13" src="https://badgen.net/github/stars/aonez/Keka?style=flat&label=" /> - Keka 是一个功能齐全的文件压缩工具，简单易用。
 - [ShichiZip](https://github.com/idawnlight/ShichiZip) <img align="bottom" height="13" src="https://badgen.net/github/stars/idawnlight/ShichiZip?style=flat&label=" /> - 基于 7-Zip 的压缩归档工具，用于压缩和解压文件。
+- [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) <img align="bottom" height="13" src="https://badgen.net/github/stars/Camponotus-vagus/Squeeze7z?style=flat&label=" /> - 将文件夹和压缩包重新压成更小的 7z 文件，并验证内容与体积。
 - [Zipper](https://github.com/kshah00/zipper) <img align="bottom" height="13" src="https://badgen.net/github/stars/kshah00/zipper?style=flat&label=" /> - 一款简洁强大的文件压缩解压工具。
 
 ## 颜色选择器
