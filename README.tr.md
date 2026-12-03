@@ -612,6 +612,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 ### Git
 
+- [Branchline](https://github.com/vladboyarinov1/branchline) <img align="bottom" height="13" src="https://badgen.net/github/stars/vladboyarinov1/branchline?style=flat&label=" /> - Farkları incelemek, dalları yönetmek ve değişiklikleri commit etmek için hafif bir Git arayüzü.
 - [FoldGit](https://github.com/dufu1991/foldgit) <img align="bottom" height="13" src="https://badgen.net/github/stars/dufu1991/foldgit?style=flat&label=" /> - Depoları, worktree'leri, farkları ve commit'leri yönetmek için yerel Git istemcisi.
 - [GPM](https://github.com/mtgto/GPM) <img align="bottom" height="13" src="https://badgen.net/github/stars/mtgto/GPM?style=flat&label=" /> - GitHub Projects'i kolayca yönetmek için macOS uygulaması.
 - [GitBlamePR](https://github.com/maoyama/GitBlamePR) <img align="bottom" height="13" src="https://badgen.net/github/stars/maoyama/GitBlamePR?style=flat&label=" /> - Bir dosyanın her satırını en son değiştiren pull request'i gösteren Mac uygulaması.

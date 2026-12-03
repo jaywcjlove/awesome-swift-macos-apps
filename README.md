@@ -613,6 +613,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ### Git
 
+- [Branchline](https://github.com/vladboyarinov1/branchline) <img align="bottom" height="13" src="https://badgen.net/github/stars/vladboyarinov1/branchline?style=flat&label=" /> - A lightweight Git GUI for reviewing diffs, managing branches, and committing changes.
 - [FoldGit](https://github.com/dufu1991/foldgit) <img align="bottom" height="13" src="https://badgen.net/github/stars/dufu1991/foldgit?style=flat&label=" /> - Native Git client for managing repositories, worktrees, diffs, and commits.
 - [GPM](https://github.com/mtgto/GPM) <img align="bottom" height="13" src="https://badgen.net/github/stars/mtgto/GPM?style=flat&label=" /> - macOS application for easily operating GitHub Projects.
 - [GitBlamePR](https://github.com/maoyama/GitBlamePR) <img align="bottom" height="13" src="https://badgen.net/github/stars/maoyama/GitBlamePR?style=flat&label=" /> - Mac app that shows pull request last modified each line of a file

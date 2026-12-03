@@ -610,6 +610,7 @@
 
 ### Git
 
+- [Branchline](https://github.com/vladboyarinov1/branchline) <img align="bottom" height="13" src="https://badgen.net/github/stars/vladboyarinov1/branchline?style=flat&label=" /> - 轻量 Git 图形客户端，可查看差异、管理分支并提交更改。
 - [FoldGit](https://github.com/dufu1991/foldgit) <img align="bottom" height="13" src="https://badgen.net/github/stars/dufu1991/foldgit?style=flat&label=" /> - 原生 Git 客户端，支持管理仓库与 worktree、查看差异和提交更改。
 - [GPM](https://github.com/mtgto/GPM) <img align="bottom" height="13" src="https://badgen.net/github/stars/mtgto/GPM?style=flat&label=" /> - 用于轻松操作 GitHub 项目的 macOS 应用。
 - [GitBlamePR](https://github.com/maoyama/GitBlamePR) <img align="bottom" height="13" src="https://badgen.net/github/stars/maoyama/GitBlamePR?style=flat&label=" /> - 显示每个文件中最后修改的行的 Mac 应用。
