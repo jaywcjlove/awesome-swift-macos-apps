@@ -934,6 +934,7 @@
 ## 截图/屏幕录制
 
 - [TetherShot](https://github.com/apoorvdarshan/TetherShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/apoorvdarshan/TetherShot?style=flat&label=" /> - 通过 USB 或 Wi-Fi 捕获 iPhone 真实屏幕，并将像素级清晰的 PNG 图片保存到本地。
+- [Avora](https://github.com/halitsever/avora-screen-recorder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halitsever/avora-screen-recorder?style=flat&label=" /> - 屏幕录制工具，每次点击自动放大画面，平滑光标并可添加背景，支持字幕、摄像头和剪辑编辑。
 - [BetterCapture](https://github.com/jsattler/BetterCapture) <img align="bottom" height="13" src="https://badgen.net/github/stars/jsattler/BetterCapture?style=flat&label=" /> - 免费开源的专业屏幕录制工具。
 - [Mac-Monologue](https://github.com/alexanderpuschkinberlin/Mac-Monologue) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexanderpuschkinberlin/Mac-Monologue?style=flat&label=" /> - 一键录制个人出镜或带画中画的屏幕视频，支持绿幕抠像、暂停续录与端侧字幕。
 - [Capso](https://github.com/lzhgus/Capso) <img align="bottom" height="13" src="https://badgen.net/github/stars/lzhgus/Capso?style=flat&label=" /> - 集截图、录屏、标注、OCR 和贴屏展示于一体的工具。
@@ -1036,6 +1037,7 @@
 - [Keyameleon](https://github.com/mastro993/keyameleon) <img align="bottom" height="13" src="https://badgen.net/github/stars/mastro993/keyameleon?style=flat&label=" /> - 根据当前使用的物理键盘自动切换输入法。
 - [Keyboard Backlight Limiter](https://github.com/dmartoon/MacBook-Keyboard-Backlight-Limiter) <img align="bottom" height="13" src="https://badgen.net/github/stars/dmartoon/MacBook-Keyboard-Backlight-Limiter?style=flat&label=" /> - 菜单栏工具，可限制键盘背光最高亮度，并通过环境光传感器决定背光的开启时机。
 - [Keyboard Overlay](https://github.com/zorth64/KeyboardOverlay) <img align="bottom" height="13" src="https://badgen.net/github/stars/zorth64/KeyboardOverlay?style=flat&label=" /> - 用于显示键盘布局和快捷键的透明屏幕覆盖层。
+- [KeyFlag](https://github.com/kurtcz/KeyFlag) <img align="bottom" height="13" src="https://badgen.net/github/stars/kurtcz/KeyFlag?style=flat&label=" /> - 以国旗、飘动的旗帜或国徽显示当前键盘布局，并可为每个应用记住所用的布局。
 - [KeyTandem](https://github.com/LONAHOM23/KeyTandem) <img align="bottom" height="13" src="https://badgen.net/github/stars/LONAHOM23/KeyTandem?style=flat&label=" /> - 按应用自动切换输入法，并通过全局快捷键打开应用或文件夹。
 - [Keyty](https://github.com/keytyapp/Keyty) <img align="bottom" height="13" src="https://badgen.net/github/stars/keytyapp/Keyty?style=flat&label=" /> - 用于录屏、演示和讲解场景的键盘与鼠标可视化工具。
 - [LockIME](https://github.com/oomol-lab/LockIME) <img align="bottom" height="13" src="https://badgen.net/github/stars/oomol-lab/LockIME?style=flat&label=" /> - 输入源锁定工具，可按全局、应用或浏览器 URL 固定输入法。
@@ -1805,6 +1807,7 @@
 
 ## 终端
 
+- [C2D Terminal](https://github.com/cemozbeyy/c2d-terminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/cemozbeyy/c2d-terminal?style=flat&label=" /> - 原生 AI 编程工作台，集成 Claude Code、Git、代码编辑器与真实终端。
 - [Console](https://github.com/macmade/Console) <img align="bottom" height="13" src="https://badgen.net/github/stars/macmade/Console?style=flat&label=" /> - macOS 控制台应用程序。
 - [CRTerminal](https://github.com/mbcltd/CRTerminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/mbcltd/CRTerminal?style=flat&label=" /> - 具有鲜明理念的终端模拟器，以现代方式管理和浏览标签页。
 - [Aster](https://github.com/rambocode/aster) <img align="bottom" height="13" src="https://badgen.net/github/stars/rambocode/aster?style=flat&label=" /> - 终端工作区，将 Ghostty 终端与文件、编辑器、预览并排摆放，支持递归分屏。
@@ -1834,6 +1837,7 @@
 - [Rig](https://github.com/backnotprop/rig) <img align="bottom" height="13" src="https://badgen.net/github/stars/backnotprop/rig?style=flat&label=" /> - 轻量 Ghostty 辅助工具，用于在不同项目中创建、聚焦、编排和追踪终端会话。
 - [SideTerminal](https://github.com/bunnysayzz/sideterminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/bunnysayzz/sideterminal?style=flat&label=" /> - 边缘滑出式侧边栏终端，鼠标轻触即滑入，离开即滑出，会话持久保持。
 - [SheepTerm](https://github.com/bestonehxh/SheepTerm) <img align="bottom" height="13" src="https://badgen.net/github/stars/bestonehxh/SheepTerm?style=flat&label=" /> - 集 SSH、串口和本地 Shell 于一体的终端客户端，支持设备感知高亮与 Web 管理界面。
+- [Tamio](https://github.com/zxfccmm4/tamio) <img align="bottom" height="13" src="https://badgen.net/github/stars/zxfccmm4/tamio?style=flat&label=" /> - 整合 SSH 终端、服务器监控、SFTP 文件管理与 AI 运维助手的跨 Apple 平台服务器管理工具。
 - [Tintpad](https://github.com/sorkila/tintpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/sorkila/tintpad?style=flat&label=" /> - 一键快捷键在对应仓库中打开终端，直接启动 Claude Code、Codex 或任意代理。
 - [Termio](https://github.com/termio-sh/termio) <img align="bottom" height="13" src="https://badgen.net/github/stars/termio-sh/termio?style=flat&label=" /> - 为 AI 编程打造的原生终端开发环境，可并排运行 Claude Code、Codex 和任意 CLI 智能体。
 - [terminal-pet](https://github.com/Zezoo123/terminal-pet) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zezoo123/terminal-pet?style=flat&label=" /> - 会对 Shell 操作做出反应的电子宠物伴侣。
@@ -1910,6 +1914,7 @@
 - [Easydict](https://github.com/tisfeng/Easydict) <img align="bottom" height="13" src="https://badgen.net/github/stars/tisfeng/Easydict?style=flat&label=" /> - 极简翻译神器，输入/划词/截图即译，多服务同查，开箱即用。
 - [Easy Write](https://github.com/onekapisch/easy-write) <img align="bottom" height="13" src="https://badgen.net/github/stars/onekapisch/easy-write?style=flat&label=" /> - 快捷键在任意位置翻译和改写文本，完全基于 Apple Intelligence 端侧处理。
 - [FloatTranslator](https://github.com/zorth64/FloatTranslator) <img align="bottom" height="13" src="https://badgen.net/github/stars/zorth64/FloatTranslator?style=flat&label=" /> - 悬浮翻译工具，可在其他应用上方快速翻译文本。
+- [Tlumach](https://github.com/jlab13/tlumach) <img align="bottom" height="13" src="https://badgen.net/github/stars/jlab13/tlumach?style=flat&label=" /> - 菜单栏翻译工具，可在任意应用用快捷键弹出选中文本的翻译面板。
 - [Translate Like Me](https://github.com/wiltodelta/translate-like-me) <img align="bottom" height="13" src="https://badgen.net/github/stars/wiltodelta/translate-like-me?style=flat&label=" /> - 快捷键翻译选中文本并原地替换，译文还会模仿你的写作风格。
 - [EasyYeelight](https://github.com/xs0521/EasyYeelight) <img align="bottom" height="13" src="https://badgen.net/github/stars/xs0521/EasyYeelight?style=flat&label=" /> - 非官方软件，支持便捷操作和控制 Yeelight 灯泡。
 - [ECheck](https://github.com/josejuanqm/ECheck) <img align="bottom" height="13" src="https://badgen.net/github/stars/josejuanqm/ECheck?style=flat&label=" /> - 用于 macOS 的小型工具，用于验证 epub 文件。
