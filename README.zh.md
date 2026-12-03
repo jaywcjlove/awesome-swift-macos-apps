@@ -197,7 +197,11 @@
 - [CanYouHearMe](https://github.com/rafaelSwi/CanYouHearMe) <img align="bottom" height="13" src="https://badgen.net/github/stars/rafaelSwi/CanYouHearMe?style=flat&label=" /> - 轻量简洁的麦克风自监听工具。
 - [Cadenza](https://github.com/DragonKingIO/Cadenza-voice) <img align="bottom" height="13" src="https://badgen.net/github/stars/DragonKingIO/Cadenza-voice?style=flat&label=" /> - 本地优先的语音输入工具，按住快捷键说话即可将文字输入光标处，也可选用云端识别。
 - [Carbon](https://github.com/AlexDemzz/carbon) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexDemzz/carbon?style=flat&label=" /> - 无需机器人或云端，在设备上转写会议并将每场会议保存为 Markdown 文件的菜单栏应用。
+<<<<<<< HEAD
 - [Corder](https://github.com/halinskiy/Corder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halinskiy/Corder?style=flat&label=" /> - 会议录音工具，将麦克风和通话声音分别录成两条音轨，无需机器人进入会议，并用 Whisper 在设备上完成转写。
+=======
+- [Corder](https://github.com/halinskiy/Corder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halinskiy/Corder?style=flat&label=" /> - 本地会议录音与转写工具，支持区分说话人且无需会议机器人加入。
+>>>>>>> 92b2d82 (Add Corder)
 - [Drama Studio](https://github.com/maralski/drama-studio) <img align="bottom" height="13" src="https://badgen.net/github/stars/maralski/drama-studio?style=flat&label=" /> - 在 Apple 芯片 Mac 上本地运行 Drama 3 文本转语音模型。
 - [Earshot](https://github.com/Bouliw/earshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/Bouliw/earshot?style=flat&label=" /> - 实时、完全在设备本地转录 Mac 上的任何应用，并标注说话人。
 - [Evoo](https://github.com/chndr-prksh/evoo) <img align="bottom" height="13" src="https://badgen.net/github/stars/chndr-prksh/evoo?style=flat&label=" /> - 完全本地运行的语音听写工具，将语音转为文字输入到光标处。
