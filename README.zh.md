@@ -617,6 +617,7 @@
 - [GithubNotify](https://github.com/erik/github-notify) <img align="bottom" height="13" src="https://badgen.net/github/stars/erik/github-notify?style=flat&label=" /> - 简单的 macOS 应用，当您有未读的 GitHub 通知时提醒您。
 - [Grove](https://github.com/codeacme17/grove) <img align="bottom" height="13" src="https://badgen.net/github/stars/codeacme17/grove?style=flat&label=" /> - Git worktree 的可视化主页，集中浏览、检视差异并跨项目切换分支。
 - [GitFlow](https://github.com/nicolas-arsenault/gitflow) <img align="bottom" height="13" src="https://badgen.net/github/stars/nicolas-arsenault/gitflow?style=flat&label=" /> - 专业级 Git 图形界面应用。
+- [Helmr](https://github.com/neelrocketbots/helmr) <img align="bottom" height="13" src="https://badgen.net/github/stars/neelrocketbots/helmr?style=flat&label=" /> - 将 Mac 变为 GitHub Actions 自托管 Runner，并管理运行状态的菜单栏工具。
 - [Octowatch](https://github.com/hbourget/octowatch) <img align="bottom" height="13" src="https://badgen.net/github/stars/hbourget/octowatch?style=flat&label=" /> - 实时监控 GitHub Actions 工作流运行的菜单栏工具。
 - [TeamStatus-for-GitHub](https://github.com/marcinreliga/TeamStatus-for-GitHub) <img align="bottom" height="13" src="https://badgen.net/github/stars/marcinreliga/TeamStatus-for-GitHub?style=flat&label=" /> - GitHub 团队代码审查状态跟踪工具。
 - [Changes](https://github.com/maoyama/Changes) <img align="bottom" height="13" src="https://badgen.net/github/stars/maoyama/Changes?style=flat&label=" /> - GUI Git 客户端。用清晰的用户界面和 AI 辅助替代 Git 命令行。
