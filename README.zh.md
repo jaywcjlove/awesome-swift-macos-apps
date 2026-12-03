@@ -1043,6 +1043,7 @@
 - [Keyboard Backlight Limiter](https://github.com/dmartoon/MacBook-Keyboard-Backlight-Limiter) <img align="bottom" height="13" src="https://badgen.net/github/stars/dmartoon/MacBook-Keyboard-Backlight-Limiter?style=flat&label=" /> - 菜单栏工具，可限制键盘背光最高亮度，并通过环境光传感器决定背光的开启时机。
 - [Keyboard Overlay](https://github.com/zorth64/KeyboardOverlay) <img align="bottom" height="13" src="https://badgen.net/github/stars/zorth64/KeyboardOverlay?style=flat&label=" /> - 用于显示键盘布局和快捷键的透明屏幕覆盖层。
 - [KeyFlag](https://github.com/kurtcz/KeyFlag) <img align="bottom" height="13" src="https://badgen.net/github/stars/kurtcz/KeyFlag?style=flat&label=" /> - 以国旗、飘动的旗帜或国徽显示当前键盘布局，并可为每个应用记住所用的布局。
+- [Keyly](https://github.com/hoaiphongdev/keyly) <img align="bottom" height="13" src="https://badgen.net/github/stars/hoaiphongdev/keyly?style=flat&label=" /> - 双击 Caps Lock 即可查看当前应用支持的键盘快捷键。
 - [KeyTandem](https://github.com/LONAHOM23/KeyTandem) <img align="bottom" height="13" src="https://badgen.net/github/stars/LONAHOM23/KeyTandem?style=flat&label=" /> - 按应用自动切换输入法，并通过全局快捷键打开应用或文件夹。
 - [Keyty](https://github.com/keytyapp/Keyty) <img align="bottom" height="13" src="https://badgen.net/github/stars/keytyapp/Keyty?style=flat&label=" /> - 用于录屏、演示和讲解场景的键盘与鼠标可视化工具。
 - [LockIME](https://github.com/oomol-lab/LockIME) <img align="bottom" height="13" src="https://badgen.net/github/stars/oomol-lab/LockIME?style=flat&label=" /> - 输入源锁定工具，可按全局、应用或浏览器 URL 固定输入法。
