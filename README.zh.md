@@ -1852,6 +1852,7 @@
 - [Tamio](https://github.com/zxfccmm4/tamio) <img align="bottom" height="13" src="https://badgen.net/github/stars/zxfccmm4/tamio?style=flat&label=" /> - 整合 SSH 终端、服务器监控、SFTP 文件管理与 AI 运维助手的跨 Apple 平台服务器管理工具。
 - [Tintpad](https://github.com/sorkila/tintpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/sorkila/tintpad?style=flat&label=" /> - 一键快捷键在对应仓库中打开终端，直接启动 Claude Code、Codex 或任意代理。
 - [Termio](https://github.com/termio-sh/termio) <img align="bottom" height="13" src="https://badgen.net/github/stars/termio-sh/termio?style=flat&label=" /> - 为 AI 编程打造的原生终端开发环境，可并排运行 Claude Code、Codex 和任意 CLI 智能体。
+- [Terminal](https://github.com/subpop/Terminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/subpop/Terminal?style=flat&label=" /> - 基于 SwiftUI 和 SwiftTerm 构建的原生终端模拟器。
 - [terminal-pet](https://github.com/Zezoo123/terminal-pet) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zezoo123/terminal-pet?style=flat&label=" /> - 会对 Shell 操作做出反应的电子宠物伴侣。
 - [Termstead](https://github.com/pkhorenyan/termstead) <img align="bottom" height="13" src="https://badgen.net/github/stars/pkhorenyan/termstead?style=flat&label=" /> - 原生 macOS SSH 客户端，支持树形会话、跳板主机与 SFTP，密码保存在钥匙串中。
 - [muty](https://github.com/degritsenko/muty) <img align="bottom" height="13" src="https://badgen.net/github/stars/degritsenko/muty?style=flat&label=" /> - 原生 SSH 客户端，支持保存会话，并可通过同一连接使用双栏 SFTP 文件浏览器。
