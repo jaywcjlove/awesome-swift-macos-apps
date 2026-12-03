@@ -1805,6 +1805,7 @@
 
 ## 终端
 
+- [C2D Terminal](https://github.com/cemozbeyy/c2d-terminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/cemozbeyy/c2d-terminal?style=flat&label=" /> - 原生 AI 编程工作台，集成 Claude Code、Git、代码编辑器与真实终端。
 - [Console](https://github.com/macmade/Console) <img align="bottom" height="13" src="https://badgen.net/github/stars/macmade/Console?style=flat&label=" /> - macOS 控制台应用程序。
 - [CRTerminal](https://github.com/mbcltd/CRTerminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/mbcltd/CRTerminal?style=flat&label=" /> - 具有鲜明理念的终端模拟器，以现代方式管理和浏览标签页。
 - [Aster](https://github.com/rambocode/aster) <img align="bottom" height="13" src="https://badgen.net/github/stars/rambocode/aster?style=flat&label=" /> - 终端工作区，将 Ghostty 终端与文件、编辑器、预览并排摆放，支持递归分屏。

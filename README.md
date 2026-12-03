@@ -1844,6 +1844,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Terminal
 
+- [C2D Terminal](https://github.com/cemozbeyy/c2d-terminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/cemozbeyy/c2d-terminal?style=flat&label=" /> - Native AI coding workspace combining Claude Code, Git, a code editor, and terminal.
 - [Console](https://github.com/macmade/Console) <img align="bottom" height="13" src="https://badgen.net/github/stars/macmade/Console?style=flat&label=" /> - macOS console application.
 - [CRTerminal](https://github.com/mbcltd/CRTerminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/mbcltd/CRTerminal?style=flat&label=" /> - Opinionated terminal emulator with a modern approach to navigating tabs.
 - [Aster](https://github.com/rambocode/aster) <img align="bottom" height="13" src="https://badgen.net/github/stars/rambocode/aster?style=flat&label=" /> - Terminal workspace placing Ghostty terminals beside files, editors, and previews with recursive splits.

@@ -1840,6 +1840,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 ## Terminal
 
+- [C2D Terminal](https://github.com/cemozbeyy/c2d-terminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/cemozbeyy/c2d-terminal?style=flat&label=" /> - Claude Code, Git, kod düzenleyici ve terminali birleştiren AI kodlama çalışma alanı.
 - [Console](https://github.com/macmade/Console) <img align="bottom" height="13" src="https://badgen.net/github/stars/macmade/Console?style=flat&label=" /> - macOS konsol uygulaması.
 - [CRTerminal](https://github.com/mbcltd/CRTerminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/mbcltd/CRTerminal?style=flat&label=" /> - Sekmeler arasında gezinmeye modern bir yaklaşım getiren özgün terminal öykünücüsü.
 - [Aster](https://github.com/rambocode/aster) <img align="bottom" height="13" src="https://badgen.net/github/stars/rambocode/aster?style=flat&label=" /> - Özyinelemeli bölünmelerle Ghostty terminallerini dosyaların, düzenleyicilerin ve önizlemelerin yanına yerleştiren terminal çalışma alanı.
