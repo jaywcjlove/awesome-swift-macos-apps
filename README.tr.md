@@ -341,6 +341,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Search](https://github.com/driceroland/Search) <img align="bottom" height="13" src="https://badgen.net/github/stars/driceroland/Search?style=flat&label=" /> - Yerleşik reklam engelleme, okuma modu ve sıkı gizlilik sunan hafif WebKit tarayıcısı.
 - [TabFlick](https://github.com/lifedever/TabFlick) <img align="bottom" height="13" src="https://badgen.net/github/stars/lifedever/TabFlick?style=flat&label=" /> - Google Chrome'a bir değiştirici katmanı ile son kullanılan sekmeler arası geçiş ekler.
 - [Web](https://github.com/nuance-dev/Web) <img align="bottom" height="13" src="https://badgen.net/github/stars/nuance-dev/Web?style=flat&label=" /> - SwiftUI ile geliştirilmiş hızlı, gizlilik odaklı ve yalnızca Apple Silicon destekli küçük bir yapay zeka destekli tarayıcı.
+- [Zigzag](https://github.com/ZigaoWang/zigzag) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZigaoWang/zigzag?style=flat&label=" /> - Kenar çubuğu ve sekme alanları sunan hafif, gizlilik odaklı tarayıcı.
 
 ## Sohbet
 

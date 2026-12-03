@@ -339,6 +339,7 @@
 - [Search](https://github.com/driceroland/Search) <img align="bottom" height="13" src="https://badgen.net/github/stars/driceroland/Search?style=flat&label=" /> - 轻量级 WebKit 浏览器，内置广告拦截、阅读模式，本地隐私优先。
 - [TabFlick](https://github.com/lifedever/TabFlick) <img align="bottom" height="13" src="https://badgen.net/github/stars/lifedever/TabFlick?style=flat&label=" /> - 为 Google Chrome 添加按最近使用顺序切换标签的能力，并带切换器浮层。
 - [Web](https://github.com/nuance-dev/Web) <img align="bottom" height="13" src="https://badgen.net/github/stars/nuance-dev/Web?style=flat&label=" /> - 原生 SwiftUI 打造的 AI 浏览器，小巧轻快，仅限 Apple Silicon。
+- [Zigzag](https://github.com/ZigaoWang/zigzag) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZigaoWang/zigzag?style=flat&label=" /> - 轻量、注重隐私的浏览器，采用侧边栏标签并支持 Space 分组。
 
 ## 聊天
 

@@ -342,6 +342,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Search](https://github.com/driceroland/Search) <img align="bottom" height="13" src="https://badgen.net/github/stars/driceroland/Search?style=flat&label=" /> - Lightweight WebKit browser with built-in ad blocking, reader mode, and strict privacy.
 - [TabFlick](https://github.com/lifedever/TabFlick) <img align="bottom" height="13" src="https://badgen.net/github/stars/lifedever/TabFlick?style=flat&label=" /> - Adds recently-used tab switching with a switcher overlay to Google Chrome.
 - [Web](https://github.com/nuance-dev/Web) <img align="bottom" height="13" src="https://badgen.net/github/stars/nuance-dev/Web?style=flat&label=" /> - A tiny AI-powered browser built with SwiftUI, fast, private, and Apple Silicon only.
+- [Zigzag](https://github.com/ZigaoWang/zigzag) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZigaoWang/zigzag?style=flat&label=" /> - Lightweight, privacy-focused browser with a sidebar and tab spaces.
 
 ## Chat
 
