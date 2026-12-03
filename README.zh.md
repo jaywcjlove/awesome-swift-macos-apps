@@ -1639,6 +1639,7 @@
 - [OpenClean](https://github.com/leoAnimesh/OpenClean) <img align="bottom" height="13" src="https://badgen.net/github/stars/leoAnimesh/OpenClean?style=flat&label=" /> - 可查看并撤销操作的 Mac 清理工具，安全移除不需要的文件。
 - [Radix](https://github.com/colinvkim/Radix) <img align="bottom" height="13" src="https://badgen.net/github/stars/colinvkim/Radix?style=flat&label=" /> - 快速磁盘空间分析工具，支持交互式旭日图与内置文件浏览器。
 - [Rake](https://github.com/JonasJoe233/rake-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/JonasJoe233/rake-mac?style=flat&label=" /> - 磁盘地图式清理工具，清理前逐块说明是什么，能识别 AI Agent 留下的虚拟机、缓存和本地模型，动手前先列出确切清单。
+- [RemoveMacAI](https://github.com/omlahore/RemoveMacAI) <img align="bottom" height="13" src="https://badgen.net/github/stars/omlahore/RemoveMacAI?style=flat&label=" /> - macOS 清理与设置工具，可关闭 Apple Intelligence、删除本地 AI 模型并精简系统功能。
 - [Uninstally](https://github.com/gostonx/uninstally) <img align="bottom" height="13" src="https://badgen.net/github/stars/gostonx/uninstally?style=flat&label=" /> - 卸载应用并清理残留文件，支持 Homebrew 包管理与 Finder 右键卸载。
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) <img align="bottom" height="13" src="https://badgen.net/github/stars/alienator88/Pearcleaner?style=flat&label=" /> - 应用清理卸载工具
 - [Peel](https://github.com/TuguiDragos/Peel) <img align="bottom" height="13" src="https://badgen.net/github/stars/TuguiDragos/Peel?style=flat&label=" /> - 连同应用留下的所有文件一起移除，告诉你每个文件为什么属于它，并把一切移到废纸篓，需要时还能放回。([Homepage](https://peel.tuguidragos.com/))
