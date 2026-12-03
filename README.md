@@ -900,6 +900,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Lavdeck](https://github.com/piedol/lavdeck) <img align="bottom" height="13" src="https://badgen.net/github/stars/piedol/lavdeck?style=flat&label=" /> - Unofficial companion for the DJI Mic Series Mobile RX that shows each mic's status and sets mono or stereo, gain and recording over USB.
 - [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zer0codestuff/OpenNaga?style=flat&label=" /> - Configure Razer Naga mouse buttons, DPI, and polling rate on macOS.
 - [RetinaLift](https://github.com/MhmdEssB/retinalift) <img align="bottom" height="13" src="https://badgen.net/github/stars/MhmdEssB/retinalift?style=flat&label=" /> - Retina-sharp text on 1440p external monitors, with automatic HDR and full brightness for full-screen video.
+- [USBview HS](https://github.com/poise52/USBview-HS) <img align="bottom" height="13" src="https://badgen.net/github/stars/poise52/USBview-HS?style=flat&label=" /> - Native USB device manager for viewing ports and hubs and reconnecting devices.
 
 ## Virtual Machines
 

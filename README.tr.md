@@ -899,6 +899,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Lavdeck](https://github.com/piedol/lavdeck) <img align="bottom" height="13" src="https://badgen.net/github/stars/piedol/lavdeck?style=flat&label=" /> - Her mikrofonun durumunu gösteren ve USB üzerinden mono veya stereo, kazanç ve kaydı ayarlayan DJI Mic Series Mobile RX için resmi olmayan yardımcı.
 - [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zer0codestuff/OpenNaga?style=flat&label=" /> - macOS'te Razer Naga fare düğmelerini, DPI ve yoklama hızını yapılandırın.
 - [RetinaLift](https://github.com/MhmdEssB/retinalift) <img align="bottom" height="13" src="https://badgen.net/github/stars/MhmdEssB/retinalift?style=flat&label=" /> - Tam ekran video için otomatik HDR ve tam parlaklıkla 1440p harici monitörlerde Retina keskinliğinde metin.
+- [USBview HS](https://github.com/poise52/USBview-HS) <img align="bottom" height="13" src="https://badgen.net/github/stars/poise52/USBview-HS?style=flat&label=" /> - Bağlantı noktaları ve hub'ları görüntüleyip cihazları yeniden bağlayan yerel USB yöneticisi.
 
 ## Sanal Makineler
 
