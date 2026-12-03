@@ -1245,6 +1245,7 @@
 - [Nightwatch](https://github.com/rsutcliffe/nightwatch) <img align="bottom" height="13" src="https://badgen.net/github/stars/rsutcliffe/nightwatch?style=flat&label=" /> - 天文拍摄菜单栏助手：告诉你今夜是否晴朗、适合长曝光，以及该对准哪些目标。
 - [SaneBar](https://github.com/sane-apps/SaneBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/sane-apps/SaneBar?style=flat&label=" /> - 菜单栏管理工具 — 隐藏与整理图标。
 - [SoundMax](https://github.com/snap-sites/SoundMax) <img align="bottom" height="13" src="https://badgen.net/github/stars/snap-sites/SoundMax?style=flat&label=" /> - 免费的开源 10 带系统均衡器 (EQ)。
+- [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) <img align="bottom" height="13" src="https://badgen.net/github/stars/DenisVisualStudio/SpaceGlance?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/DenisVisualStudio/SpaceGlance?style=flat&label=" /> - 在菜单栏（圆环、条形或数字）和桌面小组件里显示每块磁盘的已用和剩余空间。
 - [Stargazer Bar](https://github.com/jazzyalex/stargazer-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/jazzyalex/stargazer-bar?style=flat&label=" /> - 菜单栏小工具，可同时监控多个公开 GitHub 仓库的 Star 和 Release 下载量。
 - [Stash](https://github.com/brentc22/stash) <img align="bottom" height="13" src="https://badgen.net/github/stars/brentc22/stash?style=flat&label=" /> - 一键隐藏菜单栏图标的工具。
 - [Belay](https://github.com/PerfectoWeb/Belay) <img align="bottom" height="13" src="https://badgen.net/github/stars/PerfectoWeb/Belay?style=flat&label=" /> - 在 AI 代理工作时保持设备唤醒，内置对 Claude Code 的检测，并为 Codex CLI、Gemini CLI 和 Cline 提供预设。
