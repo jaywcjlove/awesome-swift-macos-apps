@@ -198,11 +198,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [CanYouHearMe](https://github.com/rafaelSwi/CanYouHearMe) <img align="bottom" height="13" src="https://badgen.net/github/stars/rafaelSwi/CanYouHearMe?style=flat&label=" /> - Lightweight tool for monitoring your own microphone input in real time.
 - [Cadenza](https://github.com/DragonKingIO/Cadenza-voice) <img align="bottom" height="13" src="https://badgen.net/github/stars/DragonKingIO/Cadenza-voice?style=flat&label=" /> - Local-first voice dictation that types speech at your cursor, with optional cloud recognition.
 - [Carbon](https://github.com/AlexDemzz/carbon) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexDemzz/carbon?style=flat&label=" /> - Menu bar app that transcribes meetings on device and saves each one as a Markdown file, with no bot and no cloud.
-<<<<<<< HEAD
-- [Corder](https://github.com/halinskiy/Corder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halinskiy/Corder?style=flat&label=" /> - Meeting recorder that keeps your mic and the call audio on separate tracks, with no bot in the call, and transcribes them on device with Whisper.
-=======
 - [Corder](https://github.com/halinskiy/Corder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halinskiy/Corder?style=flat&label=" /> - Local meeting recorder with speaker-separated transcription, no meeting bot required.
->>>>>>> 92b2d82 (Add Corder)
 - [Drama Studio](https://github.com/maralski/drama-studio) <img align="bottom" height="13" src="https://badgen.net/github/stars/maralski/drama-studio?style=flat&label=" /> - Runs the Drama 3 text-to-speech model locally on Apple silicon.
 - [Earshot](https://github.com/Bouliw/earshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/Bouliw/earshot?style=flat&label=" /> - Live, on-device transcription of any app on your Mac, with speaker names.
 - [Evoo](https://github.com/chndr-prksh/evoo) <img align="bottom" height="13" src="https://badgen.net/github/stars/chndr-prksh/evoo?style=flat&label=" /> - Offline voice dictation that types clean text at your cursor.
@@ -773,6 +769,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 - [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) <img align="bottom" height="13" src="https://badgen.net/github/stars/MarkEdit-app/MarkEdit?style=flat&label=" /> - A simple and efficient Markdown editor focused on pure writing experience.
 - [Clearly Markdown](https://github.com/Shpigford/clearly) <img align="bottom" height="13" src="https://badgen.net/github/stars/Shpigford/clearly?style=flat&label=" /> - Markdown editor with instant preview, syntax highlighting, and PDF export.
+- [dotPen](https://github.com/dotbrainhq/dotpen) <img align="bottom" height="13" src="https://badgen.net/github/stars/dotbrainhq/dotpen?style=flat&label=" /> - Markdown reader and review workspace for AI-generated docs with direct agent feedback.
 - [Downright](https://github.com/ezzy1630/Downright) <img align="bottom" height="13" src="https://badgen.net/github/stars/ezzy1630/Downright?style=flat&label=" /> - Native Markdown editor and reader with Quick Look, exact source editing, themes, math, and Mermaid.
 - [Downwrite](https://github.com/derrickwheals/downwrite) <img align="bottom" height="13" src="https://badgen.net/github/stars/derrickwheals/downwrite?style=flat&label=" /> - Native Markdown editor that hides syntax while reading and reveals it when editing.
 - [Edmund](https://github.com/I7T5/Edmund) <img align="bottom" height="13" src="https://badgen.net/github/stars/I7T5/Edmund?style=flat&label=" /> - Lightweight Markdown editor with live preview.

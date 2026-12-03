@@ -768,6 +768,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 - [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) <img align="bottom" height="13" src="https://badgen.net/github/stars/MarkEdit-app/MarkEdit?style=flat&label=" /> - Saf yazma deneyimine odaklanan basit ve verimli Markdown düzenleyici.
 - [Clearly Markdown](https://github.com/Shpigford/clearly) <img align="bottom" height="13" src="https://badgen.net/github/stars/Shpigford/clearly?style=flat&label=" /> - Anında önizleme, sözdizimi vurgulama ve PDF dışa aktarma özellikli Markdown düzenleyici.
+- [dotPen](https://github.com/dotbrainhq/dotpen) <img align="bottom" height="13" src="https://badgen.net/github/stars/dotbrainhq/dotpen?style=flat&label=" /> - Yapay zeka belgelerini inceleyip ajana doğrudan geri bildirim veren Markdown okuyucu.
 - [Downright](https://github.com/ezzy1630/Downright) <img align="bottom" height="13" src="https://badgen.net/github/stars/ezzy1630/Downright?style=flat&label=" /> - Quick Look, birebir kaynak düzenleme, temalar, matematik ve Mermaid destekli yerel Markdown düzenleyici ve okuyucu.
 - [Downwrite](https://github.com/derrickwheals/downwrite) <img align="bottom" height="13" src="https://badgen.net/github/stars/derrickwheals/downwrite?style=flat&label=" /> - Okurken sözdizimini gizleyen ve düzenlerken ortaya çıkaran yerel Markdown düzenleyici.
 - [Edmund](https://github.com/I7T5/Edmund) <img align="bottom" height="13" src="https://badgen.net/github/stars/I7T5/Edmund?style=flat&label=" /> - Canlı önizlemeli hafif Markdown düzenleyici.

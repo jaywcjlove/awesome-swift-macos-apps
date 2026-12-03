@@ -197,11 +197,7 @@
 - [CanYouHearMe](https://github.com/rafaelSwi/CanYouHearMe) <img align="bottom" height="13" src="https://badgen.net/github/stars/rafaelSwi/CanYouHearMe?style=flat&label=" /> - 轻量简洁的麦克风自监听工具。
 - [Cadenza](https://github.com/DragonKingIO/Cadenza-voice) <img align="bottom" height="13" src="https://badgen.net/github/stars/DragonKingIO/Cadenza-voice?style=flat&label=" /> - 本地优先的语音输入工具，按住快捷键说话即可将文字输入光标处，也可选用云端识别。
 - [Carbon](https://github.com/AlexDemzz/carbon) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexDemzz/carbon?style=flat&label=" /> - 无需机器人或云端，在设备上转写会议并将每场会议保存为 Markdown 文件的菜单栏应用。
-<<<<<<< HEAD
-- [Corder](https://github.com/halinskiy/Corder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halinskiy/Corder?style=flat&label=" /> - 会议录音工具，将麦克风和通话声音分别录成两条音轨，无需机器人进入会议，并用 Whisper 在设备上完成转写。
-=======
 - [Corder](https://github.com/halinskiy/Corder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halinskiy/Corder?style=flat&label=" /> - 本地会议录音与转写工具，支持区分说话人且无需会议机器人加入。
->>>>>>> 92b2d82 (Add Corder)
 - [Drama Studio](https://github.com/maralski/drama-studio) <img align="bottom" height="13" src="https://badgen.net/github/stars/maralski/drama-studio?style=flat&label=" /> - 在 Apple 芯片 Mac 上本地运行 Drama 3 文本转语音模型。
 - [Earshot](https://github.com/Bouliw/earshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/Bouliw/earshot?style=flat&label=" /> - 实时、完全在设备本地转录 Mac 上的任何应用，并标注说话人。
 - [Evoo](https://github.com/chndr-prksh/evoo) <img align="bottom" height="13" src="https://badgen.net/github/stars/chndr-prksh/evoo?style=flat&label=" /> - 完全本地运行的语音听写工具，将语音转为文字输入到光标处。
@@ -771,6 +767,7 @@
 
 - [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) <img align="bottom" height="13" src="https://badgen.net/github/stars/MarkEdit-app/MarkEdit?style=flat&label=" /> - 简洁高效的 Markdown 编辑器，专注于纯粹的写作体验。
 - [Clearly Markdown](https://github.com/Shpigford/clearly) <img align="bottom" height="13" src="https://badgen.net/github/stars/Shpigford/clearly?style=flat&label=" /> - 具备即时预览、语法高亮和 PDF 导出的 Markdown 编辑器。
+- [dotPen](https://github.com/dotbrainhq/dotpen) <img align="bottom" height="13" src="https://badgen.net/github/stars/dotbrainhq/dotpen?style=flat&label=" /> - Markdown 阅读与 AI 文档审阅工作台，可直接向编程助手反馈修改意见。
 - [Downright](https://github.com/ezzy1630/Downright) <img align="bottom" height="13" src="https://badgen.net/github/stars/ezzy1630/Downright?style=flat&label=" /> - 原生 Markdown 编辑器与阅读器，支持 Quick Look、精确源码编辑、主题、数学公式与 Mermaid 图表。
 - [Downwrite](https://github.com/derrickwheals/downwrite) <img align="bottom" height="13" src="https://badgen.net/github/stars/derrickwheals/downwrite?style=flat&label=" /> - 原生 Markdown 编辑器，阅读时隐藏语法标记，编辑时再显示。
 - [Edmund](https://github.com/I7T5/Edmund) <img align="bottom" height="13" src="https://badgen.net/github/stars/I7T5/Edmund?style=flat&label=" /> - 轻量级 Markdown 编辑器，支持实时预览。
