@@ -1320,6 +1320,7 @@
 
 ## 音乐
 
+- [AMR](https://github.com/1orgar/amr) <img align="bottom" height="13" src="https://badgen.net/github/stars/1orgar/amr?style=flat&label=" /> - 面向 Apple Music 的菜单栏无损音频服务端，支持自动切换 DAC 采样率、64 位 DSD256/PCM DSP、房间 Auto-PEQ 校准及手机与平板远程控制。
 - [Aural](https://github.com/kartik-venugopal/aural-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/kartik-venugopal/aural-player?style=flat&label=" /> - 音频文件播放器，灵感来自Winamp。
 - [Bòcan](https://github.com/bocan/bocan-music) <img align="bottom" height="13" src="https://badgen.net/github/stars/bocan/bocan-music?style=flat&label=" /> - 面向本地音乐库的离线播放器，支持无缝播放、DSP 效果链、ReplayGain 与多种格式。
 - [Cadence](https://github.com/alexandryasukaitisss-cmd/cadence-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexandryasukaitisss-cmd/cadence-macos?style=flat&label=" /> - 以键盘操作为主的原生 Apple Music 音乐库浏览应用。
