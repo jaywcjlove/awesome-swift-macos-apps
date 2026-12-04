@@ -1586,6 +1586,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Security
 
+- [Kage](https://gitlab.com/YKupriyanov/Kage) - Native macOS menu-bar network stealth and telemetry shield with DNS-over-TLS, RFC 8446 TLS SNI splitting, 9-feed threat sinkhole, compromised process freeze, and Mac stealer watchdog.
 - [fob](https://github.com/olivierzol/fob) <img align="bottom" height="13" src="https://badgen.net/github/stars/olivierzol/fob?style=flat&label=" /> - Secure Enclave-backed SSH key manager that restricts keys to approved hosts and authenticates with a single touch.
 - [ClearanceKit](https://github.com/craigjbass/clearancekit) <img align="bottom" height="13" src="https://badgen.net/github/stars/craigjbass/clearancekit?style=flat&label=" /> - File access control tool for protecting paths from unauthorized processes.
 - [Copy 2FA](https://github.com/stanczykwyatt/copy-2fa) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/copy-2fa?style=flat&label=" /> - Copy your newest 2FA code from Mail or Messages with one shortcut, plus a built-in Touch ID authenticator.
