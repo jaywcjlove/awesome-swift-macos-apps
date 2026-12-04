@@ -1958,6 +1958,7 @@
 - [Keyden](https://github.com/tasselx/Keyden) <img align="bottom" height="13" src="https://badgen.net/github/stars/tasselx/Keyden?style=flat&label=" /> - 简洁优雅的 macOS 菜单栏 TOTP 验证。
 - [Kipless](https://github.com/ShiinaLabs/Kipless) <img align="bottom" height="13" src="https://badgen.net/github/stars/ShiinaLabs/Kipless?style=flat&label=" /> - 菜单栏防休眠工具，提供 System、Display 和 Closed Lid 三种模式。
 - [Lunar](https://github.com/alin23/lunar) <img align="bottom" height="13" src="https://badgen.net/github/stars/alin23/lunar?style=flat&label=" /> - 为外部显示器提供智能自适应亮度调节。
+- [LuxCurve](https://github.com/nonml/LuxCurve) <img align="bottom" height="13" src="https://badgen.net/github/stars/nonml/LuxCurve?style=flat&label=" /> - 根据环境光自动调节屏幕亮度与色温。
 - [LightBoard](https://github.com/TejasKathuria/LightBoard) <img align="bottom" height="13" src="https://badgen.net/github/stars/TejasKathuria/LightBoard?style=flat&label=" /> - 为你的 MacBook 背光键盘添加炫酷的灯光效果。
 - [LittleClean](https://github.com/leibnizli/LittleClean) <img align="bottom" height="13" src="https://badgen.net/github/stars/leibnizli/LittleClean?style=flat&label=" /> - 智能清理与开发者工具管理器，完整卸载应用、清除缓存与残留，并可一览已安装的开发工具和环境。
 - [MoePeek](https://github.com/cosZone/MoePeek) <img align="bottom" height="13" src="https://badgen.net/github/stars/cosZone/MoePeek?style=flat&label=" /> - 轻量级划词翻译工具，基于设备端 Apple 翻译引擎。
