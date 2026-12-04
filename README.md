@@ -1349,6 +1349,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Music
 
+- [AMR](https://github.com/1orgar/amr) <img align="bottom" height="13" src="https://badgen.net/github/stars/1orgar/amr?style=flat&label=" /> - Menu bar server for Apple Music with automatic bit-perfect DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control.
 - [Aural](https://github.com/kartik-venugopal/aural-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/kartik-venugopal/aural-player?style=flat&label=" /> - An audio file player for macOS, inspired by Winamp.
 - [Bòcan](https://github.com/bocan/bocan-music) <img align="bottom" height="13" src="https://badgen.net/github/stars/bocan/bocan-music?style=flat&label=" /> - Offline music player for your own library with gapless playback, DSP, ReplayGain, and broad format support.
 - [Cadence](https://github.com/alexandryasukaitisss-cmd/cadence-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexandryasukaitisss-cmd/cadence-macos?style=flat&label=" /> - Keyboard-focused native app for browsing your Apple Music library.
