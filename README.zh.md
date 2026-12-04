@@ -1632,6 +1632,7 @@
 - [Harbofly](https://github.com/carloshpdoc/Harbofly) <img align="bottom" height="13" src="https://badgen.net/github/stars/carloshpdoc/Harbofly?style=flat&label=" /> - 菜单栏磁盘清理工具，自动扫描编译产物与缓存，一键安全清理。
 - [Headroom](https://github.com/Ryware/Headroom) <img align="bottom" height="13" src="https://badgen.net/github/stars/Ryware/Headroom?style=flat&label=" /> - 磁盘空间分析与可视化工具，帮助查找占用并清理文件。
 - [MAC-LIMPO](https://github.com/alexkads/MAC-LIMPO) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexkads/MAC-LIMPO?style=flat&label=" /> - 面向开发者的磁盘清理与空间分析工具，支持 2D/3D 矩形树图。
+- [Metanoia Clean](https://github.com/juanfraguirao/metanoia-clean) <img align="bottom" height="13" src="https://badgen.net/github/stars/juanfraguirao/metanoia-clean?style=flat&label=" /> - 免费开源的 macOS 系统清理与磁盘空间管理工具。
 - [Moler](https://github.com/niyongsheng/moler) <img align="bottom" height="13" src="https://badgen.net/github/stars/niyongsheng/moler?style=flat&label=" /> - 采用 NASA-Punk（航天朋克）视觉风格的磁盘清理与系统维护桌面应用。
 - [Roomy](https://github.com/mdanassaif/roomy) <img align="bottom" height="13" src="https://badgen.net/github/stars/mdanassaif/roomy?style=flat&label=" /> - 查看磁盘占用、安全清理空间，并在菜单栏中监控系统状态。
 - [Monolingual](https://github.com/IngmarStein/Monolingual) <img align="bottom" height="13" src="https://badgen.net/github/stars/IngmarStein/Monolingual?style=flat&label=" /> - 从 macOS 中删除不必要的语言资源。
