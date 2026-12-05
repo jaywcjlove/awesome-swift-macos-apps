@@ -731,6 +731,7 @@
 - [Cork](https://github.com/buresdv/Cork) <img align="bottom" height="13" src="https://badgen.net/github/stars/buresdv/Cork?style=flat&label=" /> - 一个用 SwiftUI 编写的快速 Homebrew 图形界面工具。
 - [Convoy](https://github.com/TheDynamicPunk/Convoy) <img align="bottom" height="13" src="https://badgen.net/github/stars/TheDynamicPunk/Convoy?style=flat&label=" /> - 浏览器集成下载管理器，支持多连接并行下载与断点续传。
 - [DownloadShortcut](https://github.com/jazzyjester/DownloadShortcut) <img align="bottom" height="13" src="https://badgen.net/github/stars/jazzyjester/DownloadShortcut?style=flat&label=" /> - 按下全局快捷键，确认链接即可将文件瞬间下载到 ~/Downloads，无需打开浏览器。
+- [Freshen](https://github.com/depthsky2016/freshen) <img align="bottom" height="13" src="https://badgen.net/github/stars/depthsky2016/freshen?style=flat&label=" /> - 更新「应用程序」里所有 App，新版取自各 App 自己的更新源、Homebrew、GitHub 或 App Store，旧版本保留 3 天可还原，附一份人工核对的 App 目录。
 - [Get It](https://github.com/Kevin-De-Koninck/Get-It) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kevin-De-Koninck/Get-It?style=flat&label=" /> - 支持多个网站的视频和音频下载工具。
 - [Harbor](https://github.com/thsnkhn/harbor) <img align="bottom" height="13" src="https://badgen.net/github/stars/thsnkhn/harbor?style=flat&label=" /> - 用于直接下载、磁力链接和 `.torrent` 文件的下载管理器。
 - [ipaverse](https://github.com/bahattinkoc/ipaverse) <img align="bottom" height="13" src="https://badgen.net/github/stars/bahattinkoc/ipaverse?style=flat&label=" /> - 用于下载和管理来自 App Store 的 iOS 应用。
