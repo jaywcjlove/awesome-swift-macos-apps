@@ -348,6 +348,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 ## Chat
 
 - [Beagle IM](https://github.com/tigase/beagle-im) <img align="bottom" height="13" src="https://badgen.net/github/stars/tigase/beagle-im?style=flat&label=" /> - Powerful XMPP client with support for file transfer, VoIP and end-to-end encryption.
+- [Bellcote](https://github.com/ahmetmemiguven/Bellcote) <img align="bottom" height="13" src="https://badgen.net/github/stars/ahmetmemiguven/Bellcote?style=flat&label=" /> - Read and reply to WhatsApp chats from the menu bar, in a native SwiftUI Liquid Glass popover.
 - [CopilotForXcode](https://github.com/github/CopilotForXcode) <img align="bottom" height="13" src="https://badgen.net/github/stars/github/CopilotForXcode?style=flat&label=" /> - Xcode extension for GitHub Copilot
 - [MessagesHistoryBrowser](https://github.com/glaurent/MessagesHistoryBrowser) <img align="bottom" height="13" src="https://badgen.net/github/stars/glaurent/MessagesHistoryBrowser?style=flat&label=" /> - Browse and search Messages.app history.
 - [HuggingChat](https://github.com/huggingface/chat-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/huggingface/chat-macOS?style=flat&label=" /> - Native chat interface for open-source language models.
