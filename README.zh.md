@@ -495,6 +495,7 @@
 - [Cap](https://github.com/bkelson/cap) <img align="bottom" height="13" src="https://badgen.net/github/stars/bkelson/cap?style=flat&label=" /> - Claude 订阅用量监控工具，显示已用额度、剩余用量和重置时间。
 - [Claude Codex Battery](https://github.com/dennykim123/claude-codex-battery) <img align="bottom" height="13" src="https://badgen.net/github/stars/dennykim123/claude-codex-battery?style=flat&label=" /> - 以电池图标展示 Claude Code 与 Codex 的用量限制 —— 绿色充足，红色告急。
 - [Claude Usage](https://github.com/Bread-bang/claude-usage) <img align="bottom" height="13" src="https://badgen.net/github/stars/Bread-bang/claude-usage?style=flat&label=" /> - 实时查看 Claude Code 各类用量，不耗 SDK 积分、不用打开程序。
+- [Claude Usage](https://github.com/botikadar/claude-usage-widget) <img align="bottom" height="13" src="https://badgen.net/github/stars/botikadar/claude-usage-widget?style=flat&label=" /> - 桌面悬浮小组件，实时查看 Claude 订阅额度与剩余用量。
 - [Codex Account Switcher](https://github.com/liuzhao1225/codex-account-switcher) <img align="bottom" height="13" src="https://badgen.net/github/stars/liuzhao1225/codex-account-switcher?style=flat&label=" /> - 在多个 Codex Desktop 与 CLI 账号间切换，并查看每周用量。
 - [CodexBar](https://github.com/steipete/CodexBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/steipete/CodexBar?style=flat&label=" /> - 无需登录即可查看 OpenAI Codex 和 Claude Code 的使用统计信息。
 - [CodexBar (bob-zebedy)](https://github.com/bob-zebedy/CodexBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/bob-zebedy/CodexBar?style=flat&label=" /> - 在菜单栏一眼查看本机 Codex 账号状态、额度、Token 用量与详细统计信息。
