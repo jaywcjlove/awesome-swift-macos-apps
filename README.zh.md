@@ -557,6 +557,7 @@
 - [TokenTracker](https://github.com/mm7894215/TokenTracker) <img align="bottom" height="13" src="https://badgen.net/github/stars/mm7894215/TokenTracker?style=flat&label=" /> - 本地优先的 token 用量与成本看板，覆盖 27 款 AI 编程工具，支持成就系统和可选桌面宠物。
 - [Usage4Claude](https://github.com/f-is-h/Usage4Claude) <img align="bottom" height="13" src="https://badgen.net/github/stars/f-is-h/Usage4Claude?style=flat&label=" /> - 实时监控 Claude AI 各项使用额度与配额周期的工具。
 - [UsageBar](https://github.com/methol/usage-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/methol/usage-bar?style=flat&label=" /> - 顶部状态栏实时显示 Claude 用量与剩余额度。
+- [Usagebar](https://github.com/betoxf/Usagebar) <img align="bottom" height="13" src="https://badgen.net/github/stars/betoxf/Usagebar?style=flat&label=" /> - 在菜单栏显示 Claude Code、Codex、Cursor、Kimi Code、z.ai、Qwen 和 DeepSeek 的用量限制及重置时间。
 - [UsageBeacon](https://github.com/David-Cohen974/usage-beacon) <img align="bottom" height="13" src="https://badgen.net/github/stars/David-Cohen974/usage-beacon?style=flat&label=" /> - 菜单栏 AI 预算追踪工具，显示每日可用额度、花费、通知、小组件和悬浮面板。
 - [UsageBoard](https://github.com/marsmay/UsageBoard) <img align="bottom" height="13" src="https://badgen.net/github/stars/marsmay/UsageBoard?style=flat&label=" /> - 以插件方式聚合 API、模型服务、搜索服务与代理服务等配额用量的看板工具。
 - [Codenotch](https://github.com/vinzdg/codenotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/vinzdg/codenotch?style=flat&label=" /> - 固定在屏幕边缘的状态条，显示各 AI 编码工具已消耗的会话额度，以及代理正在运行、已完成还是等待你的输入。
