@@ -839,6 +839,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [FinderRight](https://github.com/funny-dog/FinderRight) <img align="bottom" height="13" src="https://badgen.net/github/stars/funny-dog/FinderRight?style=flat&label=" /> - Add new-file, terminal, path-copy, and cut/paste actions to Finder's context menu.
 - [Duplicate Finder](https://github.com/powerwolf543/DuplicateFinder) <img align="bottom" height="13" src="https://badgen.net/github/stars/powerwolf543/DuplicateFinder?style=flat&label=" /> - Finder for duplicate files with matching names.
 - [DigUp](https://github.com/ARahim3/DigUp) <img align="bottom" height="13" src="https://badgen.net/github/stars/ARahim3/DigUp?style=flat&label=" /> - Semantic search app that finds files by their contents.
+- [Explorer](https://github.com/vp-k/explorer-for-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/vp-k/explorer-for-mac?style=flat&label=" /> - Native macOS file manager inspired by Windows 11 File Explorer.
 - [FiScript](https://github.com/Mortennn/FiScript) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mortennn/FiScript?style=flat&label=" /> - Execute custom scripts from the MacOS context menu (CTRL+click) in Finder.
 - [Finder Go](https://github.com/onmyway133/FinderGo) <img align="bottom" height="13" src="https://badgen.net/github/stars/onmyway133/FinderGo?style=flat&label=" /> - macOS app and Finder Sync Extension to open Terminal, iTerm, Hyper from Finder.
 - [Findly](https://github.com/rocavence/Findly-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/rocavence/Findly-app?style=flat&label=" /> - Menu bar app that opens a Finder-style file drawer from any screen edge.
@@ -944,6 +945,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Compositor](https://github.com/robbietilton/Compositor) <img align="bottom" height="13" src="https://badgen.net/github/stars/robbietilton/Compositor?style=flat&label=" /> - Free, open-source image editor aiming to be a full Photoshop alternative.
 - [Pathstitch](https://github.com/Mason363/Pathstitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mason363/Pathstitch?style=flat&label=" /> - CAD/CAM studio for leathercraft and pattern making, with DXF/SVG/PDF export and 3D model unfolding.
 - [Stitch](https://github.com/StitchDesign/Stitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/StitchDesign/Stitch?style=flat&label=" /> - Open-source, community-driven prototyping environment for building interactive app ideas.
+- [Tango](https://github.com/heyadam/tango) <img align="bottom" height="13" src="https://badgen.net/github/stars/heyadam/tango?style=flat&label=" /> - Interactive UI design and prototyping tool with visual logic nodes and live previews.
 - [ScrollSnap](https://github.com/Brkgng/ScrollSnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/Brkgng/ScrollSnap?style=flat&label=" /> - A macOS app for capturing and stitching scrolling screenshots.
 - [Grids](https://github.com/geragarazagh/grids) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/grids?style=flat&label=" /> - Grid overlay: halves, quarters, thirds, the golden ratio and an 8-pt grid over the whole screen; clicks pass through.
 
@@ -2100,6 +2102,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Network
 
+- [LanFi](https://github.com/zheltukheen/lanfi) <img align="bottom" height="13" src="https://badgen.net/github/stars/zheltukheen/lanfi?style=flat&label=" /> - Native macOS Wi-Fi analyzer and network diagnostic tool with device scanning and security checks.
 - [Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeyexz/louisa-wifi?style=flat&label=" /> - Menu bar app that connects to any Louisa Coffee's Wi-Fi, handling each store's different password.
 - [NetMeter](https://github.com/pr4th4meshh/net-meter) <img align="bottom" height="13" src="https://badgen.net/github/stars/pr4th4meshh/net-meter?style=flat&label=" /> - Menu bar monitor for live upload and download speeds.
 - [NetworkMonitor](https://github.com/kevinabouhanna/NetworkMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/kevinabouhanna/NetworkMonitor?style=flat&label=" /> - Menu bar monitor for live network speed and per-app daily data usage.

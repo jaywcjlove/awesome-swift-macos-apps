@@ -837,6 +837,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [FinderRight](https://github.com/funny-dog/FinderRight) <img align="bottom" height="13" src="https://badgen.net/github/stars/funny-dog/FinderRight?style=flat&label=" /> - Finder'ın bağlam menüsüne yeni dosya, terminal, yol kopyalama ve kes/yapıştır eylemleri ekleyin.
 - [Duplicate Finder](https://github.com/powerwolf543/DuplicateFinder) <img align="bottom" height="13" src="https://badgen.net/github/stars/powerwolf543/DuplicateFinder?style=flat&label=" /> - Eşleşen adlara sahip yinelenen dosyaları bulan araç.
 - [DigUp](https://github.com/ARahim3/DigUp) <img align="bottom" height="13" src="https://badgen.net/github/stars/ARahim3/DigUp?style=flat&label=" /> - Dosyaları içeriklerine göre bulan anlamsal arama uygulaması.
+- [Explorer](https://github.com/vp-k/explorer-for-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/vp-k/explorer-for-mac?style=flat&label=" /> - Windows 11 Dosya Gezgini'nden esinlenen yerel macOS dosya yöneticisi.
 - [FiScript](https://github.com/Mortennn/FiScript) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mortennn/FiScript?style=flat&label=" /> - Finder'daki macOS bağlam menüsünden (CTRL+tık) özel betikler çalıştırın.
 - [Finder Go](https://github.com/onmyway133/FinderGo) <img align="bottom" height="13" src="https://badgen.net/github/stars/onmyway133/FinderGo?style=flat&label=" /> - Finder'dan Terminal, iTerm, Hyper açmak için macOS uygulaması ve Finder Sync Uzantısı.
 - [Findly](https://github.com/rocavence/Findly-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/rocavence/Findly-app?style=flat&label=" /> - Herhangi bir ekran kenarından Finder tarzı bir dosya çekmecesi açan menü çubuğu uygulaması.
@@ -942,6 +943,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Compositor](https://github.com/robbietilton/Compositor) <img align="bottom" height="13" src="https://badgen.net/github/stars/robbietilton/Compositor?style=flat&label=" /> - Tam bir Photoshop alternatifi olmayı hedefleyen ücretsiz, açık kaynaklı görsel düzenleyici.
 - [Pathstitch](https://github.com/Mason363/Pathstitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mason363/Pathstitch?style=flat&label=" /> - DXF/SVG/PDF dışa aktarma ve 3B model açılımı sunan deri işçiliği ve kalıp çıkarma için CAD/CAM stüdyosu.
 - [Stitch](https://github.com/StitchDesign/Stitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/StitchDesign/Stitch?style=flat&label=" /> - Etkileşimli uygulama fikirleri oluşturmak için açık kaynaklı, topluluk odaklı prototipleme ortamı.
+- [Tango](https://github.com/heyadam/tango) <img align="bottom" height="13" src="https://badgen.net/github/stars/heyadam/tango?style=flat&label=" /> - Görsel mantık düğümleri ve canlı önizlemeyle etkileşimli arayüz tasarım aracı.
 - [ScrollSnap](https://github.com/Brkgng/ScrollSnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/Brkgng/ScrollSnap?style=flat&label=" /> - Kayan ekran görüntülerini yakalamak ve birleştirmek için macOS uygulaması.
 - [Grids](https://github.com/geragarazagh/grids) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/grids?style=flat&label=" /> - Izgara katmanı: tüm ekran üzerinde yarımlar, çeyrekler, üçte birler, altın oran ve 8 noktalı ızgara; tıklamalar alt katmana geçer.
 
@@ -2091,6 +2093,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 ## Ağ
 
+- [LanFi](https://github.com/zheltukheen/lanfi) <img align="bottom" height="13" src="https://badgen.net/github/stars/zheltukheen/lanfi?style=flat&label=" /> - Cihaz tarama ve güvenlik denetimli, yerel macOS Wi-Fi analiz ve ağ tanılama aracı.
 - [Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeyexz/louisa-wifi?style=flat&label=" /> - Her şubenin farklı parolasını yöneterek herhangi bir Louisa Coffee Wi-Fi ağına bağlanan menü çubuğu uygulaması.
 - [NetMeter](https://github.com/pr4th4meshh/net-meter) <img align="bottom" height="13" src="https://badgen.net/github/stars/pr4th4meshh/net-meter?style=flat&label=" /> - Canlı yükleme ve indirme hızları için menü çubuğu monitörü.
 - [NetworkMonitor](https://github.com/kevinabouhanna/NetworkMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/kevinabouhanna/NetworkMonitor?style=flat&label=" /> - Canlı ağ hızı ve uygulama başına günlük veri kullanımı için menü çubuğu monitörü.

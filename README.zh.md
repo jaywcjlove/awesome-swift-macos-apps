@@ -835,6 +835,7 @@
 - [FinderRight](https://github.com/funny-dog/FinderRight) <img align="bottom" height="13" src="https://badgen.net/github/stars/funny-dog/FinderRight?style=flat&label=" /> - 为 Finder 右键菜单添加新建文件、打开终端或编辑器、复制路径及剪切粘贴等操作。
 - [Duplicate Finder](https://github.com/powerwolf543/DuplicateFinder) <img align="bottom" height="13" src="https://badgen.net/github/stars/powerwolf543/DuplicateFinder?style=flat&label=" /> - 用于查找同名重复文件的工具。
 - [DigUp](https://github.com/ARahim3/DigUp) <img align="bottom" height="13" src="https://badgen.net/github/stars/ARahim3/DigUp?style=flat&label=" /> - 按文件内容进行语义搜索的工具。
+- [Explorer](https://github.com/vp-k/explorer-for-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/vp-k/explorer-for-mac?style=flat&label=" /> - 仿 Windows 11 文件资源管理器的原生 macOS 文件管理器。
 - [FiScript](https://github.com/Mortennn/FiScript) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mortennn/FiScript?style=flat&label=" /> - 从 macOS Finder 的上下文菜单（CTRL+单击）执行自定义脚本。
 - [Finder Go](https://github.com/onmyway133/FinderGo) <img align="bottom" height="13" src="https://badgen.net/github/stars/onmyway133/FinderGo?style=flat&label=" /> - macOS 应用程序和 Finder 同步扩展，用于从 Finder 打开 Terminal、iTerm、Hyper。
 - [Findly](https://github.com/rocavence/Findly-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/rocavence/Findly-app?style=flat&label=" /> - 可从屏幕边缘呼出的 Finder 风格文件抽屉菜单栏应用。
@@ -939,6 +940,7 @@
 - [Compositor](https://github.com/robbietilton/Compositor) <img align="bottom" height="13" src="https://badgen.net/github/stars/robbietilton/Compositor?style=flat&label=" /> - 免费开源的图像编辑器，目标是成为功能完备的 Photoshop 替代品。
 - [Pathstitch](https://github.com/Mason363/Pathstitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mason363/Pathstitch?style=flat&label=" /> - 皮艺和打版 CAD/CAM 工具，支持导出 DXF/SVG/PDF 及 3D 模型展开。
 - [Stitch](https://github.com/StitchDesign/Stitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/StitchDesign/Stitch?style=flat&label=" /> - 开源、社区驱动的原型设计环境，用于快速构建交互式应用创意。
+- [Tango](https://github.com/heyadam/tango) <img align="bottom" height="13" src="https://badgen.net/github/stars/heyadam/tango?style=flat&label=" /> - 交互式界面设计与原型工具，支持可视化逻辑节点和实时预览。
 - [ScrollSnap](https://github.com/Brkgng/ScrollSnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/Brkgng/ScrollSnap?style=flat&label=" /> - 捕捉和拼接滚动截图的 macOS 应用
 - [Grids](https://github.com/geragarazagh/grids) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/grids?style=flat&label=" /> - 网格叠加工具：在整个屏幕上叠加二分、四分、三分、黄金比例和 8pt 网格；点击可直接穿透。
 
@@ -2087,6 +2089,7 @@
 
 ## 网络
 
+- [LanFi](https://github.com/zheltukheen/lanfi) <img align="bottom" height="13" src="https://badgen.net/github/stars/zheltukheen/lanfi?style=flat&label=" /> - 原生 macOS Wi-Fi 分析与网络诊断工具，支持设备扫描和安全检测。
 - [Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeyexz/louisa-wifi?style=flat&label=" /> - 菜单栏应用，自动连接全台任何一家路易莎咖啡的 Wi-Fi，无需手动输入每家店不同的密码。
 - [NetMeter](https://github.com/pr4th4meshh/net-meter) <img align="bottom" height="13" src="https://badgen.net/github/stars/pr4th4meshh/net-meter?style=flat&label=" /> - 在菜单栏实时显示上传和下载速度。
 - [NetworkMonitor](https://github.com/kevinabouhanna/NetworkMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/kevinabouhanna/NetworkMonitor?style=flat&label=" /> - 在菜单栏实时显示网速和各应用的每日流量。
