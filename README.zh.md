@@ -2216,6 +2216,7 @@
 - [Tabnax](https://github.com/danmartuszewski/tabnax) <img align="bottom" height="13" src="https://badgen.net/github/stars/danmartuszewski/tabnax?style=flat&label=" /> - 键盘驱动的切换器，统一管理窗口、浏览器标签和应用，每个目标都有固定字母地址。
 - [Topit](https://github.com/lihaoyun6/Topit) <img align="bottom" height="13" src="https://badgen.net/github/stars/lihaoyun6/Topit?style=flat&label=" /> - 将任何窗口固定到屏幕顶部
 - [Tungsten Edge](https://github.com/moonbai-studio/tungsten-edge) <img align="bottom" height="13" src="https://badgen.net/github/stars/moonbai-studio/tungsten-edge?style=flat&label=" /> - 每窗口任务栏，一键切换任意窗口，界面清爽不杂乱。
+- [Unwindow](https://github.com/geragarazagh/unwindow) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/unwindow?style=flat&label=" /> - 窗口隐藏工具：按下快捷键，或按住修饰键点击任意窗口的最小化按钮，即可隐藏所有空间（包括全屏）中的每个窗口，只留桌面。
 - [WindowHop](https://github.com/martonpaulo/windowhop) <img align="bottom" height="13" src="https://badgen.net/github/stars/martonpaulo/windowhop?style=flat&label=" /> - 窗口级切换器，以大图标或实时预览在窗口之间快速切换。
 - [Window Layout Memory](https://github.com/wlzh/window-layout-memory) <img align="bottom" height="13" src="https://badgen.net/github/stars/wlzh/window-layout-memory?style=flat&label=" /> - 按显示器配置分别记忆窗口大小与位置，重新连接或重新登录后自动恢复布局。
 - [WindowShade](https://github.com/surfine/WindowShade) <img align="bottom" height="13" src="https://badgen.net/github/stars/surfine/WindowShade?style=flat&label=" /> - 双击标题栏，窗口就卷成停在原处的一条细栏，再双击即可展开。
