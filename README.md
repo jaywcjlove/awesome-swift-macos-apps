@@ -2105,6 +2105,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 ## Network
 
 - [LanFi](https://github.com/zheltukheen/lanfi) <img align="bottom" height="13" src="https://badgen.net/github/stars/zheltukheen/lanfi?style=flat&label=" /> - Native macOS Wi-Fi analyzer and network diagnostic tool with device scanning and security checks.
+- [GamePing](https://github.com/ProxedService/gameping-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/gameping-mac?style=flat&label=" /> - Menu bar app that pauses AWDL to reduce ping spikes in online games.
 - [Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeyexz/louisa-wifi?style=flat&label=" /> - Menu bar app that connects to any Louisa Coffee's Wi-Fi, handling each store's different password.
 - [NetMeter](https://github.com/pr4th4meshh/net-meter) <img align="bottom" height="13" src="https://badgen.net/github/stars/pr4th4meshh/net-meter?style=flat&label=" /> - Menu bar monitor for live upload and download speeds.
 - [NetworkMonitor](https://github.com/kevinabouhanna/NetworkMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/kevinabouhanna/NetworkMonitor?style=flat&label=" /> - Menu bar monitor for live network speed and per-app daily data usage.

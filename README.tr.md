@@ -2094,6 +2094,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 ## Ağ
 
 - [LanFi](https://github.com/zheltukheen/lanfi) <img align="bottom" height="13" src="https://badgen.net/github/stars/zheltukheen/lanfi?style=flat&label=" /> - Cihaz tarama ve güvenlik denetimli, yerel macOS Wi-Fi analiz ve ağ tanılama aracı.
+- [GamePing](https://github.com/ProxedService/gameping-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/gameping-mac?style=flat&label=" /> - Oyunlardaki ping sıçramalarını azaltmak için AWDL'yi duraklatan menü çubuğu uygulaması.
 - [Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeyexz/louisa-wifi?style=flat&label=" /> - Her şubenin farklı parolasını yöneterek herhangi bir Louisa Coffee Wi-Fi ağına bağlanan menü çubuğu uygulaması.
 - [NetMeter](https://github.com/pr4th4meshh/net-meter) <img align="bottom" height="13" src="https://badgen.net/github/stars/pr4th4meshh/net-meter?style=flat&label=" /> - Canlı yükleme ve indirme hızları için menü çubuğu monitörü.
 - [NetworkMonitor](https://github.com/kevinabouhanna/NetworkMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/kevinabouhanna/NetworkMonitor?style=flat&label=" /> - Canlı ağ hızı ve uygulama başına günlük veri kullanımı için menü çubuğu monitörü.
