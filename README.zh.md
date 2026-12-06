@@ -2151,6 +2151,7 @@
 - [Artify](https://github.com/NghiaTranUIT/artify-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/NghiaTranUIT/artify-macos?style=flat&label=" /> - 一款将 18 世纪艺术带给每个人的 macOS 应用程序。
 - [BingPaper](https://github.com/pengsrc/BingPaper) <img align="bottom" height="13" src="https://badgen.net/github/stars/pengsrc/BingPaper?style=flat&label=" /> - 使用 Bing 每日照片作为 macOS 上的壁纸。
 - [Haze](https://github.com/adrbn/haze) <img align="bottom" height="13" src="https://badgen.net/github/stars/adrbn/haze?style=flat&label=" /> - 动态壁纸与匹配屏保应用，提供 Metal 动态渐变效果。
+- [Laylakqor](https://github.com/Abbos29/laylakqor) <img align="bottom" height="13" src="https://badgen.net/github/stars/Abbos29/laylakqor?style=flat&label=" /> - 桌面飘雪装饰工具，支持天气联动、雪人互动和专注计时。
 - [Lucid](https://github.com/jedbrnth-eng/lucid-live-wallpaper) <img align="bottom" height="13" src="https://badgen.net/github/stars/jedbrnth-eng/lucid-live-wallpaper?style=flat&label=" /> - 在每个显示器上播放太空、自然与海洋 4K 动态壁纸循环，并支持 Apple Aerials 航拍壁纸。
 - [MagicWall](https://github.com/davidullo/magicwall) <img align="bottom" height="13" src="https://badgen.net/github/stars/davidullo/magicwall?style=flat&label=" /> - 原生 macOS 应用，可将本地视频设为轻量级动态壁纸。
 - [Muzei](https://github.com/naman14/Muzei-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/naman14/Muzei-macOS?style=flat&label=" /> - macOS 的 Muzei 壁纸应用程序。
