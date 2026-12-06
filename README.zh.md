@@ -948,7 +948,6 @@
 
 ## 截图/屏幕录制
 
-- [TetherShot](https://github.com/apoorvdarshan/TetherShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/apoorvdarshan/TetherShot?style=flat&label=" /> - 通过 USB 或 Wi-Fi 捕获 iPhone 真实屏幕，并将像素级清晰的 PNG 图片保存到本地。
 - [Avora](https://github.com/halitsever/avora-screen-recorder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halitsever/avora-screen-recorder?style=flat&label=" /> - 屏幕录制工具，每次点击自动放大画面，平滑光标并可添加背景，支持字幕、摄像头和剪辑编辑。
 - [BetterCapture](https://github.com/jsattler/BetterCapture) <img align="bottom" height="13" src="https://badgen.net/github/stars/jsattler/BetterCapture?style=flat&label=" /> - 免费开源的专业屏幕录制工具。
 - [Mac-Monologue](https://github.com/alexanderpuschkinberlin/Mac-Monologue) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexanderpuschkinberlin/Mac-Monologue?style=flat&label=" /> - 一键录制个人出镜或带画中画的屏幕视频，支持绿幕抠像、暂停续录与端侧字幕。
@@ -984,6 +983,7 @@
 - [PinShell](https://github.com/niyongsheng/PinShell) <img align="bottom" height="13" src="https://badgen.net/github/stars/niyongsheng/PinShell?style=flat&label=" /> - 可将任意本地 HTML 文件固定为全局置顶浮动窗口，支持点击穿透，适合用作录屏浮层和直播徽章。
 - [Pixlift](https://github.com/geragarazagh/pixlift) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/pixlift?style=flat&label=" /> - 截图与录屏，还可提取屏幕上的文字和颜色；每次截取可保存、复制到剪贴板或两者兼有。
 - [PrimeSnap](https://github.com/nivohavi/primesnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/nivohavi/primesnap?style=flat&label=" /> - 轻量级截图美化工具，支持截图、加框、标注、涂黑和复制。
+- [TetherShot](https://github.com/apoorvdarshan/TetherShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/apoorvdarshan/TetherShot?style=flat&label=" /> - 通过 USB 或 Wi-Fi 在 Mac 上截取 iPhone 和 Android 屏幕的工具。
 - [Topkit](https://github.com/taimansulimani/topkit) <img align="bottom" height="13" src="https://badgen.net/github/stars/taimansulimani/topkit?style=flat&label=" /> - 菜单栏工具，支持复制粘贴、演示标注，以及录制带标注的截图与视频，并可自定义全局快捷键。
 - [Sitch](https://github.com/phalladar/Sitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/phalladar/Sitch?style=flat&label=" /> - 免费的开源 Skitch 替代品：快捷键截屏、加上标志性箭头、模糊敏感信息，一键粘贴到 Slack。
 - [WE Screenshot](https://github.com/JaffarSk24/WE-Screenshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/JaffarSk24/WE-Screenshot?style=flat&label=" /> - 菜单栏截图工具，支持标注和按需上传至 Google 云端硬盘。
@@ -1680,6 +1680,7 @@
 - [Abendrot](https://github.com/matthewrball/abendrot) <img align="bottom" height="13" src="https://badgen.net/github/stars/matthewrball/abendrot?style=flat&label=" /> - 免费开源，在当地日落时温暖每一块显示器。
 - [Apple Juice](https://github.com/raphaelhanneken/apple-juice) <img align="bottom" height="13" src="https://badgen.net/github/stars/raphaelhanneken/apple-juice?style=flat&label=" /> - macOS 的高级电池监测工具。
 - [Ampere](https://github.com/az-code-lab/ampere) <img align="bottom" height="13" src="https://badgen.net/github/stars/az-code-lab/ampere?style=flat&label=" /> - 轻量级菜单栏应用，用于监控电池状态并在 Apple Silicon 设备上控制充电。
+- [Battery Alert](https://github.com/haridot04/battery-alert) <img align="bottom" height="13" src="https://badgen.net/github/stars/haridot04/battery-alert?style=flat&label=" /> - 用像素风格蝙蝠动画提醒电量不足的工具。
 - [Battery Hog](https://github.com/luke-fairbanks/BatteryHog) <img align="bottom" height="13" src="https://badgen.net/github/stars/luke-fairbanks/BatteryHog?style=flat&label=" /> - 按应用展示电池能耗，帮助找出并关闭最耗电的程序。
 - [Breaker](https://github.com/wata/Breaker) <img align="bottom" height="13" src="https://badgen.net/github/stars/wata/Breaker?style=flat&label=" /> - 监控你自己设置的 launchd 任务、cron 任务、文件夹操作和 SwiftBar 插件，出问题时立即通知。
 - [ChargeMonitor](https://github.com/CrashSystemZ/ChargeMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/CrashSystemZ/ChargeMonitor?style=flat&label=" /> - 用于查看电量状态、健康度和电源指标的电池监控工具。
