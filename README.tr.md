@@ -2102,6 +2102,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Paneshare](https://github.com/nexobe/paneshare) <img align="bottom" height="13" src="https://badgen.net/github/stars/nexobe/paneshare?style=flat&label=" /> - Mac'ler arasında uygulama pencerelerini yerel pencereler gibi paylaşır.
 - [Ping Warden](https://github.com/oliverames/ping-warden) <img align="bottom" height="13" src="https://badgen.net/github/stars/oliverames/ping-warden?style=flat&label=" /> - Oyunlar ve aramalar sırasında gecikmeyi azaltmak için Apple Wireless Direct Link'i duraklatılmış tutan menü çubuğu Mac uygulaması.
 - [TCP Viewer](https://github.com/ProxymanApp/TCPViewer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxymanApp/TCPViewer?style=flat&label=" /> - macOS üzerinde ağ paketlerini yakalar ve inceler.
+- [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/zapret2-mac?style=flat&label=" /> - YouTube ve Discord gibi sitelere yönelik DPI engellemelerini aşmaya yardımcı macOS ağ aracı.
 
 ## VPN ve Proxy
 

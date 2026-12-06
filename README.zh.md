@@ -2100,6 +2100,7 @@
 - [Paneshare](https://github.com/nexobe/paneshare) <img align="bottom" height="13" src="https://badgen.net/github/stars/nexobe/paneshare?style=flat&label=" /> - 在多台 Mac 之间以原生窗口共享单个窗口。
 - [Ping Warden](https://github.com/oliverames/ping-warden) <img align="bottom" height="13" src="https://badgen.net/github/stars/oliverames/ping-warden?style=flat&label=" /> - 菜单栏 Mac 应用，在游戏和通话期间暂停 Apple Wireless Direct Link，以降低网络延迟。
 - [TCP Viewer](https://github.com/ProxymanApp/TCPViewer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxymanApp/TCPViewer?style=flat&label=" /> - macOS 网络数据包捕获与解析工具。
+- [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/zapret2-mac?style=flat&label=" /> - 帮助绕过运营商 DPI 封锁、访问 YouTube 和 Discord 等网站的 macOS 网络工具。
 
 ## VPN & 代理
 

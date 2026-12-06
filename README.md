@@ -2113,6 +2113,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Paneshare](https://github.com/nexobe/paneshare) <img align="bottom" height="13" src="https://badgen.net/github/stars/nexobe/paneshare?style=flat&label=" /> - Share individual windows between Macs as native windows.
 - [Ping Warden](https://github.com/oliverames/ping-warden) <img align="bottom" height="13" src="https://badgen.net/github/stars/oliverames/ping-warden?style=flat&label=" /> - Menu bar Mac app that keeps Apple Wireless Direct Link paused to cut latency during games and calls
 - [TCP Viewer](https://github.com/ProxymanApp/TCPViewer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxymanApp/TCPViewer?style=flat&label=" /> - Captures and inspects network packets on macOS.
+- [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/zapret2-mac?style=flat&label=" /> - macOS network tool that helps bypass DPI-based blocks on sites like YouTube and Discord.
 
 ## VPN & Proxy
 
