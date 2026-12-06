@@ -826,6 +826,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 ## Finder
 
+- [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) <img align="bottom" height="13" src="https://badgen.net/github/stars/TursiThePanda/bamboo-files?style=flat&label=" /> - Yerel dosyaları ve SFTP, S3 gibi uzak sunucuları yöneten çift bölmeli dosya yöneticisi.
 - [cmdX](https://github.com/YONN2222/cmdX) <img align="bottom" height="13" src="https://badgen.net/github/stars/YONN2222/cmdX?style=flat&label=" /> - Finder'da dosyaları kesmek ve taşımak için ⌘X ve ⌘V kısayollarını ekler.
 - [Finder Grouping Assistant](https://github.com/myyccccc/Finder-Grouping-Assistant) <img align="bottom" height="13" src="https://badgen.net/github/stars/myyccccc/Finder-Grouping-Assistant?style=flat&label=" /> - Seçtiğiniz gruplama ve sıralamayı her Finder penceresine otomatik olarak uygulayan menü çubuğu uygulaması.
 - [Gocci](https://github.com/piro0919/gocci) <img align="bottom" height="13" src="https://badgen.net/github/stars/piro0919/gocci?style=flat&label=" /> - Google Drive'ı menü çubuğundan Finder'da herhangi bir yere bağlar.
