@@ -1175,6 +1175,7 @@
 - [KeyLit](https://github.com/vuongp/keylit) <img align="bottom" height="13" src="https://badgen.net/github/stars/vuongp/keylit?style=flat&label=" /> - 从菜单栏轻松调节键盘背光亮度。
 - [KeyMinder](https://github.com/dvdweyer/KeyMinder) <img align="bottom" height="13" src="https://badgen.net/github/stars/dvdweyer/KeyMinder?style=flat&label=" /> - 即时显示当前使用应用的键盘快捷键，并按菜单分组。
 - [LanGuard](https://github.com/roypadina/LanGuard) <img align="bottom" height="13" src="https://badgen.net/github/stars/roypadina/LanGuard?style=flat&label=" /> - 有线网络连接时自动关闭 Wi-Fi，拔掉网线后自动恢复。
+- [Laylakqor](https://github.com/Abbos29/laylakqor) <img align="bottom" height="13" src="https://badgen.net/github/stars/Abbos29/laylakqor?style=flat&label=" /> - 让桌面下雪：雪会积在窗口上，可以跟随真实天气，并以逐渐堆高的雪堆作为专注计时器。
 - [Lekh Flow](https://github.com/ibuhs/Lekh-flow) <img align="bottom" height="13" src="https://badgen.net/github/stars/ibuhs/Lekh-flow?style=flat&label=" /> - 支持全局快捷键和端侧识别的系统级语音听写工具。
 - [LidAwake](https://github.com/Vladimir-Podgornyi/LidAwake) <img align="bottom" height="13" src="https://badgen.net/github/stars/Vladimir-Podgornyi/LidAwake?style=flat&label=" /> - 菜单栏应用，可在合盖时保持 Mac 唤醒。
 - [LidOn](https://github.com/jayden0903/LidOn) <img align="bottom" height="13" src="https://badgen.net/github/stars/jayden0903/LidOn?style=flat&label=" /> - 合盖后仍让笔记本继续运行，无需外接显示器、充电器或 sudo。
