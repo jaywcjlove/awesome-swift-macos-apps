@@ -980,6 +980,7 @@
 - [Shotnix](https://github.com/OMARVII/Shotnix) <img align="bottom" height="13" src="https://badgen.net/github/stars/OMARVII/Shotnix?style=flat&label=" /> - 菜单栏截图与录屏工具，自带视频编辑器（按点击自动缩放、生成字幕），支持标注、贴图固定和文字提取。
 - [Snapzy](https://github.com/duongductrong/Snapzy) <img align="bottom" height="13" src="https://badgen.net/github/stars/duongductrong/Snapzy?style=flat&label=" /> - 开源截图、录屏、标注和编辑工具。
 - [Snappy](https://github.com/beqaabu/Snappy) <img align="bottom" height="13" src="https://badgen.net/github/stars/beqaabu/Snappy?style=flat&label=" /> - Ubuntu 风格截图工具，支持灵活截取、标注、模糊处理和文字识别。
+- [StepCast](https://github.com/zhanghucheng/stepcast) <img align="bottom" height="13" src="https://badgen.net/github/stars/zhanghucheng/stepcast?style=flat&label=" /> - 菜单栏截屏录制工具，可将点击操作自动转为带标注与隐私打码的步骤指南，并支持导出 HTML、PDF 和 WebM。([Homepage](https://stepcast.meloza.app))
 - [viewio](https://github.com/thisisommore/viewio) <img align="bottom" height="13" src="https://badgen.net/github/stars/thisisommore/viewio?style=flat&label=" /> - 电影级录屏工具，支持自动缩放、光标重绘、动态模糊、摄像头画中画与背景替换。
 - [PinShell](https://github.com/niyongsheng/PinShell) <img align="bottom" height="13" src="https://badgen.net/github/stars/niyongsheng/PinShell?style=flat&label=" /> - 可将任意本地 HTML 文件固定为全局置顶浮动窗口，支持点击穿透，适合用作录屏浮层和直播徽章。
 - [Pixlift](https://github.com/geragarazagh/pixlift) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/pixlift?style=flat&label=" /> - 截图与录屏，还可提取屏幕上的文字和颜色；每次截取可保存、复制到剪贴板或两者兼有。
