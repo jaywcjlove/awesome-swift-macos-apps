@@ -2117,6 +2117,7 @@
 - [ClashBar](https://github.com/Sitoi/ClashBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/Sitoi/ClashBar?style=flat&label=" /> - 由 mihomo 驱动的原生 macOS 菜单栏代理客户端。
 - [CatBar](https://github.com/QuentinHsu/cat-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/QuentinHsu/cat-bar?style=flat&label=" /> - 用于管理 mihomo 连接和系统代理的菜单栏工具。
 - [Macxelio](https://github.com/dalirnet/macxelio) <img align="bottom" height="13" src="https://badgen.net/github/stars/dalirnet/macxelio?style=flat&label=" /> - 由 Xray-core 驱动的菜单栏代理客户端，支持系统级代理与规则分流。
+- [Pax Connect](https://github.com/Moore-developers/pax-connect-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/Moore-developers/pax-connect-app?style=flat&label=" /> - 代理客户端，支持智能分流、隐私防泄漏、AI 网络诊断和 Token 成本统计。
 - [V2Mac](https://github.com/LordVersA/v2mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/LordVersA/v2mac?style=flat&label=" /> - 原生 macOS Xray-core 客户端，支持订阅并提供本地 SOCKS5 和 HTTP 代理。
 - [rvc-mac](https://github.com/riboseinc/cryptode-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/riboseinc/cryptode-mac?style=flat&label=" /> - Ribose VPN 客户端 macOS 菜单应用。
 - [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) <img align="bottom" height="13" src="https://badgen.net/github/stars/GeiserX/VPN-Bypass?style=flat&label=" /> - 菜单栏 VPN 分流工具，可为指定域名和服务绕过或强制使用 VPN。
