@@ -898,6 +898,7 @@
 - [Soju](https://github.com/BCD1210/soju) <img align="bottom" height="13" src="https://badgen.net/github/stars/BCD1210/soju?style=flat&label=" /> - 通过 Wine 和 Apple GPTK 在 Apple Silicon 上安装官方 Windows 版 Battle.net、Steam、Epic、GOG、EA app、Rockstar 和 Ubisoft Connect，并用 SwiftUI 游戏库统一管理所有游戏。
 - [Stop Stutter](https://github.com/burakgon/stop-stutter) <img align="bottom" height="13" src="https://badgen.net/github/stars/burakgon/stop-stutter?style=flat&label=" /> - 自动为 Moonlight、GeForce NOW、Parsec、Steam Link 等游戏串流应用提速，让画面更流畅、延迟更低。
 - [Sevoflurane](https://github.com/kageroumado/sevoflurane) <img align="bottom" height="13" src="https://badgen.net/github/stars/kageroumado/sevoflurane?style=flat&label=" /> - 提供类似 Proton 的 Steam 体验，在统一的原生界面中运行 Windows 和 macOS 游戏，自动配置兼容环境，并支持老游戏窗口缩放和画面超分辨率。
+- [DS WinPortSoft](https://github.com/dstudiolabs/ds-winportsoft) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-winportsoft?style=flat&label=" /> - 基于 Wine 的 Windows 游戏启动器，支持 Steam，带封面游戏库和独立容器，可选 D3DMetal、DXMT 或 DXVK 图形后端。
 
 ## 硬件
 

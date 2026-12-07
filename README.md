@@ -903,6 +903,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Soju](https://github.com/BCD1210/soju) <img align="bottom" height="13" src="https://badgen.net/github/stars/BCD1210/soju?style=flat&label=" /> - Installs the official Windows Battle.net, Steam, Epic, GOG, EA app, Rockstar and Ubisoft Connect clients on Apple Silicon through Wine and Apple's GPTK, with one SwiftUI library for all their games.
 - [Stop Stutter](https://github.com/burakgon/stop-stutter) <img align="bottom" height="13" src="https://badgen.net/github/stars/burakgon/stop-stutter?style=flat&label=" /> - Automatic boost that makes game streaming smoother and lower latency in Moonlight, GeForce NOW, Parsec, and Steam Link.
 - [Sevoflurane](https://github.com/kageroumado/sevoflurane) <img align="bottom" height="13" src="https://badgen.net/github/stars/kageroumado/sevoflurane?style=flat&label=" /> - Proton-like Steam experience with Windows and macOS games in one native interface, automatic compatibility setup, and resizing and upscaling for older games.
+- [DS WinPortSoft](https://github.com/dstudiolabs/ds-winportsoft) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-winportsoft?style=flat&label=" /> - Wine-based launcher for Windows games with Steam support, a cover-art library, separate bottles and a choice of D3DMetal, DXMT or DXVK graphics.
 
 ## Hardware
 
