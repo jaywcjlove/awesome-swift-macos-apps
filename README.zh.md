@@ -2134,6 +2134,7 @@
 - [HookCut](https://github.com/markksantos/HookCut) <img align="bottom" height="13" src="https://badgen.net/github/stars/markksantos/HookCut?style=flat&label=" /> - 借助 GPT-4o 或 Claude 在长播客和视频录音中找出精彩片段，并导出为 FCPXML、Premiere XML 或 EDL 时间线。([Homepage](https://nosleeplab.com/apps/hookcut))
 - [Quick Caption](https://github.com/LumingYin/Caption) <img align="bottom" height="13" src="https://badgen.net/github/stars/LumingYin/Caption?style=flat&label=" /> - 用于将媒体转录为 SRT、ASS 和 FCPXML 字幕的工具。
 - [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) <img align="bottom" height="13" src="https://badgen.net/github/stars/Bouliw/fcpxml-roughcut?style=flat&label=" /> - 把口播素材自动剪成可在 Final Cut Pro 中继续精修的粗剪，使用设备本地的 Whisper 转录，并由你选择的本地或云端模型决定剪辑点。
+- [VanishCam](https://github.com/Virtualriotc/Vanish-cam) <img align="bottom" height="13" src="https://badgen.net/github/stars/Virtualriotc/Vanish-cam?style=flat&label=" /> - 视频会议特效工具，通过手势在 3D 烟雾中消失或重新出现。
 - [Vid Quiz Creator](https://github.com/sahil-a/vidquizcreator) <img align="bottom" height="13" src="https://badgen.net/github/stars/sahil-a/vidquizcreator?style=flat&label=" /> - 用于将测验嵌入视频的工具。
 - [MarkerData](https://github.com/TheAcharya/MarkerData) <img align="bottom" height="13" src="https://badgen.net/github/stars/TheAcharya/MarkerData?style=flat&label=" /> - 为 Final Cut Pro 精心打造的先锋 Marker 提取应用。
 - [Tempo](https://github.com/samirpatil2000/Tempo) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirpatil2000/Tempo?style=flat&label=" /> - 视频变速与导出工具，支持多种质量选项。
