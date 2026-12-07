@@ -1290,6 +1290,7 @@
 
 - [Agent Island](https://github.com/Tiwari1999/Agent-Island) <img align="bottom" height="13" src="https://badgen.net/github/stars/Tiwari1999/Agent-Island?style=flat&label=" /> - 在 MacBook 刘海中显示 Claude Code、Codex、Cursor 等编程代理。
 - [Atoll](https://github.com/Ebullioscopic/Atoll) <img align="bottom" height="13" src="https://badgen.net/github/stars/Ebullioscopic/Atoll?style=flat&label=" /> - 把刘海区域变成可扩展的控制中心，集中处理媒体、实时活动、小组件和常用工具。
+- [Bartu](https://github.com/bvrtu/bartu) <img align="bottom" height="13" src="https://badgen.net/github/stars/bvrtu/bartu?style=flat&label=" /> - 将刘海变成多功能交互中心，整合通知、音乐控制、系统状态、文件暂存、剪贴板与 AI 编程助手状态。
 - [Brink](https://github.com/StepanBlaha/Brink) <img align="bottom" height="13" src="https://badgen.net/github/stars/StepanBlaha/Brink?style=flat&label=" /> - 屏幕边缘的刘海区域，悬停即可快速查看 Notion 页面与任务。
 - [CineNotch](https://github.com/NikOneZ1/cinenotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/NikOneZ1/cinenotch?style=flat&label=" /> - 将 Safari 和 Chrome 的画中画停靠到 MacBook 刘海中，避免视频挡住工作内容。
 - [Cumba](https://github.com/LJASP-studio/Cumba) <img align="bottom" height="13" src="https://badgen.net/github/stars/LJASP-studio/Cumba?style=flat&label=" /> - 将 MacBook 刘海变成可自定义主题的面板，显示正在播放的内容、Claude Code 和 Codex 的动态，以及日历、天气、剪贴板历史等小组件。
