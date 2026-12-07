@@ -309,6 +309,7 @@
 - [Utter](https://github.com/h3x-levi/Utter) <img align="bottom" height="13" src="https://badgen.net/github/stars/h3x-levi/Utter?style=flat&label=" /> - Mac 上的本地语音听写：按住按键说话，松开后文字出现在光标处，离线可用、无需账户。
 - [STT](https://github.com/geragarazagh/stt) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/stt?style=flat&label=" /> - 听写应用：语音由本地模型在 Mac 上识别，文字出现在光标所在位置。
 - [TTS](https://github.com/geragarazagh/tts) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/tts?style=flat&label=" /> - 文字转语音应用，用 macOS 的语音（包括 Siri 语音）朗读文本，并保存为 MP3。
+- [DS TalkPrint](https://github.com/dstudiolabs/ds-talkprint) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-talkprint?style=flat&label=" /> - 按住 ⌥ 说话、松开即在光标处输入文字的语音输入工具，使用本地 Whisper 识别。
 
 ## 备份
 
@@ -569,6 +570,7 @@
 - [Pulse (qunqin24)](https://github.com/qunqin24/Pulse) <img align="bottom" height="13" src="https://badgen.net/github/stars/qunqin24/Pulse?style=flat&label=" /> - 以停靠屏幕边缘的圆环显示 AI 编程服务剩余额度，支持 Claude Code、Codex、Cursor、Copilot 等 70 多个服务。
 - [Yardlet](https://github.com/zzunkie/yardlet) <img align="bottom" height="13" src="https://badgen.net/github/stars/zzunkie/yardlet?style=flat&label=" /> - 在项目工作区中并排运行 Codex、Claude Code 等编程代理。
 - [Agentch](https://github.com/Osmait/agentch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Osmait/agentch?style=flat&label=" /> - 常驻 MacBook 刘海，显示 Claude Code、Codex、Cursor、GitHub Copilot 等 AI 编程订阅的剩余额度及重置时间；无需账号，不依赖服务器。
+- [DS AiLimitControl](https://github.com/dstudiolabs/ds-ailimitcontrol) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-ailimitcontrol?style=flat&label=" /> - 在菜单栏显示 Claude 与 ChatGPT（Codex）订阅的每周及 5 小时剩余额度，直接使用本机已有的 Claude Code 和 Codex 登录。
 
 ### AI 代理监控
 
@@ -990,6 +992,7 @@
 - [Topkit](https://github.com/taimansulimani/topkit) <img align="bottom" height="13" src="https://badgen.net/github/stars/taimansulimani/topkit?style=flat&label=" /> - 菜单栏工具，支持复制粘贴、演示标注，以及录制带标注的截图与视频，并可自定义全局快捷键。
 - [Sitch](https://github.com/phalladar/Sitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/phalladar/Sitch?style=flat&label=" /> - 免费的开源 Skitch 替代品：快捷键截屏、加上标志性箭头、模糊敏感信息，一键粘贴到 Slack。
 - [WE Screenshot](https://github.com/JaffarSk24/WE-Screenshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/JaffarSk24/WE-Screenshot?style=flat&label=" /> - 菜单栏截图工具，支持标注和按需上传至 Google 云端硬盘。
+- [DS PrintScreen](https://github.com/dstudiolabs/ds-printscreen) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-printscreen?style=flat&label=" /> - 区域截图工具，提供箭头、方框、画笔、荧光笔和文字标注，选区时冻结屏幕，缩略图可直接拖拽。
 
 ## IDE
 
@@ -1287,6 +1290,7 @@
 - [Zonedial](https://github.com/gostonx/Zonedial) <img align="bottom" height="13" src="https://badgen.net/github/stars/gostonx/Zonedial?style=flat&label=" /> - 轻量菜单栏应用，一目了然地追踪多个时区的时间。
 - [AirStats](https://github.com/byrencheema/airstats) <img align="bottom" height="13" src="https://badgen.net/github/stars/byrencheema/airstats?style=flat&label=" /> - 超轻量菜单栏系统监控器，涵盖 CPU、内存、GPU、网络、磁盘、电池、温度、进程与主机等系统统计信息。
 - [StandLock](https://github.com/yagizdo/standlock) <img align="bottom" height="13" src="https://badgen.net/github/stars/yagizdo/standlock?style=flat&label=" /> - 菜单栏休息计时器，在你起身前锁定屏幕，会议和通话期间自动跳过休息。
+- [DS NotSleep](https://github.com/dstudiolabs/ds-notsleep) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-notsleep?style=flat&label=" /> - 通过在系统层面禁用睡眠，让 MacBook 合盖后继续工作，内置屏幕自动关闭。
 
 ## 刘海应用
 
@@ -2107,6 +2111,7 @@
 - [Ping Warden](https://github.com/oliverames/ping-warden) <img align="bottom" height="13" src="https://badgen.net/github/stars/oliverames/ping-warden?style=flat&label=" /> - 菜单栏 Mac 应用，在游戏和通话期间暂停 Apple Wireless Direct Link，以降低网络延迟。
 - [TCP Viewer](https://github.com/ProxymanApp/TCPViewer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxymanApp/TCPViewer?style=flat&label=" /> - macOS 网络数据包捕获与解析工具。
 - [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/zapret2-mac?style=flat&label=" /> - 帮助绕过运营商 DPI 封锁、访问 YouTube 和 Discord 等网站的 macOS 网络工具。
+- [DS ByteControl](https://github.com/dstudiolabs/ds-bytecontrol) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-bytecontrol?style=flat&label=" /> - 菜单栏网速与流量监控，显示当前速度及每日、每月用量，使用手机热点流量时给出提醒。
 
 ## VPN & 代理
 

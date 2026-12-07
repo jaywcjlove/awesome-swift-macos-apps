@@ -312,6 +312,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Utter](https://github.com/h3x-levi/Utter) <img align="bottom" height="13" src="https://badgen.net/github/stars/h3x-levi/Utter?style=flat&label=" /> - Voice dictation for Mac that runs on-device: hold a key, speak, words appear at the cursor.
 - [STT](https://github.com/geragarazagh/stt) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/stt?style=flat&label=" /> - Dictation app: speech is recognized on the Mac by a local model, and the text appears where the cursor is.
 - [TTS](https://github.com/geragarazagh/tts) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/tts?style=flat&label=" /> - Text to speech app that reads text aloud with the voices of macOS, Siri’s included, and saves it as MP3.
+- [DS TalkPrint](https://github.com/dstudiolabs/ds-talkprint) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-talkprint?style=flat&label=" /> - Push-to-talk dictation: hold ⌥, speak, release, and the text is typed at the cursor, with on-device Whisper recognition.
 
 ## Backup
 
@@ -574,6 +575,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Pulse (qunqin24)](https://github.com/qunqin24/Pulse) <img align="bottom" height="13" src="https://badgen.net/github/stars/qunqin24/Pulse?style=flat&label=" /> - Shows remaining AI coding quota as an edge ring for 70+ tools like Claude Code, Codex, and Cursor.
 - [Yardlet](https://github.com/zzunkie/yardlet) <img align="bottom" height="13" src="https://badgen.net/github/stars/zzunkie/yardlet?style=flat&label=" /> - Run Codex, Claude Code, and other coding agents side by side in project workspaces.
 - [Agentch](https://github.com/Osmait/agentch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Osmait/agentch?style=flat&label=" /> - Lives in the MacBook notch and shows how much is left of your Claude Code, Codex, Cursor, GitHub Copilot and other AI coding subscriptions, with reset times; no account or servers.
+- [DS AiLimitControl](https://github.com/dstudiolabs/ds-ailimitcontrol) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-ailimitcontrol?style=flat&label=" /> - Shows the remaining weekly and 5-hour Claude and ChatGPT (Codex) subscription limits in the menu bar, using the existing Claude Code and Codex sign-in.
 
 ## AI Agent Monitoring
 
@@ -997,6 +999,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Sitch](https://github.com/phalladar/Sitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/phalladar/Sitch?style=flat&label=" /> - Free Skitch alternative: hotkey capture, iconic arrow, blur, and paste straight into Slack.
 - [WE Screenshot](https://github.com/JaffarSk24/WE-Screenshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/JaffarSk24/WE-Screenshot?style=flat&label=" /> - Menu bar screenshot tool with annotation and optional Google Drive upload.
 - [OhMyShot](https://github.com/MMFoundation/OhMyShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/MMFoundation/OhMyShot?style=flat&label=" /> - Native menu bar tool for screenshots, scrolling capture, annotation, pinning, screen recording with Studio auto-zoom, and on-device OCR. ([Homepage](https://www.ohmyshot.org/))
+- [DS PrintScreen](https://github.com/dstudiolabs/ds-printscreen) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-printscreen?style=flat&label=" /> - Area screenshot tool with arrow, box, pen, highlighter and text tools, a frozen screen while selecting and a draggable thumbnail.
 
 ## IDE
 
@@ -1297,6 +1300,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Zonedial](https://github.com/gostonx/Zonedial) <img align="bottom" height="13" src="https://badgen.net/github/stars/gostonx/Zonedial?style=flat&label=" /> - Lightweight menu bar app for tracking time across multiple time zones at a glance.
 - [AirStats](https://github.com/byrencheema/airstats) <img align="bottom" height="13" src="https://badgen.net/github/stars/byrencheema/airstats?style=flat&label=" /> - Ultra-lightweight menu bar system monitor for CPU, memory, GPU, network, disk, battery, temperature, process, and host stats.
 - [StandLock](https://github.com/yagizdo/standlock) <img align="bottom" height="13" src="https://badgen.net/github/stars/yagizdo/standlock?style=flat&label=" /> - Menu bar break timer that locks the screen until you stand up, skipping breaks during meetings and calls.
+- [DS NotSleep](https://github.com/dstudiolabs/ds-notsleep) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-notsleep?style=flat&label=" /> - Keeps a MacBook working with the lid closed by disabling system sleep, while the built-in display turns off.
 ## Notch App
 
 - [Agent Island](https://github.com/Tiwari1999/Agent-Island) <img align="bottom" height="13" src="https://badgen.net/github/stars/Tiwari1999/Agent-Island?style=flat&label=" /> - Shows coding agents like Claude Code, Codex, and Cursor in your MacBook notch.
@@ -2120,6 +2124,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Ping Warden](https://github.com/oliverames/ping-warden) <img align="bottom" height="13" src="https://badgen.net/github/stars/oliverames/ping-warden?style=flat&label=" /> - Menu bar Mac app that keeps Apple Wireless Direct Link paused to cut latency during games and calls
 - [TCP Viewer](https://github.com/ProxymanApp/TCPViewer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxymanApp/TCPViewer?style=flat&label=" /> - Captures and inspects network packets on macOS.
 - [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/zapret2-mac?style=flat&label=" /> - macOS network tool that helps bypass DPI-based blocks on sites like YouTube and Discord.
+- [DS ByteControl](https://github.com/dstudiolabs/ds-bytecontrol) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-bytecontrol?style=flat&label=" /> - Menu bar monitor for current network speed and daily and monthly data usage that warns when the Mac is on a phone's mobile data.
 
 ## VPN & Proxy
 
