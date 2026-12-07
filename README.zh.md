@@ -715,6 +715,7 @@
 - [Localization Editor](https://github.com/igorkulman/iOSLocalizationEditor) <img align="bottom" height="13" src="https://badgen.net/github/stars/igorkulman/iOSLocalizationEditor?style=flat&label=" /> - 支持并排编辑翻译内容的应用本地化编辑器。
 - [Localizations](https://github.com/e7711bbear/Localizations) <img align="bottom" height="13" src="https://badgen.net/github/stars/e7711bbear/Localizations?style=flat&label=" /> - Xcode `.strings` 本地化文件管理工具。
 - [Menubar Colors](https://github.com/nvzqz/Menubar-Colors) <img align="bottom" height="13" src="https://badgen.net/github/stars/nvzqz/Menubar-Colors?style=flat&label=" /> - 便于访问系统颜色面板的 macOS 应用。
+- [LocationPilot](https://github.com/mark-yuken/LocationPilot) <img align="bottom" height="13" src="https://badgen.net/github/stars/mark-yuken/LocationPilot?style=flat&label=" /> - 在 Mac 上模拟 iPhone 的 GPS 定位，可定点或沿地图上画的路线按设定配速移动，基于 Xcode 的 devicectl。
 - [NeoSimulator](https://github.com/lynnswap/NeoSimulator) <img align="bottom" height="13" src="https://badgen.net/github/stars/lynnswap/NeoSimulator?style=flat&label=" /> - 轻量级模拟器，支持 iPhone、iPad、Apple Watch、Apple TV 和 Apple Vision Pro。
 - [Notarize](https://github.com/macmade/Notarize) <img align="bottom" height="13" src="https://badgen.net/github/stars/macmade/Notarize?style=flat&label=" /> - 用于 macOS 的 notarization 状态监控工具，支持多个开发者帐户。
 - [PodsUpdater](https://github.com/kizitonwose/PodsUpdater) <img align="bottom" height="13" src="https://badgen.net/github/stars/kizitonwose/PodsUpdater?style=flat&label=" /> - 帮助您管理 Podfile 中依赖关系版本的 macOS 应用。
