@@ -1309,6 +1309,7 @@
 - [Perry](https://github.com/hridaya423/perry) <img align="bottom" height="13" src="https://badgen.net/github/stars/hridaya423/perry?style=flat&label=" /> - 在任意应用中提问如何操作，Perry 会从刘海处指出要点的按钮，也可以替你点击。
 - [Polka](https://github.com/romabmstu/polka) <img align="bottom" height="13" src="https://badgen.net/github/stars/romabmstu/polka?style=flat&label=" /> - 将刘海变成浏览器标签页、VPN、音乐、日历、翻译、剪贴板和文件架的快捷入口。
 - [Pullo](https://github.com/jordan-cod/pullo) <img align="bottom" height="13" src="https://badgen.net/github/stars/jordan-cod/pullo?style=flat&label=" /> - 在 MacBook 刘海中查看 GitHub 拉取请求和 Actions 工作流。
+- [Sysbar](https://github.com/Atanur/sysbar) <img align="bottom" height="13" src="https://badgen.net/github/stars/Atanur/sysbar?style=flat&label=" /> - 将常用效率工具集中在 MacBook 刘海或菜单栏中的工具箱。
 - [Vortex](https://github.com/OrtexIsArtem/vortex) <img align="bottom" height="13" src="https://badgen.net/github/stars/OrtexIsArtem/vortex?style=flat&label=" /> - 刘海应用，集专注计时器、剪贴板历史、自动接收新构建的文件暂存架、带 OCR 的屏幕截取任务，以及 Claude Code 能用却看不到的密钥于一体。
 - [Droppy](https://github.com/iordv/Droppy) <img align="bottom" height="13" src="https://badgen.net/github/stars/iordv/Droppy?style=flat&label=" /> - 屏幕刘海（或动态岛）变成一个多功能工具
 - [FunNotch](https://github.com/JoshuaT1105/FunNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/JoshuaT1105/FunNotch?style=flat&label=" /> - 将刘海变成正在播放、文件拖放架、剪贴板、专注时段与小组件的合集工具。
