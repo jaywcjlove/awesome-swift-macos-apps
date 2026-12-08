@@ -2144,6 +2144,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [rvc-mac](https://github.com/riboseinc/cryptode-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/riboseinc/cryptode-mac?style=flat&label=" /> - Ribose VPN Client macOS Menu App.
 - [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) <img align="bottom" height="13" src="https://badgen.net/github/stars/GeiserX/VPN-Bypass?style=flat&label=" /> - Menu bar VPN routing tool that bypasses or enforces VPN access for selected domains and services.
 - [Rockxy](https://github.com/RockxyApp/Rockxy) <img align="bottom" height="13" src="https://badgen.net/github/stars/RockxyApp/Rockxy?style=flat&label=" /> - HTTP/HTTPS debugging proxy for intercepting, inspecting, and manipulating network traffic.
+- [Waygate](https://github.com/blitzederich/waygate) <img align="bottom" height="13" src="https://badgen.net/github/stars/blitzederich/waygate?style=flat&label=" /> - Shares your Mac's VPN or proxy connection with other devices on your local network.
 - [WhereAmIP](https://github.com/frinsen/whereamip) <img align="bottom" height="13" src="https://badgen.net/github/stars/frinsen/whereamip?style=flat&label=" /> - Menu bar flag of your exit IP's country, with VPN and iCloud Private Relay awareness.
 - [unbraid](https://github.com/quiet-crafts/unbraid-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/quiet-crafts/unbraid-mac?style=flat&label=" /> - Per-app VPN client. Each app can use its own exit or skip the VPN, while Tailscale stays on.
 
