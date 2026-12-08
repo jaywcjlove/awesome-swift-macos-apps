@@ -386,6 +386,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Sidekick](https://github.com/johnbean393/Sidekick) <img align="bottom" height="13" src="https://badgen.net/github/stars/johnbean393/Sidekick?style=flat&label=" /> - Chat with a local LLM on macOS using your files — no extra setup.
 - [M1K3](https://github.com/Round-Tower/M1K3) <img align="bottom" height="13" src="https://badgen.net/github/stars/Round-Tower/M1K3?style=flat&label=" /> - Private on-device AI: LLM, voice, RAG knowledge graph, encrypted transcription, agent, MCP server.
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) <img align="bottom" height="13" src="https://badgen.net/github/stars/drumih/turbo-fieldfare?style=flat&label=" /> - Native chat app running Gemma 4 locally on Apple Silicon Macs, including 8 GB models.
+- [OpenIntelligence](https://github.com/Gunnarguy/OpenIntelligence) <img align="bottom" height="13" src="https://badgen.net/github/stars/Gunnarguy/OpenIntelligence?style=flat&label=" /> - Answers questions from your own documents with Apple's on-device Foundation Models and cites the passage it used.
 
 ## AI
 

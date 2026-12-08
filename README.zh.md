@@ -383,6 +383,7 @@
 - [Sidekick](https://github.com/johnbean393/Sidekick) <img align="bottom" height="13" src="https://badgen.net/github/stars/johnbean393/Sidekick?style=flat&label=" /> - 在 macOS 上用你的文件与本地 LLM 对话，无需额外配置。
 - [M1K3](https://github.com/Round-Tower/M1K3) <img align="bottom" height="13" src="https://badgen.net/github/stars/Round-Tower/M1K3?style=flat&label=" /> - 本地私密 AI：大模型、语音、RAG 知识图谱、加密通话转录、智能体与 MCP 服务器。
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) <img align="bottom" height="13" src="https://badgen.net/github/stars/drumih/turbo-fieldfare?style=flat&label=" /> - 本地运行 Gemma 4 的原生聊天应用，支持 8 GB 内存的 Apple Silicon Mac。
+- [OpenIntelligence](https://github.com/Gunnarguy/OpenIntelligence) <img align="bottom" height="13" src="https://badgen.net/github/stars/Gunnarguy/OpenIntelligence?style=flat&label=" /> - 使用 Apple 设备端 Foundation Models 基于你自己的文档回答问题，并引用所依据的段落。
 
 ## AI
 
