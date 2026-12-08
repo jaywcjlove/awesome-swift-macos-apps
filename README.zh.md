@@ -451,6 +451,7 @@
 - [Loadout](https://github.com/migsilva89/loadout) <img align="bottom" height="13" src="https://badgen.net/github/stars/migsilva89/loadout?style=flat&label=" /> - 查看和管理编码助手加载的技能、斜杠命令、子代理、插件和 MCP 服务器，并显示从会话日志读取的使用次数。
 - [Lumi](https://github.com/loomtable/lumi) <img align="bottom" height="13" src="https://badgen.net/github/stars/loomtable/lumi?style=flat&label=" /> - 可结合屏幕内容查找文件并回答问题的 Mac AI 助手。
 - [Mac Vision Tools](https://github.com/christofilojohn/MacVisionTools) <img align="bottom" height="13" src="https://badgen.net/github/stars/christofilojohn/MacVisionTools?style=flat&label=" /> - 一款 macOS 菜单栏应用，实时机器学习检测。
+- [Meeting Me](https://github.com/Zonghang-FU/Meeting-Me) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zonghang-FU/Meeting-Me?style=flat&label=" /> - 本地 AI 会议助手，支持会议录制、实时转写、翻译字幕和智能回答。
 - [Meraline](https://github.com/Meldiron/meraline) <img align="bottom" height="13" src="https://badgen.net/github/stars/Meldiron/meraline?style=flat&label=" /> - 全局快捷键 AI 助手，按下热键即可提问，答案在浮动玻璃窗口中流式输出，不保存到磁盘。
 - [Meeting Transcriber](https://github.com/pasrom/meeting-transcriber) <img align="bottom" height="13" src="https://badgen.net/github/stars/pasrom/meeting-transcriber?style=flat&label=" /> - 面向 Teams、Zoom 和 Webex 的本地优先会议转录工具，支持端侧转写、说话人分离，并可用自有 LLM 生成 Markdown 会议纪要。
 - [LiveLingo](https://github.com/2570165831/LiveLingo) <img align="bottom" height="13" src="https://badgen.net/github/stars/2570165831/LiveLingo?style=flat&label=" /> - 本机运行的英语课堂转写与中文翻译工具，可同步整理学习笔记。
