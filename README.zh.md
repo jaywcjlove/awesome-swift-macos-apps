@@ -624,6 +624,7 @@
 - [FoldGit](https://github.com/dufu1991/foldgit) <img align="bottom" height="13" src="https://badgen.net/github/stars/dufu1991/foldgit?style=flat&label=" /> - 原生 Git 客户端，支持管理仓库与 worktree、查看差异和提交更改。
 - [GPM](https://github.com/mtgto/GPM) <img align="bottom" height="13" src="https://badgen.net/github/stars/mtgto/GPM?style=flat&label=" /> - 用于轻松操作 GitHub 项目的 macOS 应用。
 - [GitBlamePR](https://github.com/maoyama/GitBlamePR) <img align="bottom" height="13" src="https://badgen.net/github/stars/maoyama/GitBlamePR?style=flat&label=" /> - 显示每个文件中最后修改的行的 Mac 应用。
+- [GitPico](https://github.com/WillSuo-Github/GitPico) <img align="bottom" height="13" src="https://badgen.net/github/stars/WillSuo-Github/GitPico?style=flat&label=" /> - Git 图形客户端，支持仓库与分支管理、查看更改、提交和解决冲突。
 - [GitSync](https://github.com/eonist/GitSync) <img align="bottom" height="13" src="https://badgen.net/github/stars/eonist/GitSync?style=flat&label=" /> - 适用于 Mac 的极简 Git 客户端。
 - [Github contributions](https://github.com/remirobert/Github-contributions) <img align="bottom" height="13" src="https://badgen.net/github/stars/remirobert/Github-contributions?style=flat&label=" /> - GitHub 贡献应用，适用于 iOS、WatchOS 和 macOS。
 - [GithubListener](https://github.com/ad/GithubListener) <img align="bottom" height="13" src="https://badgen.net/github/stars/ad/GithubListener?style=flat&label=" /> - 简单应用，会通知您所关注的仓库的新提交。
