@@ -1953,6 +1953,7 @@
 - [Darki](https://github.com/Kitround/Darki) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kitround/Darki?style=flat&label=" /> - 按计划自动切换浅色与深色模式的菜单栏工具。
 - [Dantrolene](https://github.com/kageroumado/dantrolene) <img align="bottom" height="13" src="https://badgen.net/github/stars/kageroumado/dantrolene?style=flat&label=" /> - 连接可信的家庭 Wi-Fi 时自动防止屏幕锁定。
 - [Deckle](https://github.com/YellowFoxH4XOR/deckle) <img align="bottom" height="13" src="https://badgen.net/github/stars/YellowFoxH4XOR/deckle?style=flat&label=" /> - 为屏幕覆盖纸张纹理，让长时间阅读和写作有纸质感而非玻璃感。
+- [Dranslate](https://github.com/taeStyle/Dranslate) <img align="bottom" height="13" src="https://badgen.net/github/stars/taeStyle/Dranslate?style=flat&label=" /> - 菜单栏划词翻译工具，可在选中文本旁直接显示译文。
 - [Easydict](https://github.com/tisfeng/Easydict) <img align="bottom" height="13" src="https://badgen.net/github/stars/tisfeng/Easydict?style=flat&label=" /> - 极简翻译神器，输入/划词/截图即译，多服务同查，开箱即用。
 - [Easy Write](https://github.com/onekapisch/easy-write) <img align="bottom" height="13" src="https://badgen.net/github/stars/onekapisch/easy-write?style=flat&label=" /> - 快捷键在任意位置翻译和改写文本，完全基于 Apple Intelligence 端侧处理。
 - [FloatTranslator](https://github.com/zorth64/FloatTranslator) <img align="bottom" height="13" src="https://badgen.net/github/stars/zorth64/FloatTranslator?style=flat&label=" /> - 悬浮翻译工具，可在其他应用上方快速翻译文本。
