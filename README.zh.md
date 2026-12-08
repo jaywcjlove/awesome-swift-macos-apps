@@ -404,6 +404,7 @@
 - [MultiClaude](https://github.com/QuentinCar0n/multiclaude) <img align="bottom" height="13" src="https://badgen.net/github/stars/QuentinCar0n/multiclaude?style=flat&label=" /> - 菜单栏工具，可在同一台 Mac 上使用独立配置同时运行多个 Claude 桌面账号。
 - [Claude Accounts](https://github.com/jomonkj/claude-accounts) <img align="bottom" height="13" src="https://badgen.net/github/stars/jomonkj/claude-accounts?style=flat&label=" /> - 一键切换 Claude 桌面应用账号并保留各账号会话的菜单栏工具。
 - [ClawdHome](https://github.com/ThinkInAIXYZ/clawdhome) <img align="bottom" height="13" src="https://badgen.net/github/stars/ThinkInAIXYZ/clawdhome?style=flat&label=" /> - 用于安全隔离和管理多个 OpenClaw gateway 实例的工具。
+- [Kaeso](https://github.com/logicplanes/kaeso) <img align="bottom" height="13" src="https://badgen.net/github/stars/logicplanes/kaeso?style=flat&label=" /> - 用于切换自托管的 Kaeso AI 网关并查看用量和请求日志的原生控制台。
 - [Calyx](https://github.com/yuuichieguchi/Calyx) <img align="bottom" height="13" src="https://badgen.net/github/stars/yuuichieguchi/Calyx?style=flat&label=" /> - 并行运行和监管 Claude Code、Codex、OpenCode 与 Hermes 等编码代理，提供统一审批收件箱、持久化会话、命令历史和行内差异审查。
 - [Capturist MCP](https://github.com/vortex-303/capturist-mcp) <img align="bottom" height="13" src="https://badgen.net/github/stars/vortex-303/capturist-mcp?style=flat&label=" /> - 让 AI 助手通过 MCP 搜索并读取 Mac 本地截图资料。
 - [Chorus](https://github.com/askchorus/chorus) <img align="bottom" height="13" src="https://badgen.net/github/stars/askchorus/chorus?style=flat&label=" /> - 使用现有账号在原生聊天应用中同时向多个 AI 提问，无需 API 密钥。
