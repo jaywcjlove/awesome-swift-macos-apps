@@ -1682,6 +1682,7 @@
 - [Burrow](https://github.com/caezium/Burrow) <img align="bottom" height="13" src="https://badgen.net/github/stars/caezium/Burrow?style=flat&label=" /> - 系统清理与监控工具，集垃圾清理、应用卸载、磁盘分析、实时状态、长期历史记录及 AI 代理 MCP 访问于一体。
 - [Burrow (khan-umirzakoff)](https://github.com/khan-umirzakoff/Mole-GUI) <img align="bottom" height="13" src="https://badgen.net/github/stars/khan-umirzakoff/Mole-GUI?style=flat&label=" /> - 基于 Mole 的原生 SwiftUI Mac 清理工具，可清理缓存、卸载应用、分析磁盘并监控系统健康。
 - [Mac System Data Cleaner](https://github.com/prabch/Mac-SysData-Cleaner) <img align="bottom" height="13" src="https://badgen.net/github/stars/prabch/Mac-SysData-Cleaner?style=flat&label=" /> - 追踪并清理膨胀的系统缓存与隐藏垃圾文件。
+- [Sseuksak](https://github.com/taeStyle/Sseuksak) <img align="bottom" height="13" src="https://badgen.net/github/stars/taeStyle/Sseuksak?style=flat&label=" /> - 定期查找并清理垃圾文件以释放磁盘空间，不会擅自永久删除用户文件。
 - [System Data](https://github.com/Jarvis322/macos-sysdata) <img align="bottom" height="13" src="https://badgen.net/github/stars/Jarvis322/macos-sysdata?style=flat&label=" /> - 逐项查看"系统数据"里到底存了什么，需要时再逐项手动删除。
 - [TidyLeft](https://github.com/seanay-sys/tidyleft) <img align="bottom" height="13" src="https://badgen.net/github/stars/seanay-sys/tidyleft?style=flat&label=" /> - 开源 Mac 清理与卸载工具，可清理应用残留、开发工具缓存和无用文件。
 - [Tidymint](https://github.com/HaiTrung-Workspace/tidymint) <img align="bottom" height="13" src="https://badgen.net/github/stars/HaiTrung-Workspace/tidymint?style=flat&label=" /> - Mac 清理工具，可查找杂乱文件并将选中项目移入废纸篓。
