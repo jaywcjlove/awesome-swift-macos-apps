@@ -383,6 +383,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Sidekick](https://github.com/johnbean393/Sidekick) <img align="bottom" height="13" src="https://badgen.net/github/stars/johnbean393/Sidekick?style=flat&label=" /> - Ekstra kurulum olmadan dosyalarınızı kullanarak macOS üzerinde yerel bir LLM ile sohbet edin.
 - [M1K3](https://github.com/Round-Tower/M1K3) <img align="bottom" height="13" src="https://badgen.net/github/stars/Round-Tower/M1K3?style=flat&label=" /> - Gizli cihaz içi yapay zeka: LLM, ses, RAG bilgi grafiği, şifreli döküm, ajan, MCP sunucusu.
 - [TurboFieldfare](https://github.com/drumih/turbo-fieldfare) <img align="bottom" height="13" src="https://badgen.net/github/stars/drumih/turbo-fieldfare?style=flat&label=" /> - 8 GB modeller dahil Apple Silicon Mac'lerde Gemma 4'ü yerel olarak çalıştıran yerel sohbet uygulaması.
+- [OpenIntelligence](https://github.com/Gunnarguy/OpenIntelligence) <img align="bottom" height="13" src="https://badgen.net/github/stars/Gunnarguy/OpenIntelligence?style=flat&label=" /> - Sorularınızı kendi belgelerinizden, Apple'ın cihaz üzerindeki Foundation Models'ı ile yanıtlar ve kullandığı pasajı alıntılar.
 
 ## Yapay Zeka
 
