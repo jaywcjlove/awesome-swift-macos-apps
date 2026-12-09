@@ -1721,6 +1721,7 @@
 - [v2s](https://github.com/franklioxygen/v2s) <img align="bottom" height="13" src="https://badgen.net/github/stars/franklioxygen/v2s?style=flat&label=" /> - 将麦克风或应用音频实时转为双语字幕，适合会议、通话、直播和视频等场景。
 - [DisplayMode Menu](https://github.com/peaz/displaymodemenu) <img align="bottom" height="13" src="https://badgen.net/github/stars/peaz/displaymodemenu?style=flat&label=" /> - 快速切换显示器分辨率并集成快捷指令。
 - [Gamely](https://github.com/rocavence/Gamely-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/rocavence/Gamely-app?style=flat&label=" /> - 游戏模式启动时自动关闭触发角，停止游戏后恢复设置。
+- [Gklets](https://github.com/monsterminister/gklets) <img align="bottom" height="13" src="https://badgen.net/github/stars/monsterminister/gklets?style=flat&label=" /> - 将终端命令变成Mac桌面小组件，支持时钟、天气、日历等实时显示。
 - [D-Switch](https://github.com/maoxiaoke/d-switch) <img align="bottom" height="13" src="https://badgen.net/github/stars/maoxiaoke/d-switch?style=flat&label=" /> - 用于在多个显示器之间移动鼠标光标的菜单栏工具。
 - [Dimly](https://github.com/punshnut/macos-dimly) <img align="bottom" height="13" src="https://badgen.net/github/stars/punshnut/macos-dimly?style=flat&label=" /> - 按显示器分别控制外接显示器亮度、黑屏和睡眠的工具。
 - [Dimmerly](https://github.com/olujicz/Dimmerly) <img align="bottom" height="13" src="https://badgen.net/github/stars/olujicz/Dimmerly?style=flat&label=" /> - 分别调节每块显示器的亮度、色温和对比度，支持预设、定时切换和 DDC/CI 显示器控制。
