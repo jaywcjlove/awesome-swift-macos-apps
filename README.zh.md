@@ -1093,6 +1093,7 @@
 - [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/vChewing/vChewing-macOS?style=flat&label=" /> - 支持拼音与注音输入的开源中文输入法。
 - [清风输入法（WindInput）](https://github.com/huanfeng/WindInput) <img align="bottom" height="13" src="https://badgen.net/github/stars/huanfeng/WindInput?style=flat&label=" /> - 轻量开源的中文输入法，支持五笔、码表和自定义输入方案。
 - [Yahoo! KeyKey 2](https://github.com/teddychan/yahoo-keykey-2) <img align="bottom" height="13" src="https://badgen.net/github/stars/teddychan/yahoo-keykey-2?style=flat&label=" /> - 繁体中文仓颉与速成输入法。
+- [字游 Zyo](https://github.com/owenuone/Zyo) <img align="bottom" height="13" src="https://badgen.net/github/stars/owenuone/Zyo?style=flat&label=" /> - 边打字边翻译的 macOS 输入法，完全离线运行，实时翻译文本。
 
 ## 邮件
 

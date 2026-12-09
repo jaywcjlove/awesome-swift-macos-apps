@@ -1089,6 +1089,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [vChewing 唯音](https://github.com/vChewing/vChewing-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/vChewing/vChewing-macOS?style=flat&label=" /> - Pinyin ve Zhuyin destekli açık kaynaklı Çince giriş yöntemi.
 - [WindInput](https://github.com/huanfeng/WindInput) <img align="bottom" height="13" src="https://badgen.net/github/stars/huanfeng/WindInput?style=flat&label=" /> - Wubi ve özelleştirilebilir şemaları destekleyen hafif, açık kaynaklı Çince giriş yöntemi.
 - [Yahoo! KeyKey 2](https://github.com/teddychan/yahoo-keykey-2) <img align="bottom" height="13" src="https://badgen.net/github/stars/teddychan/yahoo-keykey-2?style=flat&label=" /> - Geleneksel Çince Cangjie ve Simplex giriş yöntemi.
+- [Zyo](https://github.com/owenuone/Zyo) <img align="bottom" height="13" src="https://badgen.net/github/stars/owenuone/Zyo?style=flat&label=" /> - Yazarken çeviri yapan ve çevrimdışı gerçek zamanlı çeviriye sahip macOS giriş yöntemi.
 
 ## E-posta
 
