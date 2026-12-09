@@ -958,6 +958,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 ## Ekran Görüntüsü / Ekran Kaydı
 
+- [Avatar Studio](https://github.com/keellab-dev/avatar-studio) <img align="bottom" height="13" src="https://badgen.net/github/stars/keellab-dev/avatar-studio?style=flat&label=" /> - Animasyonlu avatarlar içeren yerel ekran kaydedici ve video düzenleyici.
 - [Avora](https://github.com/halitsever/avora-screen-recorder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halitsever/avora-screen-recorder?style=flat&label=" /> - Her tıklamada görüntüyü yakınlaştıran, imleci yumuşatan ve arka plan ekleyen ekran kaydedici; altyazı, kamera ve düzenleyici içerir.
 - [BetterCapture](https://github.com/jsattler/BetterCapture) <img align="bottom" height="13" src="https://badgen.net/github/stars/jsattler/BetterCapture?style=flat&label=" /> - Profesyonel kodlama desteğine sahip ücretsiz ve açık kaynaklı ekran kaydedici.
 - [Mac-Monologue](https://github.com/alexanderpuschkinberlin/Mac-Monologue) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexanderpuschkinberlin/Mac-Monologue?style=flat&label=" /> - Yeşil ekran, duraklat/devam et ve cihaz içi altyazılarla kendinizin veya ekranınızın tek tuşla videosu.

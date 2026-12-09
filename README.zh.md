@@ -960,6 +960,7 @@
 
 ## 截图/屏幕录制
 
+- [Avatar Studio](https://github.com/keellab-dev/avatar-studio) <img align="bottom" height="13" src="https://badgen.net/github/stars/keellab-dev/avatar-studio?style=flat&label=" /> - 支持虚拟形象的本地屏幕录制与视频编辑工具。
 - [Avora](https://github.com/halitsever/avora-screen-recorder) <img align="bottom" height="13" src="https://badgen.net/github/stars/halitsever/avora-screen-recorder?style=flat&label=" /> - 屏幕录制工具，每次点击自动放大画面，平滑光标并可添加背景，支持字幕、摄像头和剪辑编辑。
 - [BetterCapture](https://github.com/jsattler/BetterCapture) <img align="bottom" height="13" src="https://badgen.net/github/stars/jsattler/BetterCapture?style=flat&label=" /> - 免费开源的专业屏幕录制工具。
 - [Mac-Monologue](https://github.com/alexanderpuschkinberlin/Mac-Monologue) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexanderpuschkinberlin/Mac-Monologue?style=flat&label=" /> - 一键录制个人出镜或带画中画的屏幕视频，支持绿幕抠像、暂停续录与端侧字幕。
