@@ -1995,6 +1995,7 @@
 - [MiddleClick](https://github.com/artginzburg/MiddleClick) <img align="bottom" height="13" src="https://badgen.net/github/stars/artginzburg/MiddleClick?style=flat&label=" /> - 用三指手势在触控板和 Magic Mouse 上模拟中键点击。
 - [MiddleDrag](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) <img align="bottom" height="13" src="https://badgen.net/github/stars/NullPointerDepressiveDisorder/MiddleDrag?style=flat&label=" /> - 在 macOS 上通过三指触控板手势实现中键点击和中键拖拽。
 - [Mino](https://github.com/nad-bit/Mino) <img align="bottom" height="13" src="https://badgen.net/github/stars/nad-bit/Mino?style=flat&label=" /> - 轻量的 GitHub 发布追踪菜单栏工具。
+- [Mirrorcord](https://github.com/az-13/mirrorcord) <img align="bottom" height="13" src="https://badgen.net/github/stars/az-13/mirrorcord?style=flat&label=" /> - 在窗口里查看并操作通过 USB 连接的 iPhone，适合用不了 iPhone 镜像的 Mac。
 - [Menu Bar Search](https://github.com/BenziAhamed/Menu-Bar-Search) <img align="bottom" height="13" src="https://badgen.net/github/stars/BenziAhamed/Menu-Bar-Search?style=flat&label=" /> - 快速搜索当前应用菜单的 Alfred 工作流
 - [Meme Maker](https://github.com/MemeMaker/Meme-Maker-Mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/MemeMaker/Meme-Maker-Mac?style=flat&label=" /> - 用于创建 Meme 的 macOS 应用程序。
 - [MountMate](https://github.com/homielab/mountmate) <img align="bottom" height="13" src="https://badgen.net/github/stars/homielab/mountmate?style=flat&label=" /> - 外接硬盘管理工具。
