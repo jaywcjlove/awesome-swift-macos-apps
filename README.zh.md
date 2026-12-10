@@ -1702,6 +1702,7 @@
 - [FanPilot](https://github.com/zyvren/FanPilot) <img align="bottom" height="13" src="https://badgen.net/github/stars/zyvren/FanPilot?style=flat&label=" /> - Apple Silicon 风扇控制工具，实时查看温度并自定义转速规则。
 - [Aman Check](https://github.com/MidZai/aman_check) <img align="bottom" height="13" src="https://badgen.net/github/stars/MidZai/aman_check?style=flat&label=" /> - 检查二手 Mac 的硬件、电池状态，并引导测试各项设备功能。
 - [Abendrot](https://github.com/matthewrball/abendrot) <img align="bottom" height="13" src="https://badgen.net/github/stars/matthewrball/abendrot?style=flat&label=" /> - 免费开源，在当地日落时温暖每一块显示器。
+- [Activity Switchboard](https://github.com/hugocomunica/activity-switchboard) <img align="bottom" height="13" src="https://badgen.net/github/stars/hugocomunica/activity-switchboard?style=flat&label=" /> - Apple Silicon 菜单栏系统监控工具，支持应用管理和风扇控制。
 - [Apple Juice](https://github.com/raphaelhanneken/apple-juice) <img align="bottom" height="13" src="https://badgen.net/github/stars/raphaelhanneken/apple-juice?style=flat&label=" /> - macOS 的高级电池监测工具。
 - [Ampere](https://github.com/az-code-lab/ampere) <img align="bottom" height="13" src="https://badgen.net/github/stars/az-code-lab/ampere?style=flat&label=" /> - 轻量级菜单栏应用，用于监控电池状态并在 Apple Silicon 设备上控制充电。
 - [Battery Alert](https://github.com/haridot04/battery-alert) <img align="bottom" height="13" src="https://badgen.net/github/stars/haridot04/battery-alert?style=flat&label=" /> - 用像素风格蝙蝠动画提醒电量不足的工具。
