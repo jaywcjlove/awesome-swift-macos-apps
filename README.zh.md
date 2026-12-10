@@ -243,6 +243,7 @@
 - [SoundLadder](https://github.com/dirkkredinger/SoundLadder) <img align="bottom" height="13" src="https://badgen.net/github/stars/dirkkredinger/SoundLadder?style=flat&label=" /> - 根据用户设定的优先级自动切换音频输出设备。
 - [Speech to Text (ciro-maciel)](https://github.com/ciro-maciel/speech-to-text) <img align="bottom" height="13" src="https://badgen.net/github/stars/ciro-maciel/speech-to-text?style=flat&label=" /> - 菜单栏本地听写工具：按下快捷键说话，文字直接输入到光标处，基于 whisper.cpp，不上传任何内容。
 - [Text to Speech (ciro-maciel)](https://github.com/ciro-maciel/text-to-speech) <img align="bottom" height="13" src="https://badgen.net/github/stars/ciro-maciel/text-to-speech?style=flat&label=" /> - 在任意应用中选中文字，按一个快捷键即可朗读，可用自然的在线语音，也可用完全离线的 Piper。
+- [Timbre](https://github.com/aonetimeusername/timbre) <img align="bottom" height="13" src="https://badgen.net/github/stars/aonetimeusername/timbre?style=flat&label=" /> - 根据音频设备和播放内容自动优化 Mac 音效。
 - [Tutti](https://github.com/BarryBarrywu/tutti) <img align="bottom" height="13" src="https://badgen.net/github/stars/BarryBarrywu/tutti?style=flat&label=" /> - 同时将同一音频输出到多个设备。
 - [Presspeech](https://github.com/rcourtman/presspeech) <img align="bottom" height="13" src="https://badgen.net/github/stars/rcourtman/presspeech?style=flat&label=" /> - 按键即说听写工具，支持设备端快速语音识别并且无需云端处理。
 - [parrot](https://github.com/humanitas-labs/parrot) <img align="bottom" height="13" src="https://badgen.net/github/stars/humanitas-labs/parrot?style=flat&label=" /> - 按住即说的设备端听写工具：按住 fn 说话，文字实时出现在光标位置。
