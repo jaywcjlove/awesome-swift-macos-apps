@@ -1597,6 +1597,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 - [Leaf](https://github.com/chengffei/leaf) <img align="bottom" height="13" src="https://badgen.net/github/stars/chengffei/leaf?style=flat&label=" /> - Lightweight ebook reader for EPUB, MOBI, and AZW3 files.
 - [Lemma](https://github.com/fus3r/lemma) <img align="bottom" height="13" src="https://badgen.net/github/stars/fus3r/lemma?style=flat&label=" /> - An IDE for reading math: a free PDF reader that understands textbooks and papers like editors do.
+- [Platen Reader](https://github.com/shahidhussain/platen-reader) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahidhussain/platen-reader?style=flat&label=" /> - Lightweight local ebook reader that opens books directly, with no library or account required.
 - [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zer0codestuff/Rapid-Reader?style=flat&label=" /> - Focused reading app with RSVP speed reading and a full-text reader.
 - [Rede](https://github.com/qyangcv/Rede) <img align="bottom" height="13" src="https://badgen.net/github/stars/qyangcv/Rede?style=flat&label=" /> - EPUB reader with a Chinese-only interface and iCloud sync for books, reading progress, and notes.
 - [Rime](https://github.com/Yvsleyen00941/Rime) <img align="bottom" height="13" src="https://badgen.net/github/stars/Yvsleyen00941/Rime?style=flat&label=" /> - Minimal PDF reader that hides distractions and freezes the rest of the screen.
