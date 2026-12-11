@@ -1838,6 +1838,7 @@
 - [Pesto Clipboard](https://github.com/matthewpick/pesto-clipboard) <img align="bottom" height="13" src="https://badgen.net/github/stars/matthewpick/pesto-clipboard?style=flat&label=" /> - 剪贴板管理器。
 - [PasteClip](https://github.com/minsang-alt/PasteClip) <img align="bottom" height="13" src="https://badgen.net/github/stars/minsang-alt/PasteClip?style=flat&label=" /> - 轻量级剪贴板管理器，可快速访问复制历史。
 - [Paste Formatter](https://github.com/nielsmouthaan/paste-formatter-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/nielsmouthaan/paste-formatter-macos?style=flat&label=" /> - 粘贴时可自定义保留哪些样式的剪贴板格式化工具。
+- [Paste It](https://github.com/yipeng-git/paste-it) <img align="bottom" height="13" src="https://badgen.net/github/stars/yipeng-git/paste-it?style=flat&label=" /> - macOS 剪贴板管理器，支持搜索、预览、编辑和粘贴复制过的内容。
 - [PasteMemo](https://github.com/lifedever/PasteMemo-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/lifedever/PasteMemo-app?style=flat&label=" /> - 智能剪贴板管理器，复制一次，随时访问，即刻粘贴。
 - [Pastique](https://github.com/yiyu0x/pastique) <img align="bottom" height="13" src="https://badgen.net/github/stars/yiyu0x/pastique?style=flat&label=" /> - 自动按类型分组的剪贴板管理器，支持即时搜索。
 - [Pesty](https://github.com/momenbasel/pesty) <img align="bottom" height="13" src="https://badgen.net/github/stars/momenbasel/pesty?style=flat&label=" /> - 开源剪贴板管理器，以色彩编码的历史记录条从屏幕底部滑出。
