@@ -1891,6 +1891,7 @@
 - [Prowl](https://github.com/onevcat/Prowl) <img align="bottom" height="13" src="https://badgen.net/github/stars/onevcat/Prowl?style=flat&label=" /> - 为编码代理打磨的原生终端环境。
 - [PinTerm](https://github.com/taotao7/PinTerm) <img align="bottom" height="13" src="https://badgen.net/github/stars/taotao7/PinTerm?style=flat&label=" /> - 在菜单栏中驻留的紧凑型桌面终端，每个实例都由 Ghostty 的 Metal 渲染并运行真实 PTY 会话。
 - [Phosphor](https://github.com/Kirusshenkin/terminalOs) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kirusshenkin/terminalOs?style=flat&label=" /> - 集成 Docker、监控、SFTP 和密钥管理的 SSH 终端与服务器管理工具。
+- [Qeepl](https://github.com/halinskiy/qeepl) <img align="bottom" height="13" src="https://badgen.net/github/stars/halinskiy/qeepl?style=flat&label=" /> - 在无限画布上摆放终端和编码代理（Claude Code、Codex），笔记作为代理的任务板，终端在重启后继续运行。
 - [Rig](https://github.com/backnotprop/rig) <img align="bottom" height="13" src="https://badgen.net/github/stars/backnotprop/rig?style=flat&label=" /> - 轻量 Ghostty 辅助工具，用于在不同项目中创建、聚焦、编排和追踪终端会话。
 - [SideTerminal](https://github.com/bunnysayzz/sideterminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/bunnysayzz/sideterminal?style=flat&label=" /> - 边缘滑出式侧边栏终端，鼠标轻触即滑入，离开即滑出，会话持久保持。
 - [SheepTerm](https://github.com/bestonehxh/SheepTerm) <img align="bottom" height="13" src="https://badgen.net/github/stars/bestonehxh/SheepTerm?style=flat&label=" /> - 集 SSH、串口和本地 Shell 于一体的终端客户端，支持设备感知高亮与 Web 管理界面。
