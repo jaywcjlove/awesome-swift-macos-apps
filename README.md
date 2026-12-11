@@ -1954,7 +1954,6 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) <img align="bottom" height="13" src="https://badgen.net/github/stars/sindresorhus/touch-bar-simulator?style=flat&label=" /> - Use the Touch Bar on any Mac.
 - [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) <img align="bottom" height="13" src="https://badgen.net/github/stars/Genesius001/touchbar-layers?style=flat&label=" /> - Touch Bar dashboard for AI usage limits, system status, and app shortcuts.
 - [Touch Emoji](https://github.com/ilyalesik/touch-emoji) <img align="bottom" height="13" src="https://badgen.net/github/stars/ilyalesik/touch-emoji?style=flat&label=" /> - Emoji picker for MacBook Pro Touch Bar.
-- [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) <img align="bottom" height="13" src="https://badgen.net/github/stars/Genesius001/touchbar-layers?style=flat&label=" /> - Shows Claude and Codex usage limits with reset times on the Touch Bar, with status and app dock layers switched by Fn.
 - [VYSHYVKA BAR](https://github.com/sapio-sat/vyshyvka-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/sapio-sat/vyshyvka-bar?style=flat&label=" /> - Adds Ukrainian embroidered patterns and useful controls to the MacBook Pro Touch Bar.
 
 ## Utilities
