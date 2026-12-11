@@ -2094,6 +2094,7 @@
 - [Who Stole My Focus](https://github.com/stanczykwyatt/who-stole-my-focus) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/who-stole-my-focus?style=flat&label=" /> - 显示 Mac 上哪些应用抢占焦点的菜单栏工具。
 - [WiFi Lens](https://github.com/SHIINASAMA/wifi-lens) <img align="bottom" height="13" src="https://badgen.net/github/stars/SHIINASAMA/wifi-lens?style=flat&label=" /> - 原生 Wi-Fi 分析器和网络诊断应用，支持实时频谱扫描和 BLE 设备追踪。
 - [WiFi QR Connect](https://github.com/anoying-kid/Wifi-Qr-Connect) <img align="bottom" height="13" src="https://badgen.net/github/stars/anoying-kid/Wifi-Qr-Connect?style=flat&label=" /> - 扫描和生成 Wi-Fi 二维码，快速连接或分享网络。
+- [WiredDisplay](https://github.com/sibawono/WiredDisplay) <img align="bottom" height="13" src="https://badgen.net/github/stars/sibawono/WiredDisplay?style=flat&label=" /> - 通过 USB-C 或 Wi-Fi 将 iPad 变为 Mac 显示器，支持无显示器的 Mac。
 - [WonderBox](https://github.com/jasonwong1991/WonderBox) <img align="bottom" height="13" src="https://badgen.net/github/stars/jasonwong1991/WonderBox?style=flat&label=" /> - 全本机运行的系统工具箱，集成系统监测、内存优化、缓存清理、应用卸载、磁盘分析、风扇控制与防休眠。
 - [Wound](https://github.com/s3onghyun/wound) <img align="bottom" height="13" src="https://badgen.net/github/stars/s3onghyun/wound?style=flat&label=" /> - 一款实时走停、可用鼠标上弦的机械表应用。
 - [xCreen](https://github.com/Al-ex-W/xCreen) <img align="bottom" height="13" src="https://badgen.net/github/stars/Al-ex-W/xCreen?style=flat&label=" /> - 菜单栏屏幕记忆工具，在本地 OCR 前台窗口，并由 Hermes Agent 将简短要点写入 Obsidian 每日笔记。
