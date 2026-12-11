@@ -568,6 +568,7 @@
 - [Usagebar](https://github.com/betoxf/Usagebar) <img align="bottom" height="13" src="https://badgen.net/github/stars/betoxf/Usagebar?style=flat&label=" /> - 在菜单栏显示 Claude Code、Codex、Cursor、Kimi Code、z.ai、Qwen 和 DeepSeek 的用量限制及重置时间。
 - [UsageBeacon](https://github.com/David-Cohen974/usage-beacon) <img align="bottom" height="13" src="https://badgen.net/github/stars/David-Cohen974/usage-beacon?style=flat&label=" /> - 菜单栏 AI 预算追踪工具，显示每日可用额度、花费、通知、小组件和悬浮面板。
 - [UsageBoard](https://github.com/marsmay/UsageBoard) <img align="bottom" height="13" src="https://badgen.net/github/stars/marsmay/UsageBoard?style=flat&label=" /> - 以插件方式聚合 API、模型服务、搜索服务与代理服务等配额用量的看板工具。
+- [UsageSwitch](https://github.com/deximple/usageswitch) <img align="bottom" height="13" src="https://badgen.net/github/stars/deximple/usageswitch?style=flat&label=" /> - 菜单栏应用，显示哪个 Claude 或 Codex 账号的额度可能在重置前耗尽，并建议接下来使用哪个账号。
 - [Codenotch](https://github.com/vinzdg/codenotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/vinzdg/codenotch?style=flat&label=" /> - 固定在屏幕边缘的状态条，显示各 AI 编码工具已消耗的会话额度，以及代理正在运行、已完成还是等待你的输入。
 - [nootch](https://github.com/DeepanshuMishraa/nootch) <img align="bottom" height="13" src="https://badgen.net/github/stars/DeepanshuMishraa/nootch?style=flat&label=" /> - 小巧可展开的悬浮层，可随时查看 Claude、Codex、Cursor 等多种 AI 工具的用量限制与代理活动状态。
 - [DeepSeek Status](https://github.com/owenzhao/DeepSeekStatus) <img align="bottom" height="13" src="https://badgen.net/github/stars/owenzhao/DeepSeekStatus?style=flat&label=" /> - 以鲸鱼图标展示 DeepSeek API 当前处于高峰还是低谷计费时段，并可查看余额、计费倒计时与时段热力图。
