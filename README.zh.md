@@ -1913,6 +1913,7 @@
 - [Pix](https://github.com/eslamalii/pix) <img align="bottom" height="13" src="https://badgen.net/github/stars/eslamalii/pix?style=flat&label=" /> - Touch Bar 上的像素机器人，会随日常互动并跟随 AI 编程代理。
 - [Touch Bar Preview](https://github.com/touchbar/Touch-Bar-Preview) <img align="bottom" height="13" src="https://badgen.net/github/stars/touchbar/Touch-Bar-Preview?style=flat&label=" /> - 用于在 Touch Bar 上预览设计的工具。
 - [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) <img align="bottom" height="13" src="https://badgen.net/github/stars/sindresorhus/touch-bar-simulator?style=flat&label=" /> - 在任何 Mac 上使用 Touch Bar。
+- [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) <img align="bottom" height="13" src="https://badgen.net/github/stars/Genesius001/touchbar-layers?style=flat&label=" /> - Touch Bar 信息面板，显示 AI 使用额度、系统状态和应用快捷方式。
 - [Touch Emoji](https://github.com/ilyalesik/touch-emoji) <img align="bottom" height="13" src="https://badgen.net/github/stars/ilyalesik/touch-emoji?style=flat&label=" /> - MacBook Pro Touch Bar 的 Emoji 选择器。
 - [VYSHYVKA BAR](https://github.com/sapio-sat/vyshyvka-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/sapio-sat/vyshyvka-bar?style=flat&label=" /> - 将乌克兰传统刺绣装饰与实用控制功能带到 MacBook Pro Touch Bar。
 

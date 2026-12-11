@@ -1934,6 +1934,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Pix](https://github.com/eslamalii/pix) <img align="bottom" height="13" src="https://badgen.net/github/stars/eslamalii/pix?style=flat&label=" /> - Gününüze tepki veren ve yapay zeka ajanlarını takip eden minik Touch Bar piksel robotu.
 - [Touch Bar Preview](https://github.com/touchbar/Touch-Bar-Preview) <img align="bottom" height="13" src="https://badgen.net/github/stars/touchbar/Touch-Bar-Preview?style=flat&label=" /> - Touch Bar üzerindeki tasarımları test etmek için önizleme aracı.
 - [Touch Bar Simulator](https://github.com/sindresorhus/touch-bar-simulator) <img align="bottom" height="13" src="https://badgen.net/github/stars/sindresorhus/touch-bar-simulator?style=flat&label=" /> - Touch Bar'ı herhangi bir Mac'te kullanın.
+- [TouchBar Layers](https://github.com/Genesius001/touchbar-layers) <img align="bottom" height="13" src="https://badgen.net/github/stars/Genesius001/touchbar-layers?style=flat&label=" /> - AI kullanım limitleri, sistem durumu ve uygulama kısayolları için Touch Bar paneli.
 - [Touch Emoji](https://github.com/ilyalesik/touch-emoji) <img align="bottom" height="13" src="https://badgen.net/github/stars/ilyalesik/touch-emoji?style=flat&label=" /> - MacBook Pro Touch Bar için emoji seçici.
 - [VYSHYVKA BAR](https://github.com/sapio-sat/vyshyvka-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/sapio-sat/vyshyvka-bar?style=flat&label=" /> - MacBook Pro Touch Bar'a Ukrayna nakış desenleri ve kullanışlı kontroller ekler.
 
