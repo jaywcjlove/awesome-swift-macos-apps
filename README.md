@@ -1112,6 +1112,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Menubar
 
+- [Gzyms](https://github.com/zalewskigrzegorz/gzyms) <img align="bottom" height="13" src="https://badgen.net/github/stars/zalewskigrzegorz/gzyms?style=flat&label=" /> - Status bar for developers that shows notifications one banner at a time, with keys to open, dismiss or snooze.
 - [CallReady](https://github.com/theluckystrike/barframe-apps/tree/main/apps/CallReady) <img align="bottom" height="13" src="https://badgen.net/github/stars/theluckystrike/barframe-apps?style=flat&label=" /> - Shows the next calendar call, puts the preferred microphone back when a Bluetooth headset takes over, and mutes the microphone with one shortcut.
 - [PanelRest](https://github.com/myyccccc/PanelRest) <img align="bottom" height="13" src="https://badgen.net/github/stars/myyccccc/PanelRest?style=flat&label=" /> - Turns a Mini-LED or OLED display truly black while the Mac keeps running.
 - [Swamp Converter](https://github.com/aansonsa/swamp-converter) <img align="bottom" height="13" src="https://badgen.net/github/stars/aansonsa/swamp-converter?style=flat&label=" /> - Menu bar file converter: drag a file, a wheel opens under the pointer, drop it on the format you want.
