@@ -1892,6 +1892,7 @@
 - [SideTerminal](https://github.com/bunnysayzz/sideterminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/bunnysayzz/sideterminal?style=flat&label=" /> - 边缘滑出式侧边栏终端，鼠标轻触即滑入，离开即滑出，会话持久保持。
 - [SheepTerm](https://github.com/bestonehxh/SheepTerm) <img align="bottom" height="13" src="https://badgen.net/github/stars/bestonehxh/SheepTerm?style=flat&label=" /> - 集 SSH、串口和本地 Shell 于一体的终端客户端，支持设备感知高亮与 Web 管理界面。
 - [Tamio](https://github.com/zxfccmm4/tamio) <img align="bottom" height="13" src="https://badgen.net/github/stars/zxfccmm4/tamio?style=flat&label=" /> - 整合 SSH 终端、服务器监控、SFTP 文件管理与 AI 运维助手的跨 Apple 平台服务器管理工具。
+- [Tako](https://github.com/alex09x/tako) <img align="bottom" height="13" src="https://badgen.net/github/stars/alex09x/tako?style=flat&label=" /> - 带会话侧边栏、平铺与浮动窗格的终端，可搜索所有标签页的历史，基于 Rust 引擎和 Metal 渲染。
 - [Tintpad](https://github.com/sorkila/tintpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/sorkila/tintpad?style=flat&label=" /> - 一键快捷键在对应仓库中打开终端，直接启动 Claude Code、Codex 或任意代理。
 - [Termio](https://github.com/termio-sh/termio) <img align="bottom" height="13" src="https://badgen.net/github/stars/termio-sh/termio?style=flat&label=" /> - 为 AI 编程打造的原生终端开发环境，可并排运行 Claude Code、Codex 和任意 CLI 智能体。
 - [Terminal](https://github.com/subpop/Terminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/subpop/Terminal?style=flat&label=" /> - 基于 SwiftUI 和 SwiftTerm 构建的原生终端模拟器。
