@@ -1108,6 +1108,7 @@
 
 ## 菜单栏
 
+- [Gzyms](https://github.com/zalewskigrzegorz/gzyms) <img align="bottom" height="13" src="https://badgen.net/github/stars/zalewskigrzegorz/gzyms?style=flat&label=" /> - 面向开发者的状态栏，一次只显示一条通知横幅，可用快捷键打开、忽略或稍后提醒。
 - [CallReady](https://github.com/theluckystrike/barframe-apps/tree/main/apps/CallReady) <img align="bottom" height="13" src="https://badgen.net/github/stars/theluckystrike/barframe-apps?style=flat&label=" /> - 显示下一场日历通话，蓝牙耳机接管麦克风时恢复首选麦克风，并用一个快捷键静音麦克风。
 - [PanelRest](https://github.com/myyccccc/PanelRest) <img align="bottom" height="13" src="https://badgen.net/github/stars/myyccccc/PanelRest?style=flat&label=" /> - 让 Mini-LED / OLED 显示器彻底变黑，同时 Mac 继续运行。
 - [Swamp Converter](https://github.com/aansonsa/swamp-converter) <img align="bottom" height="13" src="https://badgen.net/github/stars/aansonsa/swamp-converter?style=flat&label=" /> - 菜单栏文件转换工具：拖动文件，指针下方弹出转盘，放到想要的格式上即可转换。
