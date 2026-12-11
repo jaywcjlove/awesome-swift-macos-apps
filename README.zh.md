@@ -2194,6 +2194,7 @@
 - [Muzei](https://github.com/naman14/Muzei-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/naman14/Muzei-macOS?style=flat&label=" /> - macOS 的 Muzei 壁纸应用程序。
 - [Nifro](https://github.com/PathGao/Nifro) <img align="bottom" height="13" src="https://badgen.net/github/stars/PathGao/Nifro?style=flat&label=" /> - 实时壁纸工具，可将任意网站——自然影片、实时摄像头、地图或仪表盘——作为背景呈现在窗口之后。
 - [Sunscreen](https://github.com/davidcelis/Sunscreen) <img align="bottom" height="13" src="https://badgen.net/github/stars/davidcelis/Sunscreen?style=flat&label=" /> - 根据日出和日落切换壁纸的工具。
+- [Velvane](https://github.com/aonetimeusername/velvane) <img align="bottom" height="13" src="https://badgen.net/github/stars/aonetimeusername/velvane?style=flat&label=" /> - 动态壁纸、用于音乐和文件的刘海岛，以及放在桌面上的时钟、文字和图片。
 - [Open Wallpaper Engine](https://github.com/haren724/wallpaper-player-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/haren724/wallpaper-player-mac?style=flat&label=" /> - 功能强大的开源 Mac 实时壁纸应用程序
 - [WallpaperMachine](https://github.com/WallpaperMachine/WallpaperMachine) <img align="bottom" height="13" src="https://badgen.net/github/stars/WallpaperMachine/WallpaperMachine?style=flat&label=" /> - 实时壁纸应用，支持 Wallpaper Engine 场景、视频与网页壁纸，并提供锁屏扩展。
 - [Phosphene](https://github.com/kageroumado/phosphene) <img align="bottom" height="13" src="https://badgen.net/github/stars/kageroumado/phosphene?style=flat&label=" /> - 从系统设置的壁纸面板直接选择自定义视频壁纸，支持桌面与锁屏界面的任意视频播放。
