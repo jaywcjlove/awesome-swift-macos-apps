@@ -1989,6 +1989,7 @@
 - [Tapestry](https://github.com/HMDRAMS-DEV/tapestry) <img align="bottom" height="13" src="https://badgen.net/github/stars/HMDRAMS-DEV/tapestry?style=flat&label=" /> - 将触控板轻点、按住和斜向滑动映射为按键、快捷指令或应用启动。
 - [TetherCam](https://github.com/Kanevry/tethercam) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kanevry/tethercam?style=flat&label=" /> - 将 iPhone 用作 Mac 视频通话和 OBS 的 USB 摄像头。
 - [Thrum](https://github.com/aonetimeusername/thrum) <img align="bottom" height="13" src="https://badgen.net/github/stars/aonetimeusername/thrum?style=flat&label=" /> - 为滚动、缩放和切换桌面等触控板操作添加触觉反馈。
+- [Glide](https://github.com/Vatsal057/Glide) <img align="bottom" height="13" src="https://badgen.net/github/stars/Vatsal057/Glide?style=flat&label=" /> - 免费的触控板手势工具，支持物理边缘滑块、TrackPoint 模式和全局快捷键。
 - [Gearbox](https://github.com/hgayan7/gearbox) <img align="bottom" height="13" src="https://badgen.net/github/stars/hgayan7/gearbox?style=flat&label=" /> - 用于调度和运行后台任务的本地自动化工具。
 - [Gray](https://github.com/zenangst/Gray) <img align="bottom" height="13" src="https://badgen.net/github/stars/zenangst/Gray?style=flat&label=" /> - 按应用切换浅色或深色外观的工具。
 - [Grayscale Mode](https://github.com/rkbhochalya/grayscale-mode) <img align="bottom" height="13" src="https://badgen.net/github/stars/rkbhochalya/grayscale-mode?style=flat&label=" /> - 从菜单栏管理灰度模式。
