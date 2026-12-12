@@ -1744,6 +1744,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## System
 
+- [Spare](https://github.com/coreyhaines31/spare) <img align="bottom" height="13" src="https://badgen.net/github/stars/coreyhaines31/spare?style=flat&label=" /> - Shows CPU and memory use by the apps, projects, and AI agents you recognize, and helps you decide what's safe to close.
 - [FanPilot](https://github.com/zyvren/FanPilot) <img align="bottom" height="13" src="https://badgen.net/github/stars/zyvren/FanPilot?style=flat&label=" /> - Apple Silicon fan controller with live temperatures and custom speed rules.
 - [Aman Check](https://github.com/MidZai/aman_check) <img align="bottom" height="13" src="https://badgen.net/github/stars/MidZai/aman_check?style=flat&label=" /> - Used Mac condition checker for hardware, battery, and guided device tests.
 - [Abendrot](https://github.com/matthewrball/abendrot) <img align="bottom" height="13" src="https://badgen.net/github/stars/matthewrball/abendrot?style=flat&label=" /> - Free and open-source, warms every display at local sunset.
