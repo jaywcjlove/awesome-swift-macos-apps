@@ -1301,6 +1301,7 @@
 - [WandelBar](https://github.com/alexiosus/WandelBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexiosus/WandelBar?style=flat&label=" /> - 菜单栏背景定制工具，可恢复对比度、柔化繁杂的壁纸，或让菜单栏呈现出完全不同的风格。
 - [WeekNumber](https://github.com/BaldrianSector/week-number) <img align="bottom" height="13" src="https://badgen.net/github/stars/BaldrianSector/week-number?style=flat&label=" /> - 简约 macOS 应用，在菜单栏显示当前周数。
 - [Who Stole My Focus](https://github.com/stanczykwyatt/who-stole-my-focus) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/who-stole-my-focus?style=flat&label=" /> - 菜单栏应用，找出每个抢走焦点的应用（包括打字时突然弹出的），并显示它从哪个应用、在什么时候抢走了焦点。
+- [Wide Awake](https://github.com/onlyoneaman/wideawake) <img align="bottom" height="13" src="https://badgen.net/github/stars/onlyoneaman/wideawake?style=flat&label=" /> - 菜单栏防休眠工具，可在指定条件满足后自动恢复睡眠。
 - [Zapper](https://github.com/kamenlevi/Zapper) <img align="bottom" height="13" src="https://badgen.net/github/stars/kamenlevi/Zapper?style=flat&label=" /> - LG webOS 电视的菜单栏遥控器，通过 Bonjour 发现电视并经 SSAP 协议控制，无需 HomeKit 或 LG 账号。
 - [Zapthen](https://github.com/depthsky2016/zapthen) <img align="bottom" height="13" src="https://badgen.net/github/stars/depthsky2016/zapthen?style=flat&label=" /> - 在光标旁唤出文本操作与剪贴板工具的菜单栏效率应用。
 - [Zonedial](https://github.com/gostonx/Zonedial) <img align="bottom" height="13" src="https://badgen.net/github/stars/gostonx/Zonedial?style=flat&label=" /> - 轻量菜单栏应用，一目了然地追踪多个时区的时间。
