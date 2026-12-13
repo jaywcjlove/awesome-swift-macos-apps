@@ -617,6 +617,7 @@
 
 ## 开发
 
+- [App Anatomy](https://github.com/laszlo-farkas/app-anatomy) <img align="bottom" height="13" src="https://badgen.net/github/stars/laszlo-farkas/app-anatomy?style=flat&label=" /> - 检查 macOS 应用包、签名、权限及运行活动的工具。
 - [Scene](https://github.com/InsaneArts/Scene) <img align="bottom" height="13" src="https://badgen.net/github/stars/InsaneArts/Scene?style=flat&label=" /> - 一键同步 macOS、终端、编辑器和命令行工具的主题，并可恢复原始配置。
 - [Stringz](https://github.com/mohakapt/Stringz) <img align="bottom" height="13" src="https://badgen.net/github/stars/mohakapt/Stringz?style=flat&label=" /> - 应用字符串本地化编辑器。
 - [Vesalius](https://github.com/haplollc/Vesalius) <img align="bottom" height="13" src="https://badgen.net/github/stars/haplollc/Vesalius?style=flat&label=" /> - 为 Claude Code 提供本地代码库关系图，集成 MCP、CLI、Mac 应用和 VS Code 扩展。
