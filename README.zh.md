@@ -1109,6 +1109,7 @@
 
 ## 菜单栏
 
+- [Vigil](https://github.com/dominik-meszaros/vigil) <img align="bottom" height="13" src="https://badgen.net/github/stars/dominik-meszaros/vigil?style=flat&label=" /> - 让 Mac 在设定时间内或某个应用退出前保持唤醒，之后恢复正常睡眠。
 - [HyperTray](https://github.com/HyperTray/hypertray) <img align="bottom" height="13" src="https://badgen.net/github/stars/HyperTray/hypertray?style=flat&label=" /> - 在菜单栏中显示 USB 设备连接状态、Ping 延迟、网站可用性以及 Shell 脚本的输出。
 - [Gzyms](https://github.com/zalewskigrzegorz/gzyms) <img align="bottom" height="13" src="https://badgen.net/github/stars/zalewskigrzegorz/gzyms?style=flat&label=" /> - 面向开发者的状态栏，一次只显示一条通知横幅，可用快捷键打开、忽略或稍后提醒。
 - [CallReady](https://github.com/theluckystrike/barframe-apps/tree/main/apps/CallReady) <img align="bottom" height="13" src="https://badgen.net/github/stars/theluckystrike/barframe-apps?style=flat&label=" /> - 显示下一场日历通话，蓝牙耳机接管麦克风时恢复首选麦克风，并用一个快捷键静音麦克风。

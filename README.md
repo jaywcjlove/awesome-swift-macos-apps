@@ -1115,6 +1115,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Menubar
 
+- [Vigil](https://github.com/dominik-meszaros/vigil) <img align="bottom" height="13" src="https://badgen.net/github/stars/dominik-meszaros/vigil?style=flat&label=" /> - Keeps your Mac awake for a set time or until an app quits, then lets it sleep normally.
 - [HyperTray](https://github.com/HyperTray/hypertray) <img align="bottom" height="13" src="https://badgen.net/github/stars/HyperTray/hypertray?style=flat&label=" /> - Shows USB connections, ping latency, website uptime, and shell script output in the menu bar.
 - [Gzyms](https://github.com/zalewskigrzegorz/gzyms) <img align="bottom" height="13" src="https://badgen.net/github/stars/zalewskigrzegorz/gzyms?style=flat&label=" /> - Status bar for developers that shows notifications one banner at a time, with keys to open, dismiss or snooze.
 - [CallReady](https://github.com/theluckystrike/barframe-apps/tree/main/apps/CallReady) <img align="bottom" height="13" src="https://badgen.net/github/stars/theluckystrike/barframe-apps?style=flat&label=" /> - Shows the next calendar call, puts the preferred microphone back when a Bluetooth headset takes over, and mutes the microphone with one shortcut.
