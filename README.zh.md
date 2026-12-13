@@ -812,6 +812,7 @@
 - [CotEditor](https://github.com/coteditor/CotEditor) <img align="bottom" height="13" src="https://badgen.net/github/stars/coteditor/CotEditor?style=flat&label=" /> - 适用于 macOS 的轻量级纯文本编辑器。
 - [Fst](https://github.com/mikker/Fst) <img align="bottom" height="13" src="https://badgen.net/github/stars/mikker/Fst?style=flat&label=" /> - 轻快极简的单文件文本编辑器，支持语法高亮与主题切换。
 - [LiteEdit](https://github.com/arietan/lite-edit) <img align="bottom" height="13" src="https://badgen.net/github/stars/arietan/lite-edit?style=flat&label=" /> - 快速打开、浏览和编辑代码的轻量级编辑器。
+- [MacPad](https://github.com/nks-hub/nks-macpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/nks-hub/nks-macpad?style=flat&label=" /> - 支持标签页和草稿恢复的文本编辑器。
 - [MrEditor](https://github.com/MR-TABATA/MrEditor) <img align="bottom" height="13" src="https://badgen.net/github/stars/MR-TABATA/MrEditor?style=flat&label=" /> - 超快速 10 GB+ 文本文件查看与编辑器，秒开大文件、全文搜索、原子写入保存。
 - [Neon Vision Editor](https://github.com/h3pdesign/Neon-Vision-Editor) <img align="bottom" height="13" src="https://badgen.net/github/stars/h3pdesign/Neon-Vision-Editor?style=flat&label=" /> - 轻量现代文本编辑器，专注速度、可读性与自动语法高亮。
 - [Notepad](https://github.com/SimonSmb30/notepad_for_mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/SimonSmb30/notepad_for_mac?style=flat&label=" /> - macOS 纯文本编辑器，支持标签页、自定义外观和快捷键。
