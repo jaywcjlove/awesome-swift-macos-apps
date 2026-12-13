@@ -2247,6 +2247,7 @@
 - [FlashSpace](https://github.com/wojciech-kulik/FlashSpace) <img align="bottom" height="13" src="https://badgen.net/github/stars/wojciech-kulik/FlashSpace?style=flat&label=" /> - 增强并替代 macOS 原生的 Spaces 功能。
 - [Fully](https://github.com/geragarazagh/fully) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/fully?style=flat&label=" /> - 窗口最大化工具：双击标题栏即可让窗口填满屏幕，拖动时窗口仍保持该尺寸。
 - [Fuwa](https://github.com/yuxino/fuwa) <img align="bottom" height="13" src="https://badgen.net/github/stars/yuxino/fuwa?style=flat&label=" /> - 菜单栏工具，将任意窗口镜像为可点击穿透、始终可见的悬浮实时画面。
+- [Gesture Window](https://github.com/laszlo-farkas/gesture-window) <img align="bottom" height="13" src="https://badgen.net/github/stars/laszlo-farkas/gesture-window?style=flat&label=" /> - 使用触控板手势管理窗口、音量和屏幕亮度。
 - [GridTile](https://github.com/ujwalnk/GridTile) <img align="bottom" height="13" src="https://badgen.net/github/stars/ujwalnk/GridTile?style=flat&label=" /> - 键盘驱动的窗口平铺工具，用两次按键的网格工作流快速排布窗口。
 - [Hammerdeck](https://github.com/kouxing2000/hammerdeck) <img align="bottom" height="13" src="https://badgen.net/github/stars/kouxing2000/hammerdeck?style=flat&label=" /> - 面向大屏和多显示器的键盘窗口管理器，支持网格定位与按规则自动重排窗口。
 - [HyprMac](https://github.com/zacharytgray/HyprMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/zacharytgray/HyprMac?style=flat&label=" /> - 受 Hyprland 启发的键盘驱动平铺窗口管理器，自动 dwindle 布局，支持十个工作区。
