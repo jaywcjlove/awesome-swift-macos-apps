@@ -1699,6 +1699,7 @@
 - [Mac System Data Cleaner](https://github.com/prabch/Mac-SysData-Cleaner) <img align="bottom" height="13" src="https://badgen.net/github/stars/prabch/Mac-SysData-Cleaner?style=flat&label=" /> - 追踪并清理膨胀的系统缓存与隐藏垃圾文件。
 - [Sseuksak](https://github.com/taeStyle/Sseuksak) <img align="bottom" height="13" src="https://badgen.net/github/stars/taeStyle/Sseuksak?style=flat&label=" /> - 定期查找并清理垃圾文件以释放磁盘空间，不会擅自永久删除用户文件。
 - [System Data](https://github.com/Jarvis322/macos-sysdata) <img align="bottom" height="13" src="https://badgen.net/github/stars/Jarvis322/macos-sysdata?style=flat&label=" /> - 逐项查看"系统数据"里到底存了什么，需要时再逐项手动删除。
+- [TidyByte](https://github.com/YORDINDIA/tidybyte) <img align="bottom" height="13" src="https://badgen.net/github/stars/YORDINDIA/tidybyte?style=flat&label=" /> - Mac 清理、应用卸载和系统监控工具，所有删除操作都移入废纸篓。 ([Homepage](https://tidybyte.site/mac))
 - [TidyLeft](https://github.com/seanay-sys/tidyleft) <img align="bottom" height="13" src="https://badgen.net/github/stars/seanay-sys/tidyleft?style=flat&label=" /> - 开源 Mac 清理与卸载工具，可清理应用残留、开发工具缓存和无用文件。
 - [Tidymint](https://github.com/HaiTrung-Workspace/tidymint) <img align="bottom" height="13" src="https://badgen.net/github/stars/HaiTrung-Workspace/tidymint?style=flat&label=" /> - Mac 清理工具，可查找杂乱文件并将选中项目移入废纸篓。
 - [Twinfold](https://github.com/Himanshu-Sangshetti/twinfold) <img align="bottom" height="13" src="https://badgen.net/github/stars/Himanshu-Sangshetti/twinfold?style=flat&label=" /> - 利用 APFS 克隆合并重复文件，节省磁盘空间并保留原有路径。
