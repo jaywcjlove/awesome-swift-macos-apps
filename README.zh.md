@@ -1982,6 +1982,7 @@
 - [Easy Write](https://github.com/onekapisch/easy-write) <img align="bottom" height="13" src="https://badgen.net/github/stars/onekapisch/easy-write?style=flat&label=" /> - 快捷键在任意位置翻译和改写文本，完全基于 Apple Intelligence 端侧处理。
 - [FloatTranslator](https://github.com/zorth64/FloatTranslator) <img align="bottom" height="13" src="https://badgen.net/github/stars/zorth64/FloatTranslator?style=flat&label=" /> - 悬浮翻译工具，可在其他应用上方快速翻译文本。
 - [Tlumach](https://github.com/jlab13/tlumach) <img align="bottom" height="13" src="https://badgen.net/github/stars/jlab13/tlumach?style=flat&label=" /> - 菜单栏翻译工具，可在任意应用用快捷键弹出选中文本的翻译面板。
+- [TranslateHUD](https://github.com/jisi71/TranslateHUD) <img align="bottom" height="13" src="https://badgen.net/github/stars/jisi71/TranslateHUD?style=flat&label=" /> - 通过快捷键翻译选中文本或框选的屏幕区域。
 - [Translate Like Me](https://github.com/wiltodelta/translate-like-me) <img align="bottom" height="13" src="https://badgen.net/github/stars/wiltodelta/translate-like-me?style=flat&label=" /> - 快捷键翻译选中文本并原地替换，译文还会模仿你的写作风格。
 - [EasyYeelight](https://github.com/xs0521/EasyYeelight) <img align="bottom" height="13" src="https://badgen.net/github/stars/xs0521/EasyYeelight?style=flat&label=" /> - 非官方软件，支持便捷操作和控制 Yeelight 灯泡。
 - [ECheck](https://github.com/josejuanqm/ECheck) <img align="bottom" height="13" src="https://badgen.net/github/stars/josejuanqm/ECheck?style=flat&label=" /> - 用于 macOS 的小型工具，用于验证 epub 文件。
