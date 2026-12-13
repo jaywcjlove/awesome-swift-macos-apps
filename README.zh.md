@@ -1109,6 +1109,7 @@
 
 ## 菜单栏
 
+- [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) <img align="bottom" height="13" src="https://badgen.net/github/stars/aliaksandryasiukatsis/purrcore?style=flat&label=" /> - 将自家宠物的照片或 GIF 做成菜单栏动画，直观显示 CPU 负载。
 - [Tuck](https://github.com/dominik-meszaros/tuck) <img align="bottom" height="13" src="https://badgen.net/github/stars/dominik-meszaros/tuck?style=flat&label=" /> - 用一条细线隐藏不常用的菜单栏图标，无需屏幕录制权限。
 - [Vigil](https://github.com/dominik-meszaros/vigil) <img align="bottom" height="13" src="https://badgen.net/github/stars/dominik-meszaros/vigil?style=flat&label=" /> - 让 Mac 在设定时间内或某个应用退出前保持唤醒，之后恢复正常睡眠。
 - [HyperTray](https://github.com/HyperTray/hypertray) <img align="bottom" height="13" src="https://badgen.net/github/stars/HyperTray/hypertray?style=flat&label=" /> - 在菜单栏中显示 USB 设备连接状态、Ping 延迟、网站可用性以及 Shell 脚本的输出。
