@@ -1366,6 +1366,7 @@
 - [Kaset](https://github.com/sozercan/kaset) <img align="bottom" height="13" src="https://badgen.net/github/stars/sozercan/kaset?style=flat&label=" /> - 原生 macOS YouTube Music 客户端，采用 Liquid Glass UI。
 - [Kumone](https://github.com/missuo/kumone) <img align="bottom" height="13" src="https://badgen.net/github/stars/missuo/kumone?style=flat&label=" /> - 原生网易云音乐客户端，采用 SwiftUI 编写，支持 Sparkle 自动更新。
 - [lyricsify](https://github.com/mamal72/lyricsify-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/mamal72/lyricsify-mac?style=flat&label=" /> - 用 Swift 编写的简单 Spotify 歌词查看器菜单栏应用程序。
+- [MacAmp](https://github.com/alexrel/macamp) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexrel/macamp?style=flat&label=" /> - 复刻经典 Winamp 2.95 体验的原生 macOS 音乐播放器。
 - [MacMusicPlayer](https://github.com/samzong/macmusicplayer) <img align="bottom" height="13" src="https://badgen.net/github/stars/samzong/macmusicplayer?style=flat&label=" /> - 一款简洁、轻量的 macOS 音乐播放器。
 - [MAcordion](https://github.com/bruiselea/MAcordion) <img align="bottom" height="13" src="https://badgen.net/github/stars/bruiselea/MAcordion?style=flat&label=" /> - 将笔记本电脑变成可演奏的手风琴，开合屏幕带动风箱，用键盘演奏音符。
 - [MadTunes](https://github.com/ShikiSuen/MadTunes) <img align="bottom" height="13" src="https://badgen.net/github/stars/ShikiSuen/MadTunes?style=flat&label=" /> - 一款针对音频发烧友设计的简便的高音质音乐播放器。
