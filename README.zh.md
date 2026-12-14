@@ -534,6 +534,7 @@
 - [Claude Peak](https://github.com/letsur-dev/claude-peak) <img align="bottom" height="13" src="https://badgen.net/github/stars/letsur-dev/claude-peak?style=flat&label=" /> - 通过火焰动画监控 Claude Max 用量，消耗越多火焰越旺。
 - [ClaudeUsage](https://github.com/davidlikescat/claude-code-usage-monitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/davidlikescat/claude-code-usage-monitor?style=flat&label=" /> - 轻量级菜单栏工具，以电池图标形式显示 Claude Code API 用量。
 - [ClaudeUsageBar](https://github.com/Artzainnn/ClaudeUsageBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/Artzainnn/ClaudeUsageBar?style=flat&label=" /> - 轻量级菜单栏工具，实时追踪 Claude.ai 会话与周用量限制并发送通知。
+- [Daylanes](https://github.com/DomenicoDD/Daylanes) <img align="bottom" height="13" src="https://badgen.net/github/stars/DomenicoDD/Daylanes?style=flat&label=" /> - 在时间线上并排显示个人工作时间和同时运行的编程智能体会话，并按项目统计令牌用量。
 - [FinishInbox](https://github.com/jack1231222/finish-inbox) <img align="bottom" height="13" src="https://badgen.net/github/stars/jack1231222/finish-inbox?style=flat&label=" /> - 菜单栏收件箱，为已完成的编码 Agent 任务保留持久未读计数，按项目分组显示。
 - [gas](https://github.com/gilador/gas) <img align="bottom" height="13" src="https://badgen.net/github/stars/gilador/gas?style=flat&label=" /> - 菜单栏用量监控工具，追踪 Claude、OpenAI 与 Grok 的会话、周及模型限额。
 - [Headroom](https://github.com/patwalls/headroom) <img align="bottom" height="13" src="https://badgen.net/github/stars/patwalls/headroom?style=flat&label=" /> - 在菜单栏实时显示 Claude 用量、会话与周配额进度及重置倒计时的监控工具。
