@@ -1325,6 +1325,7 @@
 - [Bartu](https://github.com/bvrtu/bartu) <img align="bottom" height="13" src="https://badgen.net/github/stars/bvrtu/bartu?style=flat&label=" /> - 将刘海变成多功能交互中心，整合通知、音乐控制、系统状态、文件暂存、剪贴板与 AI 编程助手状态。
 - [Brink](https://github.com/StepanBlaha/Brink) <img align="bottom" height="13" src="https://badgen.net/github/stars/StepanBlaha/Brink?style=flat&label=" /> - 屏幕边缘的刘海区域，悬停即可快速查看 Notion 页面与任务。
 - [CineNotch](https://github.com/NikOneZ1/cinenotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/NikOneZ1/cinenotch?style=flat&label=" /> - 将 Safari 和 Chrome 的画中画停靠到 MacBook 刘海中，避免视频挡住工作内容。
+- [ClangNotch](https://github.com/Clang-error/clangnotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Clang-error/clangnotch?style=flat&label=" /> - 在刘海显示 AI 编程代理状态，并可回复或停止危险命令。
 - [Cumba](https://github.com/LJASP-studio/Cumba) <img align="bottom" height="13" src="https://badgen.net/github/stars/LJASP-studio/Cumba?style=flat&label=" /> - 将 MacBook 刘海变成可自定义主题的面板，显示正在播放的内容、Claude Code 和 Codex 的动态，以及日历、天气、剪贴板历史等小组件。
 - [Çentik](https://github.com/YusufEmreYazici/Centik) <img align="bottom" height="13" src="https://badgen.net/github/stars/YusufEmreYazici/Centik?style=flat&label=" /> - 将 MacBook 刘海变成集音乐、系统状态、AI 聊天、剪贴板、文件架和提醒于一体的工具面板。
 - [DynamicNotchKit](https://github.com/MrKai77/DynamicNotchKit) <img align="bottom" height="13" src="https://badgen.net/github/stars/MrKai77/DynamicNotchKit?style=flat&label=" /> - 让你的 macOS 应用无缝适配刘海屏时代
