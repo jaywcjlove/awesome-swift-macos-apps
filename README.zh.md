@@ -2244,6 +2244,7 @@
 - [Defi](https://github.com/qeude/Defi) <img align="bottom" height="13" src="https://badgen.net/github/stars/qeude/Defi?style=flat&label=" /> - 受 Niri 启发的原生快速滚动平铺窗口管理器。
 - [Desktop Profiles](https://github.com/mamiksik/Desktop-Profiles) <img align="bottom" height="13" src="https://badgen.net/github/stars/mamiksik/Desktop-Profiles?style=flat&label=" /> - 一款创新的桌面/窗口管理器。
 - [Dockit](https://github.com/XiCheng148/Dockit) <img align="bottom" height="13" src="https://badgen.net/github/stars/XiCheng148/Dockit?style=flat&label=" /> - 一款可以将任何窗口停靠到屏幕边缘的应用程序。
+- [Docklane](https://github.com/mertdurukan/docklane) <img align="bottom" height="13" src="https://badgen.net/github/stars/mertdurukan/docklane?style=flat&label=" /> - 在菜单栏实时预览所有打开窗口并快速切换的窗口管理工具。
 - [DockAnchor](https://github.com/bwya77/DockAnchor) <img align="bottom" height="13" src="https://badgen.net/github/stars/bwya77/DockAnchor?style=flat&label=" /> - 在多显示器环境中将 macOS 的 Dock 锁定在一个屏幕上。
 - [DockFlip](https://github.com/geezery/DockFlip) <img align="bottom" height="13" src="https://badgen.net/github/stars/geezery/DockFlip?style=flat&label=" /> - 为 macOS 增加 Dock 窗口列表、Flip 3D 切窗和窗口贴靠功能。
 - [DockPin](https://github.com/kangaroo-demo/DockPin) <img align="bottom" height="13" src="https://badgen.net/github/stars/kangaroo-demo/DockPin?style=flat&label=" /> - 将 Dock 固定在指定显示器，退出时恢复系统默认行为。
