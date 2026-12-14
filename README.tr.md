@@ -2144,6 +2144,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 ## VPN ve Proxy
 
+- [Sail](https://github.com/unreadcode/sail) <img align="bottom" height="13" src="https://badgen.net/github/stars/unreadcode/sail?style=flat&label=" /> - Abonelik, yönlendirme ve trafik izleme sunan yerel sing-box proxy istemcisi.
 - [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) <img align="bottom" height="13" src="https://badgen.net/github/stars/shadowsocks/ShadowsocksX-NG?style=flat&label=" /> - ShadowsocksX'in yeni nesli.
 - [BaoLianDeng](https://github.com/madeye/BaoLianDeng) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeye/BaoLianDeng?style=flat&label=" /> - Uygulama başına yönlendirme, abonelikler ve trafik analitiğine sahip Mihomo destekli proxy istemcisi.
 - [Specht](https://github.com/zhuhaow/Specht) <img align="bottom" height="13" src="https://badgen.net/github/stars/zhuhaow/Specht?style=flat&label=" /> - macOS için Network Extension ile oluşturulmuş kural tabanlı proxy uygulaması.

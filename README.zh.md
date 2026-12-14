@@ -2165,6 +2165,7 @@
 
 ## VPN & 代理
 
+- [Sail](https://github.com/unreadcode/sail) <img align="bottom" height="13" src="https://badgen.net/github/stars/unreadcode/sail?style=flat&label=" /> - 基于 sing-box 的原生代理客户端，支持订阅、规则分流和流量监控。
 - [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) <img align="bottom" height="13" src="https://badgen.net/github/stars/shadowsocks/ShadowsocksX-NG?style=flat&label=" /> - ShadowsocksX 的下一代。
 - [BaoLianDeng](https://github.com/madeye/BaoLianDeng) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeye/BaoLianDeng?style=flat&label=" /> - 基于 Mihomo 的代理客户端，支持按应用分流、订阅管理和流量统计。
 - [Specht](https://github.com/zhuhaow/Specht) <img align="bottom" height="13" src="https://badgen.net/github/stars/zhuhaow/Specht?style=flat&label=" /> - 基于规则的代理应用程序，使用 macOS 网络扩展构建。

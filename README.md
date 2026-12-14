@@ -2178,6 +2178,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## VPN & Proxy
 
+- [Sail](https://github.com/unreadcode/sail) <img align="bottom" height="13" src="https://badgen.net/github/stars/unreadcode/sail?style=flat&label=" /> - Native sing-box proxy client with subscriptions, routing rules, and traffic monitoring.
 - [ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) <img align="bottom" height="13" src="https://badgen.net/github/stars/shadowsocks/ShadowsocksX-NG?style=flat&label=" /> - Next Generation of ShadowsocksX.
 - [BaoLianDeng](https://github.com/madeye/BaoLianDeng) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeye/BaoLianDeng?style=flat&label=" /> - Proxy client powered by Mihomo with per-app routing, subscriptions, and traffic analytics.
 - [Specht](https://github.com/zhuhaow/Specht) <img align="bottom" height="13" src="https://badgen.net/github/stars/zhuhaow/Specht?style=flat&label=" /> - Rule-based proxy app built with Network Extension for macOS.
