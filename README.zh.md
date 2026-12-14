@@ -1603,6 +1603,7 @@
 - [FaceGate](https://github.com/dweep-desai/FaceGate-Mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/dweep-desai/FaceGate-Mac?style=flat&label=" /> - 使用人脸识别、Touch ID 或密码锁定敏感应用，所有处理均在设备端完成。
 - [FaceLock](https://github.com/MaxSphinx/FaceLock) <img align="bottom" height="13" src="https://badgen.net/github/stars/MaxSphinx/FaceLock?style=flat&label=" /> - 通过人脸识别保护应用，并拍摄未经授权的访问者。
 - [FaceUnlock](https://github.com/HasBrain/FaceUnlock) <img align="bottom" height="13" src="https://badgen.net/github/stars/HasBrain/FaceUnlock?style=flat&label=" /> - 通过人脸识别解锁电脑，免费、离线、无需额外硬件。
+- [GatekeeperWatch](https://github.com/nyyhao/gatekeeper-watch) <img align="bottom" height="13" src="https://badgen.net/github/stars/nyyhao/gatekeeper-watch?style=flat&label=" /> - 检查 macOS 应用的公证状态、开发者签名、隔离标记及 Apple Silicon 兼容性。
 - [Glance](https://github.com/jonnyoo/glance) <img align="bottom" height="13" src="https://badgen.net/github/stars/jonnyoo/glance?style=flat&label=" /> - 基于设备端人脸识别，看一眼刘海区灵动岛即可解锁 Mac，无需输入密码或触碰 Touch ID。
 - [Hey Mac](https://github.com/iharshitmaurya/HeyMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/iharshitmaurya/HeyMac?style=flat&label=" /> - 通过本地人脸识别解锁屏幕，并为选定应用提供隐私遮罩。
 - [hostflip](https://github.com/heronapp/hostflip) <img align="bottom" height="13" src="https://badgen.net/github/stars/heronapp/hostflip?style=flat&label=" /> - 菜单栏 hosts 切换工具，可快速在多个 /etc/hosts 配置间切换，无需输入密码、没有网页视图。
