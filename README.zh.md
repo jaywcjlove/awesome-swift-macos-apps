@@ -2180,6 +2180,7 @@
 - [Waygate](https://github.com/blitzederich/waygate) <img align="bottom" height="13" src="https://badgen.net/github/stars/blitzederich/waygate?style=flat&label=" /> - 将 Mac 的 VPN 或代理连接共享给局域网内其他设备的网关工具。
 - [WhereAmIP](https://github.com/frinsen/whereamip) <img align="bottom" height="13" src="https://badgen.net/github/stars/frinsen/whereamip?style=flat&label=" /> - 菜单栏显示出口 IP 所在国国旗，可感知 VPN 与 iCloud 私人转送的影响。
 - [unbraid](https://github.com/quiet-crafts/unbraid-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/quiet-crafts/unbraid-mac?style=flat&label=" /> - 按应用分流的 VPN 客户端：每个应用可以使用自己的出口或绕过 VPN，同时 Tailscale 保持连接。
+- [Sail](https://github.com/unreadcode/sail) <img align="bottom" height="13" src="https://badgen.net/github/stars/unreadcode/sail?style=flat&label=" /> - 由 sing-box 驱动的菜单栏代理客户端，支持 TUN 模式、订阅管理与规则分流。
 
 ## 视频
 
