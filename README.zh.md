@@ -424,6 +424,7 @@
 - [DeepSeek Harness](https://github.com/luochenw/deepseek-harness-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/luochenw/deepseek-harness-macos?style=flat&label=" /> - DSH (DeepSeek Harness) 的独立非官方原生客户端。
 - [EnhancedSkills](https://github.com/sameerbajaj/EnhancedSkills) <img align="bottom" height="13" src="https://badgen.net/github/stars/sameerbajaj/EnhancedSkills?style=flat&label=" /> - 原生 macOS AI 技能管理器，支持评估、提供商验证和一键修复。
 - [Feather](https://github.com/yurirxmos/feather) <img align="bottom" height="13" src="https://badgen.net/github/stars/yurirxmos/feather?style=flat&label=" /> - 根据屏幕内容起草回复的 AI 写作助手。
+- [Footbridge](https://github.com/mrahmadt/footbridge) <img align="bottom" height="13" src="https://badgen.net/github/stars/mrahmadt/footbridge?style=flat&label=" /> - 通过 MCP 让 AI 助手访问和操作 Mac 自带应用。
 - [Gesher](https://github.com/EphraimElgrabli/gesher) <img align="bottom" height="13" src="https://badgen.net/github/stars/EphraimElgrabli/gesher?style=flat&label=" /> - 通过 MCP 和命令行让 AI 助手访问备忘录、日历等 Apple 应用。
 - [Pippa](https://github.com/tschnorpfeil/pippa) <img align="bottom" height="13" src="https://badgen.net/github/stars/tschnorpfeil/pippa?style=flat&label=" /> - 在 Mac 本地运行的 AI 助手，可解释信件、制作照片 PDF、起草邮件和日程。
 - [Poli](https://github.com/luchi0208/Poli) <img align="bottom" height="13" src="https://badgen.net/github/stars/luchi0208/Poli?style=flat&label=" /> - 在任意应用中提供校对、改写、总结、翻译等功能的端侧 AI 写作助手。
