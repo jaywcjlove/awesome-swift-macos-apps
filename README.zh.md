@@ -466,6 +466,7 @@
 - [Cove](https://github.com/huyanxius/Cove) <img align="bottom" height="13" src="https://badgen.net/github/stars/huyanxius/Cove?style=flat&label=" /> - 原生 macOS 工作区，整合 Claude Code 与 Codex，提供会话侧栏、编辑器和变更审阅。
 - [Fazm](https://github.com/m13v/fazm) <img align="bottom" height="13" src="https://badgen.net/github/stars/m13v/fazm?style=flat&label=" /> - 基于辅助功能和屏幕捕获能力的语音控制 AI 代理。
 - [flowcode](https://github.com/michalstrnadel/flowcode-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/michalstrnadel/flowcode-app?style=flat&label=" /> - 为 Claude Code 赋予语音交互能力，支持本地 TTS 朗读回复与 STT 语音输入。
+- [Holler](https://github.com/Fermium/holler) <img align="bottom" height="13" src="https://badgen.net/github/stars/Fermium/holler?style=flat&label=" /> - 为 AI agent 提供醒目响亮的通知：提示音、语音播报和屏幕大字，通过本地 MCP 服务器或 HTTP API 调用。
 - [Personal Ops Manual](https://github.com/aka-kika/personal-ops-manual) <img align="bottom" height="13" src="https://badgen.net/github/stars/aka-kika/personal-ops-manual?style=flat&label=" /> - 本地优先的 macOS 配置手册，用 Markdown 记录设备、服务与智能体信息，并通过 MCP 提供给 AI 助手。
 - [Porter](https://github.com/matteogilioli/porter-for-claude-desktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/matteogilioli/porter-for-claude-desktop?style=flat&label=" /> - 管理多个 Claude Desktop 账号并在账号间迁移会话的菜单栏应用。
 - [Prowl](https://github.com/onevcat/Prowl) <img align="bottom" height="13" src="https://badgen.net/github/stars/onevcat/Prowl?style=flat&label=" /> - 用于并行运行 AI 编码代理的命令中心。
