@@ -901,6 +901,7 @@
 ## 游戏
 
 - [AdaEngine](https://github.com/AdaEngine/AdaEngine) <img align="bottom" height="13" src="https://badgen.net/github/stars/AdaEngine/AdaEngine?style=flat&label=" /> - 用 Swift 编写的跨平台 2D 和 3D 游戏引擎。
+- [DualSenseMac](https://github.com/samuelsluiter-cyber/DualSenseMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/samuelsluiter-cyber/DualSenseMac?style=flat&label=" /> - 面向 PS5 DualSense 和 DualShock 4 手柄的零依赖 Swift 6 macOS 应用，支持自定义自适应扳机、USB-C 实时音频转触觉反馈（无需 BlackHole）、Mac 桌面控制及 Wine/CrossOver UDP 桥接。
 - [Dynamic Dark Mode](https://github.com/ApolloZhu/Dynamic-Dark-Mode) <img align="bottom" height="13" src="https://badgen.net/github/stars/ApolloZhu/Dynamic-Dark-Mode?style=flat&label=" /> - 深色模式自动化工具。
 - [GameCase](https://github.com/Tiaoge-tou/GameCase) <img align="bottom" height="13" src="https://badgen.net/github/stars/Tiaoge-tou/GameCase?style=flat&label=" /> - 用于侧载、管理和启动 iOS 移植游戏的游戏库容器。
 - [Highball](https://github.com/gauthierpiarrette/highball) <img align="bottom" height="13" src="https://badgen.net/github/stars/gauthierpiarrette/highball?style=flat&label=" /> - 用于配置 Wine、DXMT、D3DMetal 和 DXVK 以运行 Windows 游戏的启动器与兼容性管理工具。
