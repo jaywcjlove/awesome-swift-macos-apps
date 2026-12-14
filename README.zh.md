@@ -194,6 +194,7 @@
 - [BalanceKeeper](https://github.com/fratayaydn/balancekeeper) <img align="bottom" height="13" src="https://badgen.net/github/stars/fratayaydn/balancekeeper?style=flat&label=" /> - 自动恢复被 macOS 更改的左右声道平衡。
 - [Biscotti](https://github.com/scosman/Biscotti) <img align="bottom" height="13" src="https://badgen.net/github/stars/scosman/Biscotti?style=flat&label=" /> - 私密会议录音工具，可生成带说话人标注的转写与摘要。
 - [Blurt](https://github.com/AssemblyAI/blurt) <img align="bottom" height="13" src="https://badgen.net/github/stars/AssemblyAI/blurt?style=flat&label=" /> - 按住快捷键即可用 AssemblyAI 语音听写，并将润色后的文字输入当前应用。
+- [Brooky](https://github.com/brookyapp/brooky) <img align="bottom" height="13" src="https://badgen.net/github/stars/brookyapp/brooky?style=flat&label=" /> - 原生 macOS 音频混音器，可将应用和系统声音混入通话麦克风。
 - [Cacophony](https://github.com/stonerl/cacophony) <img align="bottom" height="13" src="https://badgen.net/github/stars/stonerl/cacophony?style=flat&label=" /> - 将系统音频同步输出到多个 AirPlay 2 音箱。
 - [CanYouHearMe](https://github.com/rafaelSwi/CanYouHearMe) <img align="bottom" height="13" src="https://badgen.net/github/stars/rafaelSwi/CanYouHearMe?style=flat&label=" /> - 轻量简洁的麦克风自监听工具。
 - [Cadenza](https://github.com/DragonKingIO/Cadenza-voice) <img align="bottom" height="13" src="https://badgen.net/github/stars/DragonKingIO/Cadenza-voice?style=flat&label=" /> - 本地优先的语音输入工具，按住快捷键说话即可将文字输入光标处，也可选用云端识别。
