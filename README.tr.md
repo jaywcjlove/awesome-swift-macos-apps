@@ -319,6 +319,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 ## Yedekleme
 
 - [Arco](https://github.com/loomi-labs/arco) <img align="bottom" height="13" src="https://badgen.net/github/stars/loomi-labs/arco?style=flat&label=" /> - Sadelik göz önünde bulundurularak tasarlanmış artımlı yedekleme aracı.
+- [BitMatch](https://github.com/BitmatchApp/Bitmatch) <img align="bottom" height="13" src="https://badgen.net/github/stars/BitmatchApp/Bitmatch?style=flat&label=" /> - Kamera kartlarını birden çok diske yedekler ve her kopyayı doğrular.
 - [Configgy](https://github.com/rocavence/Configgy-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/rocavence/Configgy-app?style=flat&label=" /> - Oturum açma veya anahtar olmadan uygulama ayarlarını mevcut bulut klasörünüze yedekleyin ve geri yükleyin.
 - [Keelhaven](https://github.com/shenxianpeng/keelhaven) <img align="bottom" height="13" src="https://badgen.net/github/stars/shenxianpeng/keelhaven?style=flat&label=" /> - Seçilen klasörlerin yerel sürücülere, NAS/SFTP'ye veya S3'e zamanlanmış yedeklemelerini sessizce çalıştıran ve standart restic depoları üreten restic tabanlı bir yedekleme aracı.
 - [Syncalicious](https://github.com/zenangst/Syncalicious) <img align="bottom" height="13" src="https://badgen.net/github/stars/zenangst/Syncalicious?style=flat&label=" /> - macOS tercihlerini senkronize eder.
