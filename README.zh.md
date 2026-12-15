@@ -2091,7 +2091,7 @@
 - [SDTally](https://github.com/guiselig/sdtally) <img align="bottom" height="13" src="https://badgen.net/github/stars/guiselig/sdtally?style=flat&label=" /> - 只读磁盘分析工具，可查看 macOS「系统数据」的真实文件占用。
 - [SciLook](https://github.com/stanczykwyatt/scilook) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/scilook?style=flat&label=" /> - Quick Look 扩展，预览 NWB、HDF5、MATLAB .mat 和 NumPy 文件的结构和图表。
 - [Screen Loupe](https://github.com/ayenora/screen-loupe) <img align="bottom" height="13" src="https://badgen.net/github/stars/ayenora/screen-loupe?style=flat&label=" /> - 小巧的原生屏幕放大镜，随时放大屏幕任意区域查看细节。
-- [Screencap](https://github.com/yahorbarkouski/screencap) <img align="bottom" height="13" src="https://badgen.net/github/stars/yahorbarkouski/screencap?style=flat&label=" /> - 搜索历史截图中的文字，按 ⌥Space 即可切回处理某项任务时用过的标签页和窗口。
+- [Screencap](https://github.com/yahorbarkouski/screencap) <img align="bottom" height="13" src="https://badgen.net/github/stars/yahorbarkouski/screencap?style=flat&label=" /> - 搜索屏幕历史记录，按 ⌥Space 回到上次工作的地方。
 - [ScreenShade](https://github.com/zm2529/ScreenShade) <img align="bottom" height="13" src="https://badgen.net/github/stars/zm2529/ScreenShade?style=flat&label=" /> - AI 操作桌面时遮黑屏幕的工具。
 - [ScreenTranslate](https://github.com/hcmhcs/screenTranslate) <img align="bottom" height="13" src="https://badgen.net/github/stars/hcmhcs/screenTranslate?style=flat&label=" /> - 支持 OCR 截图与划词直译的屏幕文本翻译工具，默认端侧处理。
 - [Scrollr](https://github.com/atuuuuuuu/Scrollr) <img align="bottom" height="13" src="https://badgen.net/github/stars/atuuuuuuu/Scrollr?style=flat&label=" /> - 独立反转外接鼠标滚动方向，同时保留触控板设置的菜单栏工具。
