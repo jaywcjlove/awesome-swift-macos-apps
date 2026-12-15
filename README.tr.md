@@ -898,6 +898,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 ## Oyunlar
 
 - [AdaEngine](https://github.com/AdaEngine/AdaEngine) <img align="bottom" height="13" src="https://badgen.net/github/stars/AdaEngine/AdaEngine?style=flat&label=" /> - Swift ile yazılmış platformlar arası 2B ve 3B oyun motoru.
+- [DualSenseMac](https://github.com/samuelsluiter-cyber/DualSenseMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/samuelsluiter-cyber/DualSenseMac?style=flat&label=" /> - PS5 DualSense ve DualShock 4 kontrolcüleri için sıfır bağımlılıklı Swift 6 macOS uygulaması: özel Uyarlanabilir Tetikler, BlackHole gerektirmeyen USB-C Audio-to-Haptics, tam Mac kontrolü ve Wine/CrossOver UDP köprüsü.
 - [Dynamic Dark Mode](https://github.com/ApolloZhu/Dynamic-Dark-Mode) <img align="bottom" height="13" src="https://badgen.net/github/stars/ApolloZhu/Dynamic-Dark-Mode?style=flat&label=" /> - Koyu mod otomasyon aracı.
 - [GameCase](https://github.com/Tiaoge-tou/GameCase) <img align="bottom" height="13" src="https://badgen.net/github/stars/Tiaoge-tou/GameCase?style=flat&label=" /> - Port edilmiş iOS oyunlarını yönetmek ve başlatmak için dışarıdan yüklenmiş oyun kütüphanesi.
 - [Highball](https://github.com/gauthierpiarrette/highball) <img align="bottom" height="13" src="https://badgen.net/github/stars/gauthierpiarrette/highball?style=flat&label=" /> - Wine, DXMT, D3DMetal ve DXVK'yı yapılandıran Windows oyun başlatıcısı ve uyumluluk yöneticisi.

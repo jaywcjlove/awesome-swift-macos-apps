@@ -907,6 +907,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 ## Games
 
 - [AdaEngine](https://github.com/AdaEngine/AdaEngine) <img align="bottom" height="13" src="https://badgen.net/github/stars/AdaEngine/AdaEngine?style=flat&label=" /> - A cross-platform 2D and 3D game engine written in Swift.
+- [DualSenseMac](https://github.com/samuelsluiter-cyber/DualSenseMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/samuelsluiter-cyber/DualSenseMac?style=flat&label=" /> - Zero-dependency Swift 6 macOS app for PS5 DualSense & DualShock 4 controllers with custom Adaptive Triggers, live USB-C Audio-to-Haptics (no BlackHole), couch Mac control, and Wine/CrossOver UDP bridge.
 - [Dynamic Dark Mode](https://github.com/ApolloZhu/Dynamic-Dark-Mode) <img align="bottom" height="13" src="https://badgen.net/github/stars/ApolloZhu/Dynamic-Dark-Mode?style=flat&label=" /> - Dark mode automation tool.
 - [GameCase](https://github.com/Tiaoge-tou/GameCase) <img align="bottom" height="13" src="https://badgen.net/github/stars/Tiaoge-tou/GameCase?style=flat&label=" /> - Sideloaded game library for managing and launching ported iOS games.
 - [Highball](https://github.com/gauthierpiarrette/highball) <img align="bottom" height="13" src="https://badgen.net/github/stars/gauthierpiarrette/highball?style=flat&label=" /> - Windows game launcher and compatibility manager that configures Wine, DXMT, D3DMetal, and DXVK.
