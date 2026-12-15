@@ -1767,6 +1767,7 @@
 - [DiskSage](https://github.com/stealthdev-labs/disksage) <img align="bottom" height="13" src="https://badgen.net/github/stars/stealthdev-labs/disksage?style=flat&label=" /> - 开源磁盘清理工具，提供旭日图、重复文件查找、大文件视图与安全删除建议。
 - [Diagnostics](https://github.com/macmade/Diagnostics) <img align="bottom" height="13" src="https://badgen.net/github/stars/macmade/Diagnostics?style=flat&label=" /> - 系统诊断报告查看器，用于分析 macOS 应用崩溃日志。
 - [DockDoor](https://github.com/ejbills/DockDoor) <img align="bottom" height="13" src="https://badgen.net/github/stars/ejbills/DockDoor?style=flat&label=" /> - macOS 的窗口窥视
+- [DockTwin](https://github.com/docktwin356/DockTwin) <img align="bottom" height="13" src="https://badgen.net/github/stars/docktwin356/DockTwin?style=flat&label=" /> - 在第二块显示器上实时复刻你的程序坞，支持液态玻璃、放大效果、角标和触控显示器。
 - [Dopamine](https://github.com/UniversalSDK/Dopamine) <img align="bottom" height="13" src="https://badgen.net/github/stars/UniversalSDK/Dopamine?style=flat&label=" /> - 合盖时将屏幕背光降至 0 尼特，让 Apple Silicon Mac 保持唤醒。
 - [Dorso](https://github.com/tldev/dorso) <img align="bottom" height="13" src="https://badgen.net/github/stars/tldev/dorso?style=flat&label=" /> - 坐姿提醒工具，检测到驼背时会逐步模糊屏幕。
 - [AirPoise](https://github.com/jaskirat1616/AirPoise) <img align="bottom" height="13" src="https://badgen.net/github/stars/jaskirat1616/AirPoise?style=flat&label=" /> - 菜单栏应用，利用 AirPods 提醒坐姿并将头部动作映射为快捷键，全部在设备端运行。
