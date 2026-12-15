@@ -321,6 +321,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 ## Backup
 
 - [Arco](https://github.com/loomi-labs/arco) <img align="bottom" height="13" src="https://badgen.net/github/stars/loomi-labs/arco?style=flat&label=" /> - An incremental backup tool designed with simplicity in mind.
+- [BitMatch](https://github.com/BitmatchApp/Bitmatch) <img align="bottom" height="13" src="https://badgen.net/github/stars/BitmatchApp/Bitmatch?style=flat&label=" /> - Copies camera cards to multiple drives and verifies each copy with checksums.
 - [Configgy](https://github.com/rocavence/Configgy-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/rocavence/Configgy-app?style=flat&label=" /> - Back up and restore app settings to your existing cloud folder, without logins or keys.
 - [Keelhaven](https://github.com/shenxianpeng/keelhaven) <img align="bottom" height="13" src="https://badgen.net/github/stars/shenxianpeng/keelhaven?style=flat&label=" /> - A restic-based backup tool that silently runs scheduled backups of chosen folders to local drives, NAS/SFTP, or S3, producing standard restic repositories.
 - [Syncalicious](https://github.com/zenangst/Syncalicious) <img align="bottom" height="13" src="https://badgen.net/github/stars/zenangst/Syncalicious?style=flat&label=" /> - Sync macOS preferences.
