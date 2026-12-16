@@ -334,6 +334,7 @@
 - [Browseroute](https://github.com/TerrifiedBug/browseroute) <img align="bottom" height="13" src="https://badgen.net/github/stars/TerrifiedBug/browseroute?style=flat&label=" /> - 接管系统默认浏览器，按域名与路径规则把每个链接分发到指定浏览器。
 - [BrowSync](https://github.com/chentao1006/BrowSync) <img align="bottom" height="13" src="https://badgen.net/github/stars/chentao1006/BrowSync?style=flat&label=" /> - 多浏览器分流与同步中枢。
 - [browserdaddy](https://github.com/Significant-Hobbies/browserdaddy) <img align="bottom" height="13" src="https://badgen.net/github/stars/Significant-Hobbies/browserdaddy?style=flat&label=" /> - 本地优先的浏览智能工具：统一归档跨浏览器历史、跟踪真实注意力，并在后台路由链接。
+- [Cam](https://github.com/cam-browser/cam-browser) <img align="bottom" height="13" src="https://badgen.net/github/stars/cam-browser/cam-browser?style=flat&label=" /> - 原生 macOS 浏览器，采用真正的 Liquid Glass，内置广告和跟踪器拦截以及免费的设备端 AI 助手。
 - [Cra](https://github.com/VictorKildahl/cra) <img align="bottom" height="13" src="https://badgen.net/github/stars/VictorKildahl/cra?style=flat&label=" /> - 原生 macOS 浏览器，以侧边栏取代顶部标签栏。
 - [Detour](https://github.com/ten50-nl/detour) <img align="bottom" height="13" src="https://badgen.net/github/stars/ten50-nl/detour?style=flat&label=" /> - 根据链接内容、来源应用、浏览历史和工作区自动选择浏览器与配置文件。
 - [Finicky](https://github.com/johnste/finicky) <img align="bottom" height="13" src="https://badgen.net/github/stars/johnste/finicky?style=flat&label=" /> - 始终打开正确的浏览器。
