@@ -1578,6 +1578,7 @@
 - [Starcat](https://github.com/starcat-app/Starcat) <img align="bottom" height="13" src="https://badgen.net/github/stars/starcat-app/Starcat?style=flat&label=" /> - 把 GitHub Stars 同步为可搜索、可打标签、支持 AI 辅助理解的本地知识库。
 - [SATF](https://github.com/tran-minh-khoi/SATF) <img align="bottom" height="13" src="https://badgen.net/github/stars/tran-minh-khoi/SATF?style=flat&label=" /> - 拖动文件时轻轻一晃，即可在光标下的环形菜单中转换格式、合并为 PDF、压缩或解压。
 - [OCR](https://github.com/geragarazagh/ocr) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/ocr?style=flat&label=" /> - 屏幕文字识别工具：屏幕上任意选定区域中的文字会被复制到剪贴板。
+- [Slot](https://github.com/xiray/slot) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiray/slot?style=flat&label=" /> - 开源菜单栏工具，按全局快捷键呼出可自定义的文字预设面板，把选中的文字填入当前应用。
 
 ## 任务管理
 
