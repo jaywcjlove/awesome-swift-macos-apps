@@ -960,6 +960,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [SwiftVM](https://github.com/swiftvm-app/swiftvm) <img align="bottom" height="13" src="https://badgen.net/github/stars/swiftvm-app/swiftvm?style=flat&label=" /> - Run and manage virtual machines in a native macOS app.
 - [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) <img align="bottom" height="13" src="https://badgen.net/github/stars/insidegui/VirtualBuddy?style=flat&label=" /> - Virtual machine manager for running recent macOS versions on Apple Silicon.
 - [vphone-cli](https://github.com/Lakr233/vphone-cli) <img align="bottom" height="13" src="https://badgen.net/github/stars/Lakr233/vphone-cli?style=flat&label=" /> - CLI to boot a virtual iPhone (iOS 26) with Apple Virtualization.framework and PCC research VM infrastructure.
+- [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/wbw20000/gold-vm-manager?style=flat&label=" /> - Free, open-source macOS GUI for Tart VMs on Apple Silicon: isolated Linux desktops where AI coding agents run, with one-click templates and drag-and-drop file transfer.
 
 ## Graphics
 
