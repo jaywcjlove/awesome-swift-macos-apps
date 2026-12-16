@@ -851,6 +851,7 @@
 - [cmdX](https://github.com/YONN2222/cmdX) <img align="bottom" height="13" src="https://badgen.net/github/stars/YONN2222/cmdX?style=flat&label=" /> - 为 Finder 添加 ⌘X 剪切与 ⌘V 移动文件快捷键。
 - [Finder Grouping Assistant](https://github.com/myyccccc/Finder-Grouping-Assistant) <img align="bottom" height="13" src="https://badgen.net/github/stars/myyccccc/Finder-Grouping-Assistant?style=flat&label=" /> - 菜单栏小工具，自动为每个 Finder 窗口应用你选的分组和排序。
 - [Gocci](https://github.com/piro0919/gocci) <img align="bottom" height="13" src="https://badgen.net/github/stars/piro0919/gocci?style=flat&label=" /> - 从菜单栏把 Google 云端硬盘挂载到 Finder 的任意位置。
+- [GeoPeek](https://github.com/serifsadi/geopeek) <img align="bottom" height="13" src="https://badgen.net/github/stars/serifsadi/geopeek?style=flat&label=" /> - 在地图上预览 GeoJSON、KML、KMZ 和 GPX 文件，并提供属性表和统计信息的应用和 Quick Look 扩展。
 - [FileFluss](https://github.com/rana-gmbh/FileFluss) <img align="bottom" height="13" src="https://badgen.net/github/stars/rana-gmbh/FileFluss?style=flat&label=" /> - 支持云存储的双面板文件管理器，提供无缝的文件操作。
 - [FileMint](https://github.com/FileMintApp/FileMint) <img align="bottom" height="13" src="https://badgen.net/github/stars/FileMintApp/FileMint?style=flat&label=" /> - 在 Finder 右键菜单中通过模板创建和管理文件的扩展。
 - [FileTidy](https://github.com/taeStyle/FileTidy) <img align="bottom" height="13" src="https://badgen.net/github/stars/taeStyle/FileTidy?style=flat&label=" /> - 按类型、分辨率、大小、日期及照片人物等规则自动整理文件和照片。
