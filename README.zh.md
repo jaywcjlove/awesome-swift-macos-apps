@@ -2000,6 +2000,7 @@
 - [Byakugan Scan](https://github.com/halcyon-past/byakugan-scan) <img align="bottom" height="13" src="https://badgen.net/github/stars/halcyon-past/byakugan-scan?style=flat&label=" /> - 离线菜单栏扫描工具，支持 OCR、二维码、条形码与表格提取。
 - [Mac Coffee](https://github.com/Elliotwu-7/Mac-Coffee) <img align="bottom" height="13" src="https://badgen.net/github/stars/Elliotwu-7/Mac-Coffee?style=flat&label=" /> - 菜单栏防休眠工具，可定时恢复正常睡眠，并在使用电池时自动恢复休眠。
 - [MacCam](https://github.com/polyackiy/MacCam) <img align="bottom" height="13" src="https://badgen.net/github/stars/polyackiy/MacCam?style=flat&label=" /> - 完全离线的运动检测安防摄像工具，检测到移动时将视频片段录制到本地。
+- [Mudra](https://github.com/AdithyanI/mudra) <img align="bottom" height="13" src="https://badgen.net/github/stars/AdithyanI/mudra?style=flat&label=" /> - 通过摄像头识别手势并控制 Mac。
 - [PhoneCam](https://github.com/wybaby168/phonecam) <img align="bottom" height="13" src="https://badgen.net/github/stars/wybaby168/phonecam?style=flat&label=" /> - 把兼容的 Android 手机或 iPhone 变成 Mac 的摄像头。
 - [File Island](https://github.com/TREAFREE/FileIsland) <img align="bottom" height="13" src="https://badgen.net/github/stars/TREAFREE/FileIsland?style=flat&label=" /> - 将图片、视频、音频和整个文件夹拖到屏幕顶部即可在本地完成转换。
 - [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) <img align="bottom" height="13" src="https://badgen.net/github/stars/Neighbor-Z/SwiftMTP?style=flat&label=" /> - 用于浏览 MTP 设备并与 Android 设备传输文件的管理工具。
