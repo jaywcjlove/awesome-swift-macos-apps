@@ -405,6 +405,7 @@
 - [Aiassistant](https://github.com/Joaov41/Aiassistant) <img align="bottom" height="13" src="https://badgen.net/github/stars/Joaov41/Aiassistant?style=flat&label=" /> - 一键唤起的轻量化AI快捷处理工具。
 - [Ask Key](https://github.com/sudoHG/AskKey) <img align="bottom" height="13" src="https://badgen.net/github/stars/sudoHG/AskKey?style=flat&label=" /> - 为 AI 代理管理加密密钥，每次使用需审批，密钥仅交给目标程序。
 - [brb](https://github.com/usebrb/brb) <img align="bottom" height="13" src="https://badgen.net/github/stars/usebrb/brb?style=flat&label=" /> - Claude Code 运行长任务时提供休息选项，完成后弹出一行摘要，并一键回到原会话。
+- [Brok Bot](https://github.com/sam-eer12/brok-bot) <img align="bottom" height="13" src="https://badgen.net/github/stars/sam-eer12/brok-bot?style=flat&label=" /> - 可记忆信息、操作 Mac 并协同多个 AI 代理的个人 AI 助手。
 - [Chorus (AskChorus)](https://github.com/askchorus/chorus) <img align="bottom" height="13" src="https://badgen.net/github/stars/askchorus/chorus?style=flat&label=" /> - 使用现有账号同时向多个 AI 提问，并排比较回答。
 - [Claude Accounts](https://github.com/jomonkj/claude-accounts) <img align="bottom" height="13" src="https://badgen.net/github/stars/jomonkj/claude-accounts?style=flat&label=" /> - 菜单栏应用，快速切换 Claude 桌面账号而无需重新登录。
 - [Claude-Usage](https://github.com/eastonsuo/claude-desktop-usage) <img align="bottom" height="13" src="https://badgen.net/github/stars/eastonsuo/claude-desktop-usage?style=flat&label=" /> - 一个小巧的悬浮组件，无需打开浏览器即可一眼查看 Claude.ai 用量。
