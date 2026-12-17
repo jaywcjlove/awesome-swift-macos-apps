@@ -1616,6 +1616,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Starcat](https://github.com/starcat-app/Starcat) <img align="bottom" height="13" src="https://badgen.net/github/stars/starcat-app/Starcat?style=flat&label=" /> - Syncs your GitHub Stars into a searchable, taggable local knowledge base with AI-assisted insights.
 - [SATF](https://github.com/tran-minh-khoi/SATF) <img align="bottom" height="13" src="https://badgen.net/github/stars/tran-minh-khoi/SATF?style=flat&label=" /> - Shake a dragged file to convert, merge into a PDF, zip, or extract it from a radial menu under your cursor.
 - [OCR](https://github.com/geragarazagh/ocr) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/ocr?style=flat&label=" /> - Screen text recognition: the text of any selected area of the screen is copied to the clipboard.
+- [Slot](https://github.com/xiray/slot) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiray/slot?style=flat&label=" /> - Open-source menu bar tool that opens a customizable grid of reusable text snippets with a global shortcut and inserts the selected text into the active app.
 
 ## Task Manager
 

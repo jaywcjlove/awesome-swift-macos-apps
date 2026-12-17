@@ -1590,6 +1590,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Starcat](https://github.com/starcat-app/Starcat) <img align="bottom" height="13" src="https://badgen.net/github/stars/starcat-app/Starcat?style=flat&label=" /> - GitHub Yıldızlarınızı yapay zeka destekli içgörülerle aranabilir, etiketlenebilir bir yerel bilgi tabanına senkronize eder.
 - [SATF](https://github.com/tran-minh-khoi/SATF) <img align="bottom" height="13" src="https://badgen.net/github/stars/tran-minh-khoi/SATF?style=flat&label=" /> - Sürüklenen bir dosyayı imlecinizin altındaki dairesel bir menüden dönüştürmek, PDF'te birleştirmek, sıkıştırmak veya çıkarmak için sallayın.
 - [OCR](https://github.com/geragarazagh/ocr) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/ocr?style=flat&label=" /> - Ekran metni tanıma: ekranın seçilen herhangi bir alanındaki metin panoya kopyalanır.
+- [Slot](https://github.com/xiray/slot) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiray/slot?style=flat&label=" /> - Global kısayolla yeniden kullanılabilir metin parçacıklarından oluşan özelleştirilebilir bir ızgara açan ve seçilen metni etkin uygulamaya ekleyen açık kaynaklı menü çubuğu aracı.
 
 ## Görev Yöneticisi
 
