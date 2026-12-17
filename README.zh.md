@@ -414,6 +414,7 @@
 - [Calyx](https://github.com/yuuichieguchi/Calyx) <img align="bottom" height="13" src="https://badgen.net/github/stars/yuuichieguchi/Calyx?style=flat&label=" /> - 并行运行和监管 Claude Code、Codex、OpenCode 与 Hermes 等编码代理，提供统一审批收件箱、持久化会话、命令历史和行内差异审查。
 - [Capturist MCP](https://github.com/vortex-303/capturist-mcp) <img align="bottom" height="13" src="https://badgen.net/github/stars/vortex-303/capturist-mcp?style=flat&label=" /> - 让 AI 助手通过 MCP 搜索并读取 Mac 本地截图资料。
 - [Chorus](https://github.com/askchorus/chorus) <img align="bottom" height="13" src="https://badgen.net/github/stars/askchorus/chorus?style=flat&label=" /> - 使用现有账号在原生聊天应用中同时向多个 AI 提问，无需 API 密钥。
+- [OpenDive](https://github.com/tony-sha/opendive) <img align="bottom" height="13" src="https://badgen.net/github/stars/tony-sha/opendive?style=flat&label=" /> - 原生 macOS AI 桌面操控助手（开源 Skydive 平替），支持四通道混合加速（359ms 高频直达、Chrome/Arc CDP、流式批量 DSL）、Apple 瓷白/深空双主题液态玻璃浮窗、原地确认环、隐私保护盾、本地 SQLite 记忆、双向 MCP 与可选灵动岛实时语音陪伴。
 - [Rovai AI](https://github.com/murray17/rovai-ai) <img align="bottom" height="13" src="https://badgen.net/github/stars/murray17/rovai-ai?style=flat&label=" /> - 面向编程代理团队的协作工作区，支持共享对话、任务委派和记忆。
 - [ClipAi](https://github.com/https://github.com/michaelh03/ClipAi) <img align="bottom" height="13" src="https://badgen.net/github/stars/https://github.com/michaelh03/ClipAi?style=flat&label=" /> - 一键将复制内容发送给 AI，高效完成各类任务。
 - [Clicky](https://github.com/farzaa/clicky) <img align="bottom" height="13" src="https://badgen.net/github/stars/farzaa/clicky?style=flat&label=" /> - AI教学助手，驻留在光标旁边并能查看屏幕内容。
