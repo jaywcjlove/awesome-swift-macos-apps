@@ -1431,6 +1431,7 @@
 - [Jupyter Notebook Viewer](https://github.com/tuxu/nbviewer-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/tuxu/nbviewer-app?style=flat&label=" /> - 用于 macOS 的笔记本查看器。
 - [Knopo](https://github.com/alkalim/Knopo) <img align="bottom" height="13" src="https://badgen.net/github/stars/alkalim/Knopo?style=flat&label=" /> - 以块为单元的大纲编辑器，笔记以纯 Markdown 文件存储，无锁定、自由拥有。
 - [Loam.md](https://github.com/Azilone/Loam.md) <img align="bottom" height="13" src="https://badgen.net/github/stars/Azilone/Loam.md?style=flat&label=" /> - 原生 Markdown 笔记本，支持社区或 AI 智能体开发的插件。
+- [Merum](https://github.com/geragarazagh/merum) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/merum?style=flat&label=" /> - 纯文本笔记：按快捷键即可在任意应用上方显示，粘贴的任何内容都会变成文本。
 - [NoteTaker](https://github.com/insidegui/NoteTaker) <img align="bottom" height="13" src="https://badgen.net/github/stars/insidegui/NoteTaker?style=flat&label=" /> - 适用于 macOS 和 iOS 的简单笔记应用，使用 Realm 和 CloudKit 进行同步。
 - [Notenik](https://github.com/hbowie/notenik-swift) <img align="bottom" height="13" src="https://badgen.net/github/stars/hbowie/notenik-swift?style=flat&label=" /> - 具有多种组织选项的笔记应用。
 - [Notra](https://github.com/akopulko/notra) <img align="bottom" height="13" src="https://badgen.net/github/stars/akopulko/notra?style=flat&label=" /> - SwiftUI 笔记应用，每条笔记以 TextBundle 文档存储，包含 Markdown 内容与本地资源。
