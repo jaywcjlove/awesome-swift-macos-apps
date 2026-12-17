@@ -1346,6 +1346,7 @@
 - [Gojo](https://github.com/rohoswagger/gojo) <img align="bottom" height="13" src="https://badgen.net/github/stars/rohoswagger/gojo?style=flat&label=" /> - 把刘海变成标签式 HUD，集成音乐、剪贴板历史、文件架、窗口管理等常用控制。
 - [GravityNotch](https://github.com/adrielakak/GravityNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/adrielakak/GravityNotch?style=flat&label=" /> - 将刘海变成灵动岛，提供系统 HUD、带同步歌词的锁屏播放器、AirPods 电量、剪贴板历史、屏幕 OCR 以及 Claude Code 智能体状态追踪。
 - [HideNotch](https://github.com/niklasravnsborg/HideNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/niklasravnsborg/HideNotch?style=flat&label=" /> - 将菜单栏变黑以隐藏刘海，也可为屏幕边角添加圆角。
+- [Isola](https://github.com/kav-sw19/isola) <img align="bottom" height="13" src="https://badgen.net/github/stars/kav-sw19/isola?style=flat&label=" /> - 可固定展开的刘海面板，方便在应用间拖放文件和查看终端任务进度。
 - [Ledge](https://github.com/egemertbalcik/Ledge) <img align="bottom" height="13" src="https://badgen.net/github/stars/egemertbalcik/Ledge?style=flat&label=" /> - 在刘海中显示正在播放的音乐、计时器和即将开始的会议等信息。
 - [MacNotch](https://github.com/aashrithchittamuru/MacNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/aashrithchittamuru/MacNotch?style=flat&label=" /> - 把刘海变成灵动岛，显示音乐、计时器、AirPods 电量、充电状态，以及任何应用或快捷指令发起的实时活动。
 - [Music Notch](https://github.com/ryan-helou/MusicNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/ryan-helou/MusicNotch?style=flat&label=" /> - 在刘海中显示专辑封面与实时均衡器，并控制 Spotify 和 Apple Music 播放。
