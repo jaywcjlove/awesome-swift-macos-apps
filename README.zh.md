@@ -444,6 +444,7 @@
 - [Shortcast](https://github.com/mutonby/shortcast) <img align="bottom" height="13" src="https://badgen.net/github/stars/mutonby/shortcast?style=flat&label=" /> - 将长视频自动发现高光、剪辑、加字幕、重构画幅并排程发布为 TikTok、Instagram Reels 和 YouTube Shorts 的短视频。
 - [Skills Manager](https://github.com/tddworks/SkillsManager) <img align="bottom" height="13" src="https://badgen.net/github/stars/tddworks/SkillsManager?style=flat&label=" /> - 用于从 GitHub 仓库或本地目录发现、浏览、安装并打标 AI 编码助手技能的管理工具。
 - [Skilly](https://github.com/tryskilly/skilly) <img align="bottom" height="13" src="https://badgen.net/github/stars/tryskilly/skilly?style=flat&label=" /> - 面向创意软件的 AI 学习伙伴，会看屏幕、带你完成任务并指向界面元素。
+- [SpaceO](https://github.com/ParthJadhav/SpaceO) <img align="bottom" height="13" src="https://badgen.net/github/stars/ParthJadhav/SpaceO?style=flat&label=" /> - 让 AI 智能体在独立的虚拟显示器上操作 Mac 应用，不打断你的工作。
 - [SpotAsk](https://github.com/shiquda/SpotAsk) <img align="bottom" height="13" src="https://badgen.net/github/stars/shiquda/SpotAsk?style=flat&label=" /> - 菜单栏 AI 助手，热键随时唤起提问，也可选中文字即可翻译、解释、总结或润色，支持自带 AI 服务（BYOK）。
 - [HideMyData](https://github.com/mkbula/HideMyData) <img align="bottom" height="13" src="https://badgen.net/github/stars/mkbula/HideMyData?style=flat&label=" /> - 本地 AI 驱动的 PDF 与图片敏感信息脱敏工具。
 - [Engram](https://github.com/albertofettucini/Engram) <img align="bottom" height="13" src="https://badgen.net/github/stars/albertofettucini/Engram?style=flat&label=" /> - 为所有 AI 助手提供共享记忆的本地优先记忆层（MCP）。
