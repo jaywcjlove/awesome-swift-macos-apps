@@ -398,6 +398,7 @@
 - [ADHD Focus Mate](https://github.com/skainguyen1412/adhd-focus-mate) <img align="bottom" height="13" src="https://badgen.net/github/stars/skainguyen1412/adhd-focus-mate?style=flat&label=" /> - AI 专注助手，在你分心时温和提醒你回到任务上。
 - [AI Memory Reader](https://github.com/nvwalj/ai-memory-reader) <img align="bottom" height="13" src="https://badgen.net/github/stars/nvwalj/ai-memory-reader?style=flat&label=" /> - 用于浏览、阅读和编辑 AI Agent 记忆文件的工具，支持 Claude Code、Codex、Cursor、Gemini 等。
 - [Assistant (ciro-maciel)](https://github.com/ciro-maciel/voice-assistant) <img align="bottom" height="13" src="https://badgen.net/github/stars/ciro-maciel/voice-assistant?style=flat&label=" /> - Claude Code 的语音助手：喊出它的名字、开口提问，它在你的代码仓库中工作的同时用语音回答，使用本地 Whisper。
+- [LiveBridge](https://github.com/getLiveBridge/LiveBridge) <img align="bottom" height="13" src="https://badgen.net/github/stars/getLiveBridge/LiveBridge?style=flat&label=" /> - 用语音与 Claude Code 对话：GPT-Live 用你的 ChatGPT 套餐负责对话，你打开的 Claude Code 会话负责干活。
 - [Ayna](https://github.com/sozercan/ayna) <img align="bottom" height="13" src="https://badgen.net/github/stars/sozercan/ayna?style=flat&label=" /> - 支持多模型对比、MCP 和本地模型接入的多提供商 AI 聊天客户端。
 - [AppleAi](https://github.com/bunnysayzz/AppleAI) <img align="bottom" height="13" src="https://badgen.net/github/stars/bunnysayzz/AppleAI?style=flat&label=" /> - 一键快捷访问菜单栏中的多款 AI 助手。
 - [Aiassistant](https://github.com/Joaov41/Aiassistant) <img align="bottom" height="13" src="https://badgen.net/github/stars/Joaov41/Aiassistant?style=flat&label=" /> - 一键唤起的轻量化AI快捷处理工具。
