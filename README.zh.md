@@ -1603,6 +1603,7 @@
 
 - [Leaf](https://github.com/chengffei/leaf) <img align="bottom" height="13" src="https://badgen.net/github/stars/chengffei/leaf?style=flat&label=" /> - 轻量级电子书阅读器，支持 EPUB、MOBI 和 AZW3 格式。
 - [Lemma](https://github.com/fus3r/lemma) <img align="bottom" height="13" src="https://badgen.net/github/stars/fus3r/lemma?style=flat&label=" /> - 面向数学阅读的 PDF 阅读器：像编辑器理解代码那样理解教材和论文。
+- [NotchBook](https://github.com/kuxala/NotchBook) <img align="bottom" height="13" src="https://badgen.net/github/stars/kuxala/NotchBook?style=flat&label=" /> - 可在 MacBook 刘海区域阅读书籍，适合 AI 编程代理运行时使用。
 - [Platen Reader](https://github.com/shahidhussain/platen-reader) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahidhussain/platen-reader?style=flat&label=" /> - 轻量、注重隐私的本地电子书阅读器，双击文件即可阅读，无需书库或账号。
 - [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zer0codestuff/Rapid-Reader?style=flat&label=" /> - 结合 RSVP 速读与全文阅读的专注阅读应用。
 - [Rede](https://github.com/qyangcv/Rede) <img align="bottom" height="13" src="https://badgen.net/github/stars/qyangcv/Rede?style=flat&label=" /> - 仅提供中文界面的 EPUB 阅读器，可通过 iCloud 同步书籍、阅读进度和笔记。
