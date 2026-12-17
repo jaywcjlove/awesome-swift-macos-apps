@@ -1341,12 +1341,12 @@
 - [ClangNotch](https://github.com/Clang-error/clangnotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Clang-error/clangnotch?style=flat&label=" /> - 在刘海显示 AI 编程代理状态，并可回复或停止危险命令。
 - [Cumba](https://github.com/LJASP-studio/Cumba) <img align="bottom" height="13" src="https://badgen.net/github/stars/LJASP-studio/Cumba?style=flat&label=" /> - 将 MacBook 刘海变成可自定义主题的面板，显示正在播放的内容、Claude Code 和 Codex 的动态，以及日历、天气、剪贴板历史等小组件。
 - [Çentik](https://github.com/YusufEmreYazici/Centik) <img align="bottom" height="13" src="https://badgen.net/github/stars/YusufEmreYazici/Centik?style=flat&label=" /> - 将 MacBook 刘海变成集音乐、系统状态、AI 聊天、剪贴板、文件架和提醒于一体的工具面板。
+- [Dōkutsu](https://github.com/kav-sw19/dokutsu) <img align="bottom" height="13" src="https://badgen.net/github/stars/kav-sw19/dokutsu?style=flat&label=" /> - 可固定展开的刘海面板，方便在应用间拖放文件和查看终端任务进度。
 - [DynamicNotchKit](https://github.com/MrKai77/DynamicNotchKit) <img align="bottom" height="13" src="https://badgen.net/github/stars/MrKai77/DynamicNotchKit?style=flat&label=" /> - 让你的 macOS 应用无缝适配刘海屏时代
 - [Glance](https://github.com/glanceformac/glance) <img align="bottom" height="13" src="https://badgen.net/github/stars/glanceformac/glance?style=flat&label=" /> - 刘海多功能面板，集中查看音乐、天气、日历、专注计时、剪贴板、文件和通知。
 - [Gojo](https://github.com/rohoswagger/gojo) <img align="bottom" height="13" src="https://badgen.net/github/stars/rohoswagger/gojo?style=flat&label=" /> - 把刘海变成标签式 HUD，集成音乐、剪贴板历史、文件架、窗口管理等常用控制。
 - [GravityNotch](https://github.com/adrielakak/GravityNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/adrielakak/GravityNotch?style=flat&label=" /> - 将刘海变成灵动岛，提供系统 HUD、带同步歌词的锁屏播放器、AirPods 电量、剪贴板历史、屏幕 OCR 以及 Claude Code 智能体状态追踪。
 - [HideNotch](https://github.com/niklasravnsborg/HideNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/niklasravnsborg/HideNotch?style=flat&label=" /> - 将菜单栏变黑以隐藏刘海，也可为屏幕边角添加圆角。
-- [Isola](https://github.com/kav-sw19/isola) <img align="bottom" height="13" src="https://badgen.net/github/stars/kav-sw19/isola?style=flat&label=" /> - 可固定展开的刘海面板，方便在应用间拖放文件和查看终端任务进度。
 - [Ledge](https://github.com/egemertbalcik/Ledge) <img align="bottom" height="13" src="https://badgen.net/github/stars/egemertbalcik/Ledge?style=flat&label=" /> - 在刘海中显示正在播放的音乐、计时器和即将开始的会议等信息。
 - [MacNotch](https://github.com/aashrithchittamuru/MacNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/aashrithchittamuru/MacNotch?style=flat&label=" /> - 把刘海变成灵动岛，显示音乐、计时器、AirPods 电量、充电状态，以及任何应用或快捷指令发起的实时活动。
 - [Music Notch](https://github.com/ryan-helou/MusicNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/ryan-helou/MusicNotch?style=flat&label=" /> - 在刘海中显示专辑封面与实时均衡器，并控制 Spotify 和 Apple Music 播放。
