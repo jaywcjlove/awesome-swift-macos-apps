@@ -1015,7 +1015,7 @@
 - [StepCast](https://github.com/zhanghucheng/stepcast) <img align="bottom" height="13" src="https://badgen.net/github/stars/zhanghucheng/stepcast?style=flat&label=" /> - 菜单栏截屏录制工具，可将点击操作自动转为带标注与隐私打码的步骤指南，并支持导出 HTML、PDF 和 WebM。([Homepage](https://stepcast.meloza.app))
 - [viewio](https://github.com/thisisommore/viewio) <img align="bottom" height="13" src="https://badgen.net/github/stars/thisisommore/viewio?style=flat&label=" /> - 电影级录屏工具，支持自动缩放、光标重绘、动态模糊、摄像头画中画与背景替换。
 - [PinShell](https://github.com/niyongsheng/PinShell) <img align="bottom" height="13" src="https://badgen.net/github/stars/niyongsheng/PinShell?style=flat&label=" /> - 可将任意本地 HTML 文件固定为全局置顶浮动窗口，支持点击穿透，适合用作录屏浮层和直播徽章。
-- [Pixlift](https://github.com/geragarazagh/pixlift) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/pixlift?style=flat&label=" /> - 截图与录屏，还可提取屏幕上的文字和颜色；每次截取可保存、复制到剪贴板或两者兼有。
+- [Pixlift](https://github.com/geragarazagh/pixlift) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/pixlift?style=flat&label=" /> - 屏幕捕捉工具：截图与录屏可保存或复制，屏幕上的文字和颜色可复制。
 - [PrimeSnap](https://github.com/nivohavi/primesnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/nivohavi/primesnap?style=flat&label=" /> - 轻量级截图美化工具，支持截图、加框、标注、涂黑和复制。
 - [TetherShot](https://github.com/apoorvdarshan/TetherShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/apoorvdarshan/TetherShot?style=flat&label=" /> - 通过 USB 或 Wi-Fi 在 Mac 上截取 iPhone 和 Android 屏幕的工具。
 - [Topkit](https://github.com/taimansulimani/topkit) <img align="bottom" height="13" src="https://badgen.net/github/stars/taimansulimani/topkit?style=flat&label=" /> - 菜单栏工具，支持复制粘贴、演示标注，以及录制带标注的截图与视频，并可自定义全局快捷键。
@@ -1099,7 +1099,7 @@
 - [MacTap](https://github.com/jaskirat1616/mactap-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/jaskirat1616/mactap-app?style=flat&label=" /> - 将敲击笔记本机身（或桌面）的动作转化为快捷键，一到三下敲击即可映射为复制、粘贴、截图、媒体等操作。
 - [OpenSnek](https://github.com/gh123man/OpenSnek) <img align="bottom" height="13" src="https://badgen.net/github/stars/gh123man/OpenSnek?style=flat&label=" /> - 通过 USB 或蓝牙配置受支持的 Razer 鼠标，无需厂商软件。
 - [Point](https://github.com/sksareen/point) <img align="bottom" height="13" src="https://badgen.net/github/stars/sksareen/point?style=flat&label=" /> - AI 语音输入和屏幕指向工具，通过语音和截图标注指给 AI 看。
-- [Retyper](https://github.com/geragarazagh/retyper) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/retyper?style=flat&label=" /> - 键盘布局纠正工具：用错误布局输入的单词会按正确布局重新输入（ghbdtn 变为 привет）。
+- [Retyper](https://github.com/geragarazagh/retyper) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/retyper?style=flat&label=" /> - 键盘布局纠正工具：ghbdtn 变为 привет，支持英语、俄语和乌克兰语。
 - [RightLayout](https://github.com/chernistry/rightlayout) <img align="bottom" height="13" src="https://badgen.net/github/stars/chernistry/rightlayout?style=flat&label=" /> - 自动修正用错键盘布局输入的文本。
 - [RuSwitcher](https://github.com/rashn/RuSwitcher) <img align="bottom" height="13" src="https://badgen.net/github/stars/rashn/RuSwitcher?style=flat&label=" /> - 轻量级键盘布局切换工具，按 ⌥ Alt 即可将最后输入的单词转换为正确布局。
 - [Spray Can](https://github.com/Kymer0615/spray_can) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kymer0615/spray_can?style=flat&label=" /> - 键盘导航工具，用标签、网格与本地 OCR 覆盖辅助功能无法识别的界面。
@@ -1840,7 +1840,7 @@
 - [Buffer](https://github.com/samirpatil2000/Buffer) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirpatil2000/Buffer?style=flat&label=" /> - 轻量级 macOS 剪贴板管理器，支持文本、图片和端侧 OCR 历史记录。
 - [BetterClip](https://github.com/yarin-mag/BetterClip) <img align="bottom" height="13" src="https://badgen.net/github/stars/yarin-mag/BetterClip?style=flat&label=" /> - 菜单栏剪贴板管理工具，可存片段、检索记录、全局快捷键操作。
 - [Copi](https://github.com/s1ntoneli/Copi) <img align="bottom" height="13" src="https://badgen.net/github/stars/s1ntoneli/Copi?style=flat&label=" /> - 一个安全的替代 macOS 剪贴板。
-- [Copia](https://github.com/geragarazagh/copia) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/copia?style=flat&label=" /> - 剪贴板管理工具，保存每一次复制，可一次粘贴多项或逐条粘贴。
+- [Copia](https://github.com/geragarazagh/copia) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/copia?style=flat&label=" /> - 剪贴板管理工具：保存复制的内容，可一次粘贴多项或逐条粘贴。
 - [Cue](https://github.com/hridaya423/cue) <img align="bottom" height="13" src="https://badgen.net/github/stars/hridaya423/cue?style=flat&label=" /> - 根据当前输入框选择剪贴内容中匹配部分的剪贴板工具。
 - [Clipbara](https://github.com/mobrava/Clipbara) <img align="bottom" height="13" src="https://badgen.net/github/stars/mobrava/Clipbara?style=flat&label=" /> - 快速、私密、开源的剪贴板管理器，可查找任意复制内容、整理重要片段，无需离开键盘即可粘贴。
 - [ClipBoardLine](https://github.com/orkunisitmak/clipboardline) <img align="bottom" height="13" src="https://badgen.net/github/stars/orkunisitmak/clipboardline?style=flat&label=" /> - 跨平台剪贴板搁架与本地资料库，支持 OCR 搜索、文件夹、标签和图像工具。
