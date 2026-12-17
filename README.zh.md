@@ -242,6 +242,7 @@
 - [Petal](https://github.com/Aayush9029/petal) <img align="bottom" height="13" src="https://badgen.net/github/stars/Aayush9029/petal?style=flat&label=" /> - 快速本地音频转录应用，界面简洁优雅。
 - [PairPods](https://github.com/wozniakpawel/PairPods) <img align="bottom" height="13" src="https://badgen.net/github/stars/wozniakpawel/PairPods?style=flat&label=" /> - 一键在多个蓝牙设备之间共享音频。
 - [Plugin Organizer](https://github.com/Retromadee/plugin-organizer) <img align="bottom" height="13" src="https://badgen.net/github/stars/Retromadee/plugin-organizer?style=flat&label=" /> - 整理音频插件并查看哪些音乐工程使用了它们。
+- [PodLocal](https://github.com/JinghaoZhao/podlocal) <img align="bottom" height="13" src="https://badgen.net/github/stars/JinghaoZhao/podlocal?style=flat&label=" /> - 开源且经苹果公证的原生 SwiftUI 播客客户端与本地 AI 笔记工作室，支持 Apple Silicon 75 倍实时 MLX/CoreML 说话人分离转写、双语精读、跨集问答与 Obsidian/Notion/Anki 导出。
 - [SoundLadder](https://github.com/dirkkredinger/SoundLadder) <img align="bottom" height="13" src="https://badgen.net/github/stars/dirkkredinger/SoundLadder?style=flat&label=" /> - 根据用户设定的优先级自动切换音频输出设备。
 - [Speech to Text (ciro-maciel)](https://github.com/ciro-maciel/speech-to-text) <img align="bottom" height="13" src="https://badgen.net/github/stars/ciro-maciel/speech-to-text?style=flat&label=" /> - 菜单栏本地听写工具：按下快捷键说话，文字直接输入到光标处，基于 whisper.cpp，不上传任何内容。
 - [Text to Speech (ciro-maciel)](https://github.com/ciro-maciel/text-to-speech) <img align="bottom" height="13" src="https://badgen.net/github/stars/ciro-maciel/text-to-speech?style=flat&label=" /> - 在任意应用中选中文字，按一个快捷键即可朗读，可用自然的在线语音，也可用完全离线的 Piper。
