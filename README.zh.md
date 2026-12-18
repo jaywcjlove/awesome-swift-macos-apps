@@ -1408,6 +1408,7 @@
 - [Needle](https://github.com/Yvsleyen00941/Needle) <img align="bottom" height="13" src="https://badgen.net/github/stars/Yvsleyen00941/Needle?style=flat&label=" /> - 在 Dock 旁的角落显示当前播放曲目的专辑封面与歌曲名称。
 - [Nimbus](https://github.com/Dearonski/Nimbus) <img align="bottom" height="13" src="https://badgen.net/github/stars/Dearonski/Nimbus?style=flat&label=" /> - 原生 SoundCloud 客户端，支持无缝播放、可拖拽排序的播放队列，并在波形上显示带时间点的评论。
 - [NoiseBuddy](https://github.com/insidegui/NoiseBuddy) <img align="bottom" height="13" src="https://badgen.net/github/stars/insidegui/NoiseBuddy?style=flat&label=" /> - 在 Touch Bar 或菜单栏中控制 AirPods Pro 的听音模式。
+- [Noodle](https://github.com/richstokes/Noodle) <img align="bottom" height="13" src="https://badgen.net/github/stars/richstokes/Noodle?style=flat&label=" /> - 在吉他指板或钢琴键盘上显示 Spotify 或 Apple Music 正在播放歌曲的调性、速度、音阶与和弦。
 - [nowbar](https://github.com/arian-shamaei/nowbar) <img align="bottom" height="13" src="https://badgen.net/github/stars/arian-shamaei/nowbar?style=flat&label=" /> - 用当前播放曲目的专辑封面替换菜单栏的"正在播放"图标。
 - [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) <img align="bottom" height="13" src="https://badgen.net/github/stars/samuelsluiter-cyber/PianoFlow?style=flat&label=" /> - 零依赖 SwiftUI macOS 钢琴学习应用，提供矢量五线谱排版、瀑布流视图、MIDI 键盘与麦克风 YIN 音高识别以及免费 Mutopia 曲库。
 - [PlayStatus](https://github.com/nbolar/PlayStatus) <img align="bottom" height="13" src="https://badgen.net/github/stars/nbolar/PlayStatus?style=flat&label=" /> - Spotify 和 iTunes 菜单栏控制工具。
