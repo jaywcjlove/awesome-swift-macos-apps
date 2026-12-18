@@ -361,6 +361,7 @@
 - [HuggingChat](https://github.com/huggingface/chat-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/huggingface/chat-macOS?style=flat&label=" /> - 利用开源语言模型的强大功能的原生聊天界面。
 - [LlamaChat](https://github.com/alexrozanski/LlamaChat) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexrozanski/LlamaChat?style=flat&label=" /> - 与您最喜欢的 LLaMA 模特聊天
 - [Mocolamma](https://github.com/taikun114/Mocolamma) <img align="bottom" height="13" src="https://badgen.net/github/stars/taikun114/Mocolamma?style=flat&label=" /> - 一款用于管理 Ollama 服务器和模型的多平台应用
+- [Netsplit](https://github.com/richstokes/Netsplit) <img align="bottom" height="13" src="https://badgen.net/github/stars/richstokes/Netsplit?style=flat&label=" /> - 支持 IRCv3、SSH 隧道和多款内置主题的 IRC 客户端。
 - [Onit](https://github.com/synth-inc/onit) <img align="bottom" height="13" src="https://badgen.net/github/stars/synth-inc/onit?style=flat&label=" /> - 一个 AI 聊天侧边栏，可以停靠在你 Mac 上的任何应用中！
 - [Seaglass](https://github.com/neilalexander/seaglass) <img align="bottom" height="13" src="https://badgen.net/github/stars/neilalexander/seaglass?style=flat&label=" /> - 一个真正原生的 [Matrix](https://matrix.org/blog/home/) 客户端，适用于 macOS。
 - [Swiftcord](https://github.com/SwiftcordApp/Swiftcord) <img align="bottom" height="13" src="https://badgen.net/github/stars/SwiftcordApp/Swiftcord?style=flat&label=" /> - 100% 使用 Swift 构建的 macOS 完全原生 Discord 客户端！
