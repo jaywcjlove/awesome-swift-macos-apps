@@ -2268,6 +2268,8 @@
 
 ## 窗口管理
 
+- [Rectangle](https://github.com/rxhanson/Rectangle) <img align="bottom" height="13" src="https://badgen.net/github/stars/rxhanson/Rectangle?style=flat&label=" /> - 使用键盘快捷键和吸附区域在 macOS 上移动和调整窗口大小。
+
 - [AeroSpace](https://github.com/nikitabobko/AeroSpace) <img align="bottom" height="13" src="https://badgen.net/github/stars/nikitabobko/AeroSpace?style=flat&label=" /> - AeroSpace 是一款类似 i3 的 macOS 平铺窗口管理器。
 - [Amethyst](https://github.com/ianyh/Amethyst) <img align="bottom" height="13" src="https://badgen.net/github/stars/ianyh/Amethyst?style=flat&label=" /> - macOS 的自动平铺窗口管理器。
 - [ApolloShell](https://github.com/Silvertree2010/ApolloShell) <img align="bottom" height="13" src="https://badgen.net/github/stars/Silvertree2010/ApolloShell?style=flat&label=" /> - 由可自由拼装的屏幕边缘面板组成的桌面 Shell。
