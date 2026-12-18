@@ -659,6 +659,7 @@
 - [RepoBar](https://github.com/steipete/RepoBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/steipete/RepoBar?style=flat&label=" /> - 在菜单栏集中查看 GitHub 仓库状态、CI、Issue 与 PR 的工具。
 - [reshelf](https://github.com/aka-kika/reshelf) <img align="bottom" height="13" src="https://badgen.net/github/stars/aka-kika/reshelf?style=flat&label=" /> - 本地优先的 GitHub 仓库管理工具，可分类整理、克隆并追踪更新。
 - [Seahelm](https://github.com/BetaYao/seahelm) <img align="bottom" height="13" src="https://badgen.net/github/stars/BetaYao/seahelm?style=flat&label=" /> - 面向编码代理、git worktree 与并行开发的工作区。
+- [Tawny](https://github.com/YuLiangGoh/tawny) <img align="bottom" height="13" src="https://badgen.net/github/stars/YuLiangGoh/tawny?style=flat&label=" /> - 常驻菜单栏的 Git 客户端，可监控和管理多个本地仓库。
 - [teebe](https://github.com/klein-t/teebe) <img align="bottom" height="13" src="https://badgen.net/github/stars/klein-t/teebe?style=flat&label=" /> - Git worktree 管理器，在单窗口查看所有 worktree，实时展示文件变化与行内 diff。
 - [Trailer](https://github.com/ptsochantaris/trailer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ptsochantaris/trailer?style=flat&label=" /> - 用于管理 GitHub 和 GitHub Enterprise 的拉取请求和问题。
 - [PullBull](https://github.com/rustycamper/pullbull) <img align="bottom" height="13" src="https://badgen.net/github/stars/rustycamper/pullbull?style=flat&label=" /> - 键盘优先的菜单栏工具，可只读查看 GitHub PR、Issue 和 Projects 看板。
