@@ -2281,6 +2281,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [RainDesktop](https://github.com/gonzaroman/RainDesktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/gonzaroman/RainDesktop?style=flat&label=" /> - Rain behind your macOS windows: drops bounce off title bars, and your Mac slowly floods when idle.
 
 ## Window Management
+- [Rectangle](https://github.com/rxhanson/Rectangle) <img align="bottom" height="13" src="https://badgen.net/github/stars/rxhanson/Rectangle?style=flat&label=" /> - Move and resize windows on macOS with keyboard shortcuts and snap areas.
 
 - [AeroSpace](https://github.com/nikitabobko/AeroSpace) <img align="bottom" height="13" src="https://badgen.net/github/stars/nikitabobko/AeroSpace?style=flat&label=" /> - AeroSpace is an i3-like tiling window manager for macOS
 - [Amethyst](https://github.com/ianyh/Amethyst) <img align="bottom" height="13" src="https://badgen.net/github/stars/ianyh/Amethyst?style=flat&label=" /> - Automatic tiling window manager for macOS.
