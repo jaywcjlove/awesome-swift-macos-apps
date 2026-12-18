@@ -1762,6 +1762,7 @@
 - [Core-Monitor](https://github.com/offyotto/Core-Monitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/offyotto/Core-Monitor?style=flat&label=" /> - 适用于 macOS 的开源 Apple Silicon 系统监视器。
 - [Devtop](https://github.com/islandboymv/devtop) <img align="bottom" height="13" src="https://badgen.net/github/stars/islandboymv/devtop?style=flat&label=" /> - 面向开发者的系统监控工具，可管理进程、项目和端口。
 - [DevPulse](https://github.com/Gdewilde/devpulse) <img align="bottom" height="13" src="https://badgen.net/github/stars/Gdewilde/devpulse?style=flat&label=" /> - 面向开发者的菜单栏内存监控工具，按应用和项目汇总内存占用，并显示当前能运行哪些本地大模型。
+- [Installory](https://github.com/william-ricchiuti/Installory) <img align="bottom" height="13" src="https://badgen.net/github/stars/william-ricchiuti/Installory?style=flat&label=" /> - 清点 Mac 应用并审计 AI 编程工具配置，标出可安全清理的项目。
 - [Fanny](https://github.com/DanielStormApps/Fanny) <img align="bottom" height="13" src="https://badgen.net/github/stars/DanielStormApps/Fanny?style=flat&label=" /> - 免费的菜单栏和小组件应用，监控风扇转速及 CPU、GPU 温度。
 - [FixStat](https://github.com/BurakFixLab/fixstat) <img align="bottom" height="13" src="https://badgen.net/github/stars/BurakFixLab/fixstat?style=flat&label=" /> - 面向 Mac 维修的监控诊断工具，涵盖传感器、电池、SSD 健康、崩溃记录和硬件测试。
 - [ftop](https://github.com/Nongfsq/ftop) <img align="bottom" height="13" src="https://badgen.net/github/stars/Nongfsq/ftop?style=flat&label=" /> - 适用于 Apple Silicon Mac 的轻量级系统监视器，采用可调整大小的悬浮玻璃面板。
