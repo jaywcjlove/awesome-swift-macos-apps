@@ -1364,6 +1364,7 @@
 - [Ledge](https://github.com/egemertbalcik/Ledge) <img align="bottom" height="13" src="https://badgen.net/github/stars/egemertbalcik/Ledge?style=flat&label=" /> - 在刘海中显示正在播放的音乐、计时器和即将开始的会议等信息。
 - [MacNotch](https://github.com/aashrithchittamuru/MacNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/aashrithchittamuru/MacNotch?style=flat&label=" /> - 把刘海变成灵动岛，显示音乐、计时器、AirPods 电量、充电状态，以及任何应用或快捷指令发起的实时活动。
 - [Music Notch](https://github.com/ryan-helou/MusicNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/ryan-helou/MusicNotch?style=flat&label=" /> - 在刘海中显示专辑封面与实时均衡器，并控制 Spotify 和 Apple Music 播放。
+- [MyNotch](https://github.com/J04FT/MyNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/J04FT/MyNotch?style=flat&label=" /> - 刘海交互工具栏，可显示音乐、截图、会议提醒与动画宠物。
 - [Peninsula](https://github.com/Celve/Peninsula) <img align="bottom" height="13" src="https://badgen.net/github/stars/Celve/Peninsula?style=flat&label=" /> - 基于 macOS 刘海的窗口管理器和消息中心
 - [Perch](https://github.com/asafofer/perch) <img align="bottom" height="13" src="https://badgen.net/github/stars/asafofer/perch?style=flat&label=" /> - 在 Mac 刘海中查看编程代理动态、回复消息，并快速返回会话。
 - [Perry](https://github.com/hridaya423/perry) <img align="bottom" height="13" src="https://badgen.net/github/stars/hridaya423/perry?style=flat&label=" /> - 在任意应用中提问如何操作，Perry 会从刘海处指出要点的按钮，也可以替你点击。
