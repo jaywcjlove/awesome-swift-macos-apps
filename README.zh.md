@@ -498,6 +498,7 @@
 - [Pie](https://github.com/hieunc229/Pie) <img align="bottom" height="13" src="https://badgen.net/github/stars/hieunc229/Pie?style=flat&label=" /> - Pi 编码代理的桌面客户端，集中管理项目、会话与差异。
 - [QDuo](https://github.com/XueshiQiao/qduo) <img align="bottom" height="13" src="https://badgen.net/github/stars/XueshiQiao/qduo?style=flat&label=" /> - 在任意应用选中文本，光标处即可运行自定义操作——翻译、润色、搜索或询问 AI。
 - [macos-cli](https://github.com/manuaudio/macos-cli) <img align="bottom" height="13" src="https://badgen.net/github/stars/manuaudio/macos-cli?style=flat&label=" /> - 命令行工具，让脚本和 AI 智能体以 JSON 读写日历、通讯录、邮件、备忘录、提醒事项、窗口和屏幕。
+- [swift-claw](https://github.com/ivan-magda/swift-claw) <img align="bottom" height="13" src="https://badgen.net/github/stars/ivan-magda/swift-claw?style=flat&label=" /> - 单个纯 Swift 二进制文件实现的个人 AI 助手，通过你自己的 Telegram 机器人与它对话。
 
 ### AI 用量/状态
 
