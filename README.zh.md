@@ -751,6 +751,7 @@
 - [QuickTranslateMac](https://github.com/nikevdok/QuickTranslateMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/nikevdok/QuickTranslateMac?style=flat&label=" /> - 提供快速语言翻译，直接在菜单栏操作。
 - [Resizr](https://github.com/onurgenes/Resizr) <img align="bottom" height="13" src="https://badgen.net/github/stars/onurgenes/Resizr?style=flat&label=" /> - 用于 iOS 和 Android 应用创建 AppIcon 的 macOS 应用。
 - [Stringz](https://github.com/mohakapt/Stringz) <img align="bottom" height="13" src="https://badgen.net/github/stars/mohakapt/Stringz?style=flat&label=" /> - 应用字符串本地化编辑器。
+- [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) <img align="bottom" height="13" src="https://badgen.net/github/stars/ivan-magda/swift-dead-code?style=flat&label=" /> - 查找 SwiftPM 包和 Xcode 项目中未使用的代码、导入、依赖、文件和资源的命令行工具。
 - [TransporterPad](https://github.com/iseebi/TransporterPad) <img align="bottom" height="13" src="https://badgen.net/github/stars/iseebi/TransporterPad?style=flat&label=" /> - 用于 macOS 的 iOS/Android 应用部署工具。
 - [WWDC](https://github.com/insidegui/WWDC) <img align="bottom" height="13" src="https://badgen.net/github/stars/insidegui/WWDC?style=flat&label=" /> - macOS 的非官方 WWDC 应用。
 - [WWDC.srt](https://github.com/ssamadgh/WWDCsrt) <img align="bottom" height="13" src="https://badgen.net/github/stars/ssamadgh/WWDCsrt?style=flat&label=" /> - WWDC 会话视频字幕下载工具。
