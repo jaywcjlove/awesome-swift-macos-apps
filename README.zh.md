@@ -2018,7 +2018,6 @@
 - [File Island](https://github.com/TREAFREE/FileIsland) <img align="bottom" height="13" src="https://badgen.net/github/stars/TREAFREE/FileIsland?style=flat&label=" /> - 将图片、视频、音频和整个文件夹拖到屏幕顶部即可在本地完成转换。
 - [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) <img align="bottom" height="13" src="https://badgen.net/github/stars/Neighbor-Z/SwiftMTP?style=flat&label=" /> - 用于浏览 MTP 设备并与 Android 设备传输文件的管理工具。
 - [Phosphor](https://github.com/momenbasel/Phosphor) <img align="bottom" height="13" src="https://badgen.net/github/stars/momenbasel/Phosphor?style=flat&label=" /> - 开源 iMazing 替代品，可通过 USB 或 Wi-Fi 识别 iOS 设备并管理其备份。
-- [Swoop](https://github.com/buildbyryan/swoop) <img align="bottom" height="13" src="https://badgen.net/github/stars/buildbyryan/swoop?style=flat&label=" /> - 屏幕边缘的文件暂存架，方便在应用或全屏窗口间拖放文件。
 - [Tophat](https://github.com/Shopify/tophat) <img align="bottom" height="13" src="https://badgen.net/github/stars/Shopify/tophat?style=flat&label=" /> - 用于安装和测试 CI 构建产物中移动应用版本的工具。
 - [DragLocker](https://github.com/taikun114/DragLocker) <img align="bottom" height="13" src="https://badgen.net/github/stars/taikun114/DragLocker?style=flat&label=" /> - 提供拖拽锁定功能，松开鼠标按键后仍可继续拖动。
 - [Drag.on](https://github.com/Assim-Genshi/drag.on) <img align="bottom" height="13" src="https://badgen.net/github/stars/Assim-Genshi/drag.on?style=flat&label=" /> - 拖放暂存架，可存放文件、随时调用并即时转换图片。
@@ -2139,6 +2138,7 @@
 - [String Studio](https://github.com/L1cardo/String-Studio) <img align="bottom" height="13" src="https://badgen.net/github/stars/L1cardo/String-Studio?style=flat&label=" /> - 帮助你快速翻译 .xcstrings 文件。
 - [随手迁 (Suishouqian)](https://github.com/xfanchuang-dot/suishouqian) <img align="bottom" height="13" src="https://badgen.net/github/stars/xfanchuang-dot/suishouqian?style=flat&label=" /> - 将大型 Mac 应用安全迁至外置硬盘，并通过原位置的链接继续启动。
 - [SwaprTrans](https://github.com/linrol/swapr-trans) <img align="bottom" height="13" src="https://badgen.net/github/stars/linrol/swapr-trans?style=flat&label=" /> - 使用全局快捷键翻译选中文本并原位替换。
+- [Swoop](https://github.com/buildbyryan/swoop) <img align="bottom" height="13" src="https://badgen.net/github/stars/buildbyryan/swoop?style=flat&label=" /> - 屏幕边缘的文件暂存架，方便在应用或全屏窗口间拖放文件。
 - [Textream](https://github.com/f/textream) <img align="bottom" height="13" src="https://badgen.net/github/stars/f/textream?style=flat&label=" /> - 免费提词器，具有实时单词跟踪和语音激活滚动功能。
 - [AutoPrompter](https://github.com/ComputelessComputer/autoprompter) <img align="bottom" height="13" src="https://badgen.net/github/stars/ComputelessComputer/autoprompter?style=flat&label=" /> - 可在说话时实时高亮讲稿的提词器。
 - [Takeline](https://github.com/Bouliw/takeline) <img align="bottom" height="13" src="https://badgen.net/github/stars/Bouliw/takeline?style=flat&label=" /> - Textream 的分支，完全在 Mac 本地跟随你的法语或英语朗读，实时推进讲稿的提词器。
