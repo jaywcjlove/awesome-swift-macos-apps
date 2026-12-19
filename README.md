@@ -503,6 +503,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Sorcerer](https://github.com/gbrasil720/sorcerer) <img align="bottom" height="13" src="https://badgen.net/github/stars/gbrasil720/sorcerer?style=flat&label=" /> - Simulates a community of AI agents reacting to "what if...?" questions, with branching, polls and reports, on top of Claude Code, Codex CLI or local Ollama.
 - [macos-cli](https://github.com/manuaudio/macos-cli) <img align="bottom" height="13" src="https://badgen.net/github/stars/manuaudio/macos-cli?style=flat&label=" /> - Command-line tool that gives scripts and AI agents Calendar, Contacts, Mail, Notes, Reminders, windows and the screen, with JSON output.
 - [Krewbot](https://github.com/krewbot-organization/LocalMuse) <img align="bottom" height="13" src="https://badgen.net/github/stars/krewbot-organization/LocalMuse?style=flat&label=" /> - Open-source Muse alternative that runs on your Mac instead of Meta's servers, with native Mac and iPhone apps, approval cards and git-versioned Markdown memory.
+- [swift-claw](https://github.com/ivan-magda/swift-claw) <img align="bottom" height="13" src="https://badgen.net/github/stars/ivan-magda/swift-claw?style=flat&label=" /> - Personal AI assistant in one pure-Swift binary that you talk to through your own Telegram bot.
 
 ## AI Usage/Status
 
