@@ -2018,6 +2018,7 @@
 - [File Island](https://github.com/TREAFREE/FileIsland) <img align="bottom" height="13" src="https://badgen.net/github/stars/TREAFREE/FileIsland?style=flat&label=" /> - 将图片、视频、音频和整个文件夹拖到屏幕顶部即可在本地完成转换。
 - [SwiftMTP](https://github.com/Neighbor-Z/SwiftMTP) <img align="bottom" height="13" src="https://badgen.net/github/stars/Neighbor-Z/SwiftMTP?style=flat&label=" /> - 用于浏览 MTP 设备并与 Android 设备传输文件的管理工具。
 - [Phosphor](https://github.com/momenbasel/Phosphor) <img align="bottom" height="13" src="https://badgen.net/github/stars/momenbasel/Phosphor?style=flat&label=" /> - 开源 iMazing 替代品，可通过 USB 或 Wi-Fi 识别 iOS 设备并管理其备份。
+- [Swoop](https://github.com/buildbyryan/swoop) <img align="bottom" height="13" src="https://badgen.net/github/stars/buildbyryan/swoop?style=flat&label=" /> - 屏幕边缘的文件暂存架，方便在应用或全屏窗口间拖放文件。
 - [Tophat](https://github.com/Shopify/tophat) <img align="bottom" height="13" src="https://badgen.net/github/stars/Shopify/tophat?style=flat&label=" /> - 用于安装和测试 CI 构建产物中移动应用版本的工具。
 - [DragLocker](https://github.com/taikun114/DragLocker) <img align="bottom" height="13" src="https://badgen.net/github/stars/taikun114/DragLocker?style=flat&label=" /> - 提供拖拽锁定功能，松开鼠标按键后仍可继续拖动。
 - [Drag.on](https://github.com/Assim-Genshi/drag.on) <img align="bottom" height="13" src="https://badgen.net/github/stars/Assim-Genshi/drag.on?style=flat&label=" /> - 拖放暂存架，可存放文件、随时调用并即时转换图片。
