@@ -410,6 +410,7 @@
 - [Chorus (AskChorus)](https://github.com/askchorus/chorus) <img align="bottom" height="13" src="https://badgen.net/github/stars/askchorus/chorus?style=flat&label=" /> - 使用现有账号同时向多个 AI 提问，并排比较回答。
 - [Claude Accounts](https://github.com/jomonkj/claude-accounts) <img align="bottom" height="13" src="https://badgen.net/github/stars/jomonkj/claude-accounts?style=flat&label=" /> - 菜单栏应用，快速切换 Claude 桌面账号而无需重新登录。
 - [Claude-Usage](https://github.com/eastonsuo/claude-desktop-usage) <img align="bottom" height="13" src="https://badgen.net/github/stars/eastonsuo/claude-desktop-usage?style=flat&label=" /> - 一个小巧的悬浮组件，无需打开浏览器即可一眼查看 Claude.ai 用量。
+- [Claude Code HQ](https://github.com/v4lheru/claude-code-hq-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/v4lheru/claude-code-hq-macos?style=flat&label=" /> - 按状态对本地 Claude Code 会话分组，可在固定侧边栏中处理权限请求。
 - [ClaudeCodeNotify](https://github.com/narlei/claudecodenotify) <img align="bottom" height="13" src="https://badgen.net/github/stars/narlei/claudecodenotify?style=flat&label=" /> - 当 Claude Code 需要关注时弹出桌面通知，一键切回终端。
 - [MLX Node](https://github.com/MLXapp/mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/MLXapp/mac?style=flat&label=" /> - 通过菜单栏应用利用 Mac 闲置算力为 MLX Network 提供 AI 服务，并赚取代币。
 - [MultiClaude](https://github.com/QuentinCar0n/multiclaude) <img align="bottom" height="13" src="https://badgen.net/github/stars/QuentinCar0n/multiclaude?style=flat&label=" /> - 菜单栏工具，可在同一台 Mac 上使用独立配置同时运行多个 Claude 桌面账号。
