@@ -1141,6 +1141,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Menubar
 
+- [MacQoL](https://github.com/ThiloICNS/MacQoL) <img align="bottom" height="13" src="https://badgen.net/github/stars/ThiloICNS/MacQoL?style=flat&label=" /> - Open-source menu bar suite of utilities for improving everyday macOS workflows.
 - [PurrCore](https://github.com/aliaksandryasiukatsis/purrcore) <img align="bottom" height="13" src="https://badgen.net/github/stars/aliaksandryasiukatsis/purrcore?style=flat&label=" /> - Shows CPU load in the menu bar by animating a photo or GIF of your pet.
 - [Tuck](https://github.com/dominik-meszaros/tuck) <img align="bottom" height="13" src="https://badgen.net/github/stars/dominik-meszaros/tuck?style=flat&label=" /> - Hides the menu bar icons you rarely need behind one thin line, without Screen Recording permission.
 - [Vigil](https://github.com/dominik-meszaros/vigil) <img align="bottom" height="13" src="https://badgen.net/github/stars/dominik-meszaros/vigil?style=flat&label=" /> - Keeps your Mac awake for a set time or until an app quits, then lets it sleep normally.
