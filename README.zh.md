@@ -1241,6 +1241,7 @@
 - [Lidless](https://github.com/nghialuong/Lidless) <img align="bottom" height="13" src="https://badgen.net/github/stars/nghialuong/Lidless?style=flat&label=" /> - 合盖时保持电脑唤醒，专为编程 Agent 和长时间运行任务设计。
 - [Later](https://github.com/LazaroZero1176/later) <img align="bottom" height="13" src="https://badgen.net/github/stars/LazaroZero1176/later?style=flat&label=" /> - 一键隐藏并恢复工作区应用的菜单栏切换工具。
 - [LinkLiar](https://github.com/halo/LinkLiar) <img align="bottom" height="13" src="https://badgen.net/github/stars/halo/LinkLiar?style=flat&label=" /> - 随机保持您的 MAC 地址以保护隐私（ifconfig 的直观 GUI）。
+- [Lumen](https://github.com/ozeranskii/Lumen) <img align="bottom" height="13" src="https://badgen.net/github/stars/ozeranskii/Lumen?style=flat&label=" /> - 通过 Thread 或 Wi-Fi 直接控制 Matter 灯具，无需“家庭”App 或厂商云服务。
 - [LuxShot](https://github.com/lukebuild/LuxShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/lukebuild/LuxShot?style=flat&label=" /> - 菜单栏 OCR 和屏幕截图工具，支持即时文本识别。
 - [MacCalendar](https://github.com/bylinxx/MacCalendar) <img align="bottom" height="13" src="https://badgen.net/github/stars/bylinxx/MacCalendar?style=flat&label=" /> - 支持农历、节假日和系统日程的菜单栏日历。
 - [MacMonitor](https://github.com/bulldozestore/macmonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/bulldozestore/macmonitor?style=flat&label=" /> - 轻量菜单栏监视器，实时显示 CPU 热状态、内存、磁盘和电池情况。
