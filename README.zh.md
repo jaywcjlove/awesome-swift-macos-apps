@@ -1003,6 +1003,7 @@
 - [Capso](https://github.com/lzhgus/Capso) <img align="bottom" height="13" src="https://badgen.net/github/stars/lzhgus/Capso?style=flat&label=" /> - 集截图、录屏、标注、OCR 和贴屏展示于一体的工具。
 - [capcap](https://github.com/realskyrin/capcap) <img align="bottom" height="13" src="https://badgen.net/github/stars/realskyrin/capcap?style=flat&label=" /> - 集窗口吸附截图、滚动拼接、标注和美化于一体的浮动截图工具。
 - [Caplo](https://github.com/icloudza/caplo) <img align="bottom" height="13" src="https://badgen.net/github/stars/icloudza/caplo?style=flat&label=" /> - 原生录屏与视频编辑工具，支持自动镜头、光标美化、画布处理和字幕。
+- [PeekOCR](https://github.com/StevenACZ/PeekOCR) <img align="bottom" height="13" src="https://badgen.net/github/stars/StevenACZ/PeekOCR?style=flat&label=" /> - 菜单栏工具，支持 OCR 识别并复制到剪贴板、二维码识别、带标注的截图，以及 GIF 或 MP4 片段录制。
 - [Pinpoint](https://github.com/croustibat/Pinpoint) <img align="bottom" height="13" src="https://badgen.net/github/stars/croustibat/Pinpoint?style=flat&label=" /> - 截图并添加编号标记，一键复制带标注的提示词发送给 AI 助手。
 - [Redpen](https://github.com/HMDRAMS-DEV/redpen) <img align="bottom" height="13" src="https://badgen.net/github/stars/HMDRAMS-DEV/redpen?style=flat&label=" /> - 用语音为截图添加红笔批注，并发送给 AI 模型。
 - [Chaos](https://github.com/michaelmjhhhh/chaos) <img align="bottom" height="13" src="https://badgen.net/github/stars/michaelmjhhhh/chaos?style=flat&label=" /> - 自动监测截图并用视觉模型生成标签与文件名，整理成可搜索的截图档案。
