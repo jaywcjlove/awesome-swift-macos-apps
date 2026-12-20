@@ -750,6 +750,7 @@
 - [NeoSimulator](https://github.com/lynnswap/NeoSimulator) <img align="bottom" height="13" src="https://badgen.net/github/stars/lynnswap/NeoSimulator?style=flat&label=" /> - 轻量级模拟器，支持 iPhone、iPad、Apple Watch、Apple TV 和 Apple Vision Pro。
 - [Notarize](https://github.com/macmade/Notarize) <img align="bottom" height="13" src="https://badgen.net/github/stars/macmade/Notarize?style=flat&label=" /> - 用于 macOS 的 notarization 状态监控工具，支持多个开发者帐户。
 - [PodsUpdater](https://github.com/kizitonwose/PodsUpdater) <img align="bottom" height="13" src="https://badgen.net/github/stars/kizitonwose/PodsUpdater?style=flat&label=" /> - 帮助您管理 Podfile 中依赖关系版本的 macOS 应用。
+- [Qampanion](https://github.com/qampanion/qampanion) <img align="bottom" height="13" src="https://badgen.net/github/stars/qampanion/qampanion?style=flat&label=" /> - 通过可视化编辑器、CLI 或 MCP 服务器创建和运行确定性的 iOS 和 Android 端到端测试，支持 UI 操作、API 请求和截图比对。
 - [QuickTranslateMac](https://github.com/nikevdok/QuickTranslateMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/nikevdok/QuickTranslateMac?style=flat&label=" /> - 提供快速语言翻译，直接在菜单栏操作。
 - [Resizr](https://github.com/onurgenes/Resizr) <img align="bottom" height="13" src="https://badgen.net/github/stars/onurgenes/Resizr?style=flat&label=" /> - 用于 iOS 和 Android 应用创建 AppIcon 的 macOS 应用。
 - [Stringz](https://github.com/mohakapt/Stringz) <img align="bottom" height="13" src="https://badgen.net/github/stars/mohakapt/Stringz?style=flat&label=" /> - 应用字符串本地化编辑器。
