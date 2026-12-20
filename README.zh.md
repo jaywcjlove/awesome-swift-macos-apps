@@ -1382,7 +1382,7 @@
 - [NotchDeck](https://github.com/systemAdmin-ai/NotchDeck) <img align="bottom" height="13" src="https://badgen.net/github/stars/systemAdmin-ai/NotchDeck?style=flat&label=" /> - 在 MacBook 刘海打造系统监控和快捷启动的悬浮控制面板。
 - [NotchFlow](https://github.com/argahv/notchflow) <img align="bottom" height="13" src="https://badgen.net/github/stars/argahv/notchflow?style=flat&label=" /> - 将刘海变成 AI 代理与构建状态工作区，并在需要关注时提醒你。
 - [NotchMore](https://github.com/Codseus/NotchMore) <img align="bottom" height="13" src="https://badgen.net/github/stars/Codseus/NotchMore?style=flat&label=" /> - 将刘海周围区域变成实用控制面板的工具。
-- [Notchi](https://github.com/cyrus-cai/notchi) <img align="bottom" height="13" src="https://badgen.net/github/stars/cyrus-cai/notchi?style=flat&label=" /> - 从刘海快速记笔记、设提醒或向 AI 提问。
+- [Notchi](https://github.com/cyrus-cai/notchi) <img align="bottom" height="13" src="https://badgen.net/github/stars/cyrus-cai/notchi?style=flat&label=" /> - 位于刘海和菜单栏的本地优先个人 AI，支持记忆、提醒、网络搜索和 50+ 已连接应用；对话保留在 Mac 上，无需账号，可使用托管模型或自带密钥。
 - [ILoveNotch](https://github.com/niyamvora/ILoveNotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/niyamvora/ILoveNotch?style=flat&label=" /> - 将刘海变成托盘，收纳媒体、文件、日历、提醒事项、笔记和计时器。
 - [Notchly](https://github.com/Notchly/Notchly) <img align="bottom" height="13" src="https://badgen.net/github/stars/Notchly/Notchly?style=flat&label=" /> - 在刘海区显示电池、正在播放和锁屏过渡的灵动岛风格覆盖层。
 - [Notchpad](https://github.com/BirdyTheDev/notchpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/BirdyTheDev/notchpad?style=flat&label=" /> - 刘海区模块化面板：实时显示 Claude Code 会话与 token 用量、文件架、智能体工作时保持唤醒、系统统计、Unity 与 MCP 状态。
