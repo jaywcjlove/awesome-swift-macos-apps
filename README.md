@@ -1650,6 +1650,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [TaskNxt](https://github.com/thamaraiselvam/tasknxt) <img align="bottom" height="13" src="https://badgen.net/github/stars/thamaraiselvam/tasknxt?style=flat&label=" /> - Account-free task manager with three lanes: what's due now, what's next, and what can wait.
 - [Satori](https://github.com/emcee5000/satori) <img align="bottom" height="13" src="https://badgen.net/github/stars/emcee5000/satori?style=flat&label=" /> - Keyboard-first GTD app with a terminal-inspired workflow.
 - [Tempo (Crows-Storm)](https://github.com/Crows-Storm/Tempo) <img align="bottom" height="13" src="https://badgen.net/github/stars/Crows-Storm/Tempo?style=flat&label=" /> - Local-first focus timer with a kanban board and private work history.
+- [Tymbloc](https://github.com/shahriarpshuvo/tymbloc) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahriarpshuvo/tymbloc?style=flat&label=" /> - Time block planner in the menu bar with a Kanban board, a work timer, an AI assistant, and an MCP server for Claude and other AI tools.
 
 ## Reading
 
