@@ -714,6 +714,7 @@
 - [LocalSites](https://github.com/plan44/localSites) <img align="bottom" height="13" src="https://badgen.net/github/stars/plan44/localSites?style=flat&label=" /> - 本地 Bonjour 网站浏览工具。
 - [Loco](https://github.com/hieunc229/loco) <img align="bottom" height="13" src="https://badgen.net/github/stars/hieunc229/loco?style=flat&label=" /> - 为开发创建本地域名，将域名指向 localhost 或任意 HTTP/HTTPS 地址。
 - [DockAMP](https://github.com/KeepCoolCH/DockAMP) <img align="bottom" height="13" src="https://badgen.net/github/stars/KeepCoolCH/DockAMP?style=flat&label=" /> - 基于 Docker 的本地 Web 环境管理工具，支持 Apache 或 Nginx、PHP 和数据库。
+- [Devtop](https://github.com/islandboymv/devtop) <img align="bottom" height="13" src="https://badgen.net/github/stars/islandboymv/devtop?style=flat&label=" /> - 一键运行本地开发项目，提供 HTTPS .test 域名、日志、本地邮件捕获，以及供编程智能体使用的 MCP 服务器。
 - [Atalaya](https://github.com/neural-beat/atalaya) <img align="bottom" height="13" src="https://badgen.net/github/stars/neural-beat/atalaya?style=flat&label=" /> - 通过 SSH 直接读取服务器指标的仪表盘，无需安装代理或开放端口。
 - [Gantry](https://github.com/getgantry/gantry) <img align="bottom" height="13" src="https://badgen.net/github/stars/getgantry/gantry?style=flat&label=" /> - 通过 SSH 管理本地与远程 Docker 主机，并内置 MCP 支持。
 - [nodeScratchpad](https://github.com/vsaravind007/nodeScratchpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/vsaravind007/nodeScratchpad?style=flat&label=" /> - 从菜单栏评估 Node.js/JS 代码片段。
