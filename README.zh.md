@@ -1614,6 +1614,7 @@
 - [TaskNxt](https://github.com/thamaraiselvam/tasknxt) <img align="bottom" height="13" src="https://badgen.net/github/stars/thamaraiselvam/tasknxt?style=flat&label=" /> - 无需账号的任务管理器，用三条泳道区分现在做、接下来做和可以再等的事。
 - [Satori](https://github.com/emcee5000/satori) <img align="bottom" height="13" src="https://badgen.net/github/stars/emcee5000/satori?style=flat&label=" /> - 键盘优先的 GTD 任务管理工具，采用终端风格交互。
 - [Tempo (Crows-Storm)](https://github.com/Crows-Storm/Tempo) <img align="bottom" height="13" src="https://badgen.net/github/stars/Crows-Storm/Tempo?style=flat&label=" /> - 本地优先的专注计时器，附带看板与私密工作记录。
+- [Tymbloc](https://github.com/shahriarpshuvo/tymbloc) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahriarpshuvo/tymbloc?style=flat&label=" /> - 菜单栏时间块规划工具，提供看板、工作计时、子弹笔记和语音提醒。
 
 ## 阅读
 
