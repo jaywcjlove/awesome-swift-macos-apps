@@ -1781,6 +1781,7 @@
 - [Awake (Illyism)](https://github.com/Illyism/awake) <img align="bottom" height="13" src="https://badgen.net/github/stars/Illyism/awake?style=flat&label=" /> - 合盖时保持 Mac 唤醒，支持控制中心开关、菜单栏定时器和命令行工具。
 - [Barista](https://github.com/ClementTsang/Barista) <img align="bottom" height="13" src="https://badgen.net/github/stars/ClementTsang/Barista?style=flat&label=" /> - 一个小巧的托盘前端，基于 caffeinate 让设备保持唤醒。
 - [Boost](https://github.com/Kernel-Hunter/boost) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kernel-Hunter/boost?style=flat&label=" /> - 无需关闭应用即可释放内存，冻结应用后可原样恢复。
+- [MacGauge](https://github.com/StevenACZ/MacGauge) <img align="bottom" height="13" src="https://badgen.net/github/stars/StevenACZ/MacGauge?style=flat&label=" /> - 适用于 Apple Silicon 的风扇控制与温度监控工具，支持手动和温度曲线模式、可选的 CPU、内存和网络菜单栏模块，以及命令行工具。
 - [Sleepless](https://github.com/Aboudjem/Sleepless) <img align="bottom" height="13" src="https://badgen.net/github/stars/Aboudjem/Sleepless?style=flat&label=" /> - 使用 pmset disablesleep 在合盖且电池供电时保持唤醒，并提供自动关闭计时和最低电量保护。
 - [AiTranscribe](https://github.com/Ljove02/AIT-AiTranscribe-MacOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/Ljove02/AIT-AiTranscribe-MacOS?style=flat&label=" /> - 基于先进 AI 模型的离线本地语音转文字工具。
 - [OpenDictation](https://github.com/kdcokenny/OpenDictation) <img align="bottom" height="13" src="https://badgen.net/github/stars/kdcokenny/OpenDictation?style=flat&label=" /> - 支持本地与云端的开源语音听写工具。
