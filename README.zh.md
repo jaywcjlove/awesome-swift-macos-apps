@@ -949,6 +949,7 @@
 - [CablePeek](https://github.com/diegobruegger-prog/cablepeek) <img align="bottom" height="13" src="https://badgen.net/github/stars/diegobruegger-prog/cablepeek?style=flat&label=" /> - 在屏幕边缘显示各 USB-C 端口的连接速度，悬停即可弹出磁盘。
 - [Charker](https://github.com/qzz0518/Charker) <img align="bottom" height="13" src="https://badgen.net/github/stars/qzz0518/Charker?style=flat&label=" /> - 非官方 macOS 应用，用于查看和控制 Anker Prime 160W 与 250W 充电器。
 - [Lavdeck](https://github.com/piedol/lavdeck) <img align="bottom" height="13" src="https://badgen.net/github/stars/piedol/lavdeck?style=flat&label=" /> - 非官方的 DJI Mic 系列 Mobile RX 配套工具，通过 USB 查看每支麦克风的状态，并设置单声道或立体声、增益和录音。
+- [MacTouch](https://github.com/kashmeister/mactouch) <img align="bottom" height="13" src="https://badgen.net/github/stars/kashmeister/mactouch?style=flat&label=" /> - 让 USB 触摸屏显示器在 Mac 上可用的驱动，支持多点触控手势和校准。
 - [OpenNaga](https://github.com/Zer0codestuff/OpenNaga) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zer0codestuff/OpenNaga?style=flat&label=" /> - 用于在 macOS 上自定义 Razer Naga 鼠标按键、DPI 和轮询率。
 - [Peel Good Inc.](https://github.com/Fermium/peel-good-inc) <img align="bottom" height="13" src="https://badgen.net/github/stars/Fermium/peel-good-inc?style=flat&label=" /> - 将任意 PDF、截图或 SVG 打印为热敏打印机标签的菜单栏应用，原生支持 Zebra ZPL。
 - [Pocket Deck](https://github.com/AlexMC/pocket-deck) <img align="bottom" height="13" src="https://badgen.net/github/stars/AlexMC/pocket-deck?style=flat&label=" /> - 悬浮式虚拟 Stream Deck+，无需连接实体设备即可运行插件。
