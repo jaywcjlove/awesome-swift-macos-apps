@@ -699,6 +699,7 @@
 - [ReqRes](https://github.com/teologov/ReqRes) <img align="bottom" height="13" src="https://badgen.net/github/stars/teologov/ReqRes?style=flat&label=" /> - 用于监视、调试和模拟 HTTP(S) 请求和响应的原生 macOS 应用程序。
 - [Sleepwing](https://github.com/lttxzmj/sleepwing) <img align="bottom" height="13" src="https://badgen.net/github/stars/lttxzmj/sleepwing?style=flat&label=" /> - 隐私优先的陪伴式工具，守着本地 AI 编程 Agent 干活并把经过验证的工作时间变成有边界的休息机会，只在需要你输入时才把你叫回来。
 - [Supacode](https://github.com/supabitapp/supacode) <img align="bottom" height="13" src="https://badgen.net/github/stars/supabitapp/supacode?style=flat&label=" /> - 面向终端编码代理的原生命令中心。
+- [Tamok](https://github.com/hardmax-as/tamok) <img align="bottom" height="13" src="https://badgen.net/github/stars/hardmax-as/tamok?style=flat&label=" /> - 面向 Claude Code、Codex 等编码代理的工作区，提供持久终端、分屏和 Git worktree，并配有 iPhone 应用，可远程查看和回复代理。
 - [Claudexor](https://github.com/razzant/claudexor) <img align="bottom" height="13" src="https://badgen.net/github/stars/razzant/claudexor?style=flat&label=" /> - 本地优先的 AI 编码控制平台，支持多模型审查、多轮并行运行及按配置分配配额。
 - [ContextDaddy](https://github.com/Significant-Hobbies/contextdaddy) <img align="bottom" height="13" src="https://badgen.net/github/stars/Significant-Hobbies/contextdaddy?style=flat&label=" /> - 编码代理技能、上下文、工具与用量的本地控制台，基于可信遥测数据，不读取隐私。
 - [GraphCode](https://github.com/scgopi/GraphCode) <img align="bottom" height="13" src="https://badgen.net/github/stars/scgopi/GraphCode?style=flat&label=" /> - 面向编码代理的图式工作区，每个节点都是可实时接入的终端，每条边则是无人值守时触发的交接、消息或派生。
