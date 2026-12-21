@@ -1841,6 +1841,7 @@
 - [Peek](https://github.com/athlan20/peek) <img align="bottom" height="13" src="https://badgen.net/github/stars/athlan20/peek?style=flat&label=" /> - 集系统监控、磁盘空间分析和应用卸载于一体的菜单栏工具。
 - [PingPlace](https://github.com/NotWadeGrimridge/PingPlace) <img align="bottom" height="13" src="https://badgen.net/github/stars/NotWadeGrimridge/PingPlace?style=flat&label=" /> - 控制通知在屏幕上的显示位置。
 - [PerformanceDaddy](https://github.com/Significant-Hobbies/performancedaddy) <img align="bottom" height="13" src="https://badgen.net/github/stars/Significant-Hobbies/performancedaddy?style=flat&label=" /> - 性能调查工具，查看本地进程、占用端口与内存，支持经审核的进程终止。
+- [PerfLimiter](https://github.com/OpenIteration/PerfLimiter) <img align="bottom" height="13" src="https://badgen.net/github/stars/OpenIteration/PerfLimiter?style=flat&label=" /> - Apple Silicon Mac 性能管理工具，限制 GPU 功耗和 CPU 使用率并监控系统状态。
 - [ProcExp](https://github.com/microsoft/Procexp-Mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/microsoft/Procexp-Mac?style=flat&label=" /> - 进程管理与监控工具，可查看实时进程树、线程、模块及系统性能。
 - [Procopticon](https://github.com/nicholas-ochoa/Procopticon) <img align="bottom" height="13" src="https://badgen.net/github/stars/nicholas-ochoa/Procopticon?style=flat&label=" /> - 面向高级用户的进程管理器，可深入查看和管理运行中的应用与服务。
 - [Quitty](https://github.com/chentao1006/Quitty) <img align="bottom" height="13" src="https://badgen.net/github/stars/chentao1006/Quitty?style=flat&label=" /> - 最后窗口关闭时自动终止应用程序。
