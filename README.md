@@ -2297,6 +2297,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Phosphene](https://github.com/kageroumado/phosphene) <img align="bottom" height="13" src="https://badgen.net/github/stars/kageroumado/phosphene?style=flat&label=" /> - Custom video wallpapers picked directly from System Settings' Wallpaper pane — any video, on the desktop and the lock screen.
 - [SpreadPaper](https://github.com/spreadpaper/SpreadPaper) <img align="bottom" height="13" src="https://badgen.net/github/stars/spreadpaper/SpreadPaper?style=flat&label=" /> - Span one high-resolution wallpaper across multiple monitors.
 - [RainDesktop](https://github.com/gonzaroman/RainDesktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/gonzaroman/RainDesktop?style=flat&label=" /> - Rain behind your macOS windows: drops bounce off title bars, and your Mac slowly floods when idle.
+- [Spindle](https://github.com/svviitzerland/spindle) <img align="bottom" height="13" src="https://badgen.net/github/stars/svviitzerland/spindle?style=flat&label=" /> - A turntable on your desktop that puts the album art from Music or Spotify on a spinning record behind your icons, with eight scenes.
 
 ## Window Management
 - [Rectangle](https://github.com/rxhanson/Rectangle) <img align="bottom" height="13" src="https://badgen.net/github/stars/rxhanson/Rectangle?style=flat&label=" /> - Move and resize windows on macOS with keyboard shortcuts and snap areas.
