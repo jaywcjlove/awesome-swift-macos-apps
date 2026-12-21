@@ -2240,7 +2240,6 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Phosphene](https://github.com/kageroumado/phosphene) <img align="bottom" height="13" src="https://badgen.net/github/stars/kageroumado/phosphene?style=flat&label=" /> - Sistem Ayarları'nın Duvar Kağıdı bölmesinden doğrudan seçilen özel video duvar kağıtları — masaüstünde ve kilit ekranında herhangi bir video.
 - [SpreadPaper](https://github.com/spreadpaper/SpreadPaper) <img align="bottom" height="13" src="https://badgen.net/github/stars/spreadpaper/SpreadPaper?style=flat&label=" /> - Yüksek çözünürlüklü tek bir duvar kağıdını birden fazla monitöre yayın.
 - [RainDesktop](https://github.com/gonzaroman/RainDesktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/gonzaroman/RainDesktop?style=flat&label=" /> - macOS pencerelerinizin arkasında yağmur: damlalar başlık çubuklarından seker ve Mac'iniz boştayken yavaşça suyla dolar.
-- [Spindle](https://github.com/svviitzerland/spindle) <img align="bottom" height="13" src="https://badgen.net/github/stars/svviitzerland/spindle?style=flat&label=" /> - Masaüstünüzde bir pikap: Music veya Spotify'da çalan albüm kapağını simgelerin arkasında dönen bir plağa yerleştirir, sekiz sahne sunar.
 
 ## Pencere Yönetimi
 
