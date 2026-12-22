@@ -1096,6 +1096,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [ScreenCut](https://github.com/VCBSstudio/ScreenCut) <img align="bottom" height="13" src="https://badgen.net/github/stars/VCBSstudio/ScreenCut?style=flat&label=" /> - Screenshot Functionality on Mac Platform.
 - [SakuraWallpaper](https://github.com/yueseqaz/SakuraWallpaper) <img align="bottom" height="13" src="https://badgen.net/github/stars/yueseqaz/SakuraWallpaper?style=flat&label=" /> - A native and lightweight macOS menu bar app for video wallpapers.
 - [Graphis](https://github.com/Campfire7/graphis) <img align="bottom" height="13" src="https://badgen.net/github/stars/Campfire7/graphis?style=flat&label=" /> - Generate images from text prompts locally on Apple silicon with the open MOSS-Image model.
+- [Riffle](https://github.com/khlq29/riffle) <img align="bottom" height="13" src="https://badgen.net/github/stars/khlq29/riffle?style=flat&label=" /> - Full-screen photo and video viewer: open one photo, then swipe, scroll or use the arrow keys to go through the whole folder.
 
 ## Keyboard
 

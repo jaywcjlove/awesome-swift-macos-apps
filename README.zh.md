@@ -1090,6 +1090,7 @@
 - [ScreenCut](https://github.com/VCBSstudio/ScreenCut) <img align="bottom" height="13" src="https://badgen.net/github/stars/VCBSstudio/ScreenCut?style=flat&label=" /> - Mac 平台上的截图功能。
 - [SakuraWallpaper](https://github.com/yueseqaz/SakuraWallpaper)<img align="bottom" height="13" src="https://badgen.net/github/stars/yueseqaz/SakuraWallpaper?style=flat&label=" /> - Mac菜单栏视频壁纸应用，原生且轻量。
 - [Graphis](https://github.com/Campfire7/graphis) <img align="bottom" height="13" src="https://badgen.net/github/stars/Campfire7/graphis?style=flat&label=" /> - 在 Apple 芯片上使用开源的 MOSS-Image 模型，根据文字提示在本地生成图像。
+- [Riffle](https://github.com/khlq29/riffle) <img align="bottom" height="13" src="https://badgen.net/github/stars/khlq29/riffle?style=flat&label=" /> - 全屏照片和视频查看器：打开一张照片后，轻扫、滚动或按方向键即可浏览整个文件夹。
 
 ## 键盘
 
