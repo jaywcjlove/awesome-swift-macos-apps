@@ -2235,6 +2235,7 @@
 - [Pax Connect](https://github.com/Moore-developers/pax-connect-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/Moore-developers/pax-connect-app?style=flat&label=" /> - 代理客户端，支持智能分流、隐私防泄漏、AI 网络诊断和 Token 成本统计。
 - [V2Mac](https://github.com/LordVersA/v2mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/LordVersA/v2mac?style=flat&label=" /> - 原生 macOS Xray-core 客户端，支持订阅并提供本地 SOCKS5 和 HTTP 代理。
 - [rvc-mac](https://github.com/riboseinc/cryptode-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/riboseinc/cryptode-mac?style=flat&label=" /> - Ribose VPN 客户端 macOS 菜单应用。
+- [Veil (VPN)](https://github.com/The-Veil-Foundation/veil-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/The-Veil-Foundation/veil-macos?style=flat&label=" /> - 菜单栏代理客户端，可在 TUN 模式下按应用或域名分流。
 - [VPN Bypass](https://github.com/GeiserX/VPN-Bypass) <img align="bottom" height="13" src="https://badgen.net/github/stars/GeiserX/VPN-Bypass?style=flat&label=" /> - 菜单栏 VPN 分流工具，可为指定域名和服务绕过或强制使用 VPN。
 - [Rockxy](https://github.com/RockxyApp/Rockxy) <img align="bottom" height="13" src="https://badgen.net/github/stars/RockxyApp/Rockxy?style=flat&label=" /> - 用于拦截、检查和操作网络流量的 HTTP/HTTPS 调试代理工具。
 - [Waygate](https://github.com/blitzederich/waygate) <img align="bottom" height="13" src="https://badgen.net/github/stars/blitzederich/waygate?style=flat&label=" /> - 将 Mac 的 VPN 或代理连接共享给局域网内其他设备的网关工具。
