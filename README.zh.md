@@ -358,6 +358,7 @@
 - [Beagle IM](https://github.com/tigase/beagle-im) <img align="bottom" height="13" src="https://badgen.net/github/stars/tigase/beagle-im?style=flat&label=" /> - 强大的 XMPP 客户端，支持文件传输、VoIP 和端到端加密。
 - [Bellcote](https://github.com/ahmetmemiguven/Bellcote) <img align="bottom" height="13" src="https://badgen.net/github/stars/ahmetmemiguven/Bellcote?style=flat&label=" /> - 在菜单栏中阅读和回复 WhatsApp 聊天，采用原生 SwiftUI Liquid Glass 弹出窗口。
 - [CopilotForXcode](https://github.com/github/CopilotForXcode) <img align="bottom" height="13" src="https://badgen.net/github/stars/github/CopilotForXcode?style=flat&label=" /> - GitHub Copilot 的 Xcode 扩展
+- [Grock](https://github.com/jaredatch/grock) <img align="bottom" height="13" src="https://badgen.net/github/stars/jaredatch/grock?style=flat&label=" /> - 非官方 grok.com 客户端，可用快捷键快速提问，回答完成后显示角标。
 - [MessagesHistoryBrowser](https://github.com/glaurent/MessagesHistoryBrowser) <img align="bottom" height="13" src="https://badgen.net/github/stars/glaurent/MessagesHistoryBrowser?style=flat&label=" /> - 浏览和搜索 Messages.app 历史记录。
 - [HuggingChat](https://github.com/huggingface/chat-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/huggingface/chat-macOS?style=flat&label=" /> - 利用开源语言模型的强大功能的原生聊天界面。
 - [LlamaChat](https://github.com/alexrozanski/LlamaChat) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexrozanski/LlamaChat?style=flat&label=" /> - 与您最喜欢的 LLaMA 模特聊天
