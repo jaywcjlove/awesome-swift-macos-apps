@@ -811,6 +811,7 @@
 - [Silica](https://github.com/dqhieu/Silica) <img align="bottom" height="13" src="https://badgen.net/github/stars/dqhieu/Silica?style=flat&label=" /> - 轻量级代码编辑器，支持文件搜索、语法高亮、代码缩略图和 Markdown 预览。
 - [Umbra](https://github.com/alex-cova/Penumbra) <img align="bottom" height="13" src="https://badgen.net/github/stars/alex-cova/Penumbra?style=flat&label=" /> - 内置 AI 编程助手的原生 macOS 代码编辑器。
 - [vsux](https://github.com/shadowDragons/vsux) <img align="bottom" height="13" src="https://badgen.net/github/stars/shadowDragons/vsux?style=flat&label=" /> - 面向多项目并行工作的轻量编辑器，集成终端与 Git 变更审查。
+- [Wordhoard](https://github.com/Destaq/wordhoard) <img align="bottom" height="13" src="https://badgen.net/github/stars/Destaq/wordhoard?style=flat&label=" /> - 日记与长篇书稿编辑器，两者共用同一个每日字数目标。
 
 ### Markdown
 
