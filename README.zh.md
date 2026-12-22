@@ -614,6 +614,7 @@
 - [SpawnSweep](https://github.com/samirmaikap/spawnsweep) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirmaikap/spawnsweep?style=flat&label=" /> - 菜单栏应用，显示 AI 编程代理遗留运行的开发服务器、模拟器和构建数据，清理前先预览。
 - [Spyhop](https://github.com/leeleelee3264/spyhop) <img align="bottom" height="13" src="https://badgen.net/github/stars/leeleelee3264/spyhop?style=flat&label=" /> - 展示 Claude Code、Codex 和 OMP 会话进度及下一步的看板。
 - [SwitchStation Rail](https://github.com/sssflow/switchstation-rail-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/sssflow/switchstation-rail-mac?style=flat&label=" /> - 菜单栏会话看板，实时查看 Claude Code、Codex 等 AI 编程代理的任务状态。
+- [VibeNotch](https://github.com/foundervoskres/vibenotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/foundervoskres/vibenotch?style=flat&label=" /> - 刘海与菜单栏面板，按“谁在等你”排列 Claude、Codex 和 DeepSeek 对话，Claude 对话的后台命令和子代理全部结束后才显示为完成。
 
 ## 加密货币
 

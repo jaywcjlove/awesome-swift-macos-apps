@@ -618,6 +618,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [SpawnSweep](https://github.com/samirmaikap/spawnsweep) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirmaikap/spawnsweep?style=flat&label=" /> - Menu bar app showing the dev servers, simulators and build data AI coding agents leave running, with a preview-first cleanup.
 - [Spyhop](https://github.com/leeleelee3264/spyhop) <img align="bottom" height="13" src="https://badgen.net/github/stars/leeleelee3264/spyhop?style=flat&label=" /> - Dashboard showing progress and next steps for running Claude Code, Codex, and OMP sessions.
 - [SwitchStation Rail](https://github.com/sssflow/switchstation-rail-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/sssflow/switchstation-rail-mac?style=flat&label=" /> - Menu bar app that shows which Claude Code, Codex or Antigravity session is waiting for you and raises its window in one click.
+- [VibeNotch](https://github.com/foundervoskres/vibenotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/foundervoskres/vibenotch?style=flat&label=" /> - Notch and menu bar dashboard that sorts Claude, Codex and DeepSeek chats by who is waiting for you, and calls a Claude chat done only when its background commands and subagents are over.
 
 ## Cryptocurrency
 
