@@ -601,6 +601,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [SpawnSweep](https://github.com/samirmaikap/spawnsweep) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirmaikap/spawnsweep?style=flat&label=" /> - Yapay zeka kodlama ajanlarının çalışır halde bıraktığı geliştirme sunucularını, simülatörleri ve derleme verilerini önizlemeli temizlik seçeneğiyle gösteren menü çubuğu uygulaması.
 - [Spyhop](https://github.com/leeleelee3264/spyhop) <img align="bottom" height="13" src="https://badgen.net/github/stars/leeleelee3264/spyhop?style=flat&label=" /> - Çalışan Claude Code, Codex ve OMP oturumlarının ilerlemesini ve sonraki adımlarını gösteren pano.
 - [SwitchStation Rail](https://github.com/sssflow/switchstation-rail-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/sssflow/switchstation-rail-mac?style=flat&label=" /> - Claude Code, Codex ve diğer yapay zeka ajanı oturumlarını izleyen menü çubuğu panosu.
+- [VibeNotch](https://github.com/foundervoskres/vibenotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/foundervoskres/vibenotch?style=flat&label=" /> - Claude, Codex ve DeepSeek sohbetlerini sizi bekleyene göre sıralayan, bir Claude sohbetini ancak arka plan komutları ve alt ajanları bittiğinde tamamlandı sayan çentik ve menü çubuğu paneli.
 
 ## Kripto Para
 
