@@ -865,7 +865,7 @@
 
 ## 金融
 
-- [stockbar](https://github.com/strias/stockbar) <img align="bottom" height="13" src="https://badgen.net/github/stars/strias/stockbar?style=flat&label=" /> - 菜单栏股票价格工具，提供图表、持仓、自定义价格线和价格提醒。
+- [VeoStocks](https://github.com/strias/veostocks) <img align="bottom" height="13" src="https://badgen.net/github/stars/strias/veostocks?style=flat&label=" /> - 菜单栏股票价格工具，提供图表、持仓、自定义价格线和价格提醒。
 - [StockDock](https://github.com/simonsruggi/StockDock) <img align="bottom" height="13" src="https://badgen.net/github/stars/simonsruggi/StockDock?style=flat&label=" /> - 菜单栏投资组合追踪工具，实时查看股票、ETF、加密货币及盈亏。
 - [Zielzeit](https://github.com/Mannafee/zielzeit-scalable-capital) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mannafee/zielzeit-scalable-capital?style=flat&label=" /> - 只读菜单栏工具，预测 Scalable Capital 投资组合达到目标的时间。
 
