@@ -814,6 +814,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Silica](https://github.com/dqhieu/Silica) <img align="bottom" height="13" src="https://badgen.net/github/stars/dqhieu/Silica?style=flat&label=" /> - Lightweight code editor with file search, syntax highlighting, a minimap, and Markdown preview.
 - [Umbra](https://github.com/alex-cova/Penumbra) <img align="bottom" height="13" src="https://badgen.net/github/stars/alex-cova/Penumbra?style=flat&label=" /> - Native macOS code editor with a built-in AI coding assistant.
 - [vsux](https://github.com/shadowDragons/vsux) <img align="bottom" height="13" src="https://badgen.net/github/stars/shadowDragons/vsux?style=flat&label=" /> - Lightweight editor for parallel projects with integrated terminals and Git review.
+- [Wordhoard](https://github.com/Destaq/wordhoard) <img align="bottom" height="13" src="https://badgen.net/github/stars/Destaq/wordhoard?style=flat&label=" /> - Journal and manuscript editor with one daily word goal for both.
 
 ### Markdown
 

@@ -794,6 +794,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Silica](https://github.com/dqhieu/Silica) <img align="bottom" height="13" src="https://badgen.net/github/stars/dqhieu/Silica?style=flat&label=" /> - Dosya arama, sözdizimi vurgulama, mini harita ve Markdown önizlemesi içeren hafif kod düzenleyici.
 - [Umbra](https://github.com/alex-cova/Penumbra) <img align="bottom" height="13" src="https://badgen.net/github/stars/alex-cova/Penumbra?style=flat&label=" /> - Dahili yapay zeka kodlama asistanına sahip yerel macOS kod düzenleyicisi.
 - [vsux](https://github.com/shadowDragons/vsux) <img align="bottom" height="13" src="https://badgen.net/github/stars/shadowDragons/vsux?style=flat&label=" /> - Tümleşik terminaller ve Git incelemesiyle paralel projeler için hafif düzenleyici.
+- [Wordhoard](https://github.com/Destaq/wordhoard) <img align="bottom" height="13" src="https://badgen.net/github/stars/Destaq/wordhoard?style=flat&label=" /> - Günlük ve roman taslakları için tek bir günlük kelime hedefi olan yazı düzenleyicisi.
 
 ### Markdown
 
