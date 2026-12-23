@@ -1300,6 +1300,7 @@
 - [OpenUsage](https://github.com/robinebers/openusage) <img align="bottom" height="13" src="https://badgen.net/github/stars/robinebers/openusage?style=flat&label=" /> - 在菜单栏追踪 AI 编程订阅用量，包括会话与周期额度、积分和消费情况。
 - [OpenStats](https://github.com/gentpan/OpenStats) <img align="bottom" height="13" src="https://badgen.net/github/stars/gentpan/OpenStats?style=flat&label=" /> - 菜单栏系统监视器，实时展示 CPU、GPU、内存、网络、磁盘、电池与温度，并提供风扇控制、防休眠和一键清理，无遥测。
 - [OSX Stats Nano](https://github.com/hefeicoder/osx_stats_nano) <img align="bottom" height="13" src="https://badgen.net/github/stars/hefeicoder/osx_stats_nano?style=flat&label=" /> - 轻量菜单栏系统监控工具，实时显示 CPU、内存、GPU 和网络状态。
+- [OverflowBar](https://github.com/EvanProgramming/OverflowBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/EvanProgramming/OverflowBar?style=flat&label=" /> - 把不常用的菜单栏图标放到第二排，点击图标就能打开原来的菜单。
 - [PSIBar](https://github.com/nikhilsh/PSIBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/nikhilsh/PSIBar?style=flat&label=" /> - 快速制作的 PSI macOS 状态栏应用程序。
 - [Pareto Security](https://github.com/paretoSecurity/pareto-mac/) <img align="bottom" height="13" src="https://badgen.net/github/stars/paretoSecurity/pareto-mac/?style=flat&label=" /> - 一个菜单栏应用程序，自动审核您的 Mac 以确保基本的安全卫生。
 - [Planet](https://github.com/Planetable/Planet) <img align="bottom" height="13" src="https://badgen.net/github/stars/Planetable/Planet?style=flat&label=" /> - 基于 IPFS 的去中心化发布与内容订阅工具，并支持通过 ENS（.eth）标识进行关注。
