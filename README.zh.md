@@ -1195,6 +1195,7 @@
 - [BlinkenDisk](https://github.com/davepl/BlinkenDisk) <img align="bottom" height="13" src="https://badgen.net/github/stars/davepl/BlinkenDisk?style=flat&label=" /> - 在菜单栏用红色指示灯显示所选本地磁盘的读写活动。
 - [Bonk](https://github.com/Alex-duh/Bonk) <img align="bottom" height="13" src="https://badgen.net/github/stars/Alex-duh/Bonk?style=flat&label=" /> - 将敲击笔记本机身的物理动作转化为指令——播放/暂停、锁屏、快捷键等。
 - [BracePaste](https://github.com/vishalnarkhede/BracePaste) <img align="bottom" height="13" src="https://badgen.net/github/stars/vishalnarkhede/BracePaste?style=flat&label=" /> - 双击 ⌘C 即可格式化剪贴板中的 JSON 和 SQL。
+- [Brinkpad](https://github.com/liborvyleta/Brinkpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/liborvyleta/Brinkpad?style=flat&label=" /> - 滑动触控板边缘调节音量、亮度和键盘背光，按压角落即可在任何通话中将麦克风静音。
 - [CaffeinateCat](https://github.com/PremPoddar/CaffeinateCat) <img align="bottom" height="13" src="https://badgen.net/github/stars/PremPoddar/CaffeinateCat?style=flat&label=" /> - 菜单栏防休眠工具，即使合盖且未接电源也能保持电脑运行。
 - [Caffeinator](https://github.com/Pranav435/caffeinator) <img align="bottom" height="13" src="https://badgen.net/github/stars/Pranav435/caffeinator?style=flat&label=" /> - 菜单栏工具，可防止 Mac 休眠并定时睡眠、重启或关机。
 - [CapyBar](https://github.com/stepn1k/CapyBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/stepn1k/CapyBar?style=flat&label=" /> - 菜单栏图标管理工具，可隐藏和整理图标，方便快速访问。
