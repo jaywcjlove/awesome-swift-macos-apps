@@ -1067,6 +1067,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [ScreenCut](https://github.com/VCBSstudio/ScreenCut) <img align="bottom" height="13" src="https://badgen.net/github/stars/VCBSstudio/ScreenCut?style=flat&label=" /> - Mac platformunda ekran görüntüsü alma işlevi.
 - [SakuraWallpaper](https://github.com/yueseqaz/SakuraWallpaper) <img align="bottom" height="13" src="https://badgen.net/github/stars/yueseqaz/SakuraWallpaper?style=flat&label=" /> - Video duvar kağıtları için yerel ve hafif bir macOS menü çubuğu uygulaması.
 - [Graphis](https://github.com/Campfire7/graphis) <img align="bottom" height="13" src="https://badgen.net/github/stars/Campfire7/graphis?style=flat&label=" /> - Açık kaynaklı MOSS-Image modeliyle Apple silicon üzerinde yerel olarak metin istemlerinden görseller oluşturun.
+- [Riffle](https://github.com/khlq29/riffle) <img align="bottom" height="13" src="https://badgen.net/github/stars/khlq29/riffle?style=flat&label=" /> - Tam ekran fotoğraf ve video görüntüleyici: bir fotoğraf açın, ardından kaydırarak veya ok tuşlarıyla tüm klasörü gezin.
 
 ## Klavye
 
