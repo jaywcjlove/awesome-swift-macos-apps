@@ -1176,6 +1176,7 @@
 - [Aquarium](https://github.com/ZimengXiong/aquarium) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZimengXiong/aquarium?style=flat&label=" /> - 轻量的菜单栏工具，允许在合盖时保持 Mac 处于唤醒状态。
 - [AutoDockDrive](https://github.com/willyhay22/AutoDockDrive) <img align="bottom" height="13" src="https://badgen.net/github/stars/willyhay22/AutoDockDrive?style=flat&label=" /> - 插入外部硬盘时自动在 Dock 添加快捷方式，弹出后自动移除。
 - [Awake](https://github.com/pistachionet/awake) <img align="bottom" height="13" src="https://badgen.net/github/stars/pistachionet/awake?style=flat&label=" /> - 合盖时保持电脑唤醒，适合长时间运行的后台任务。
+- [Awake & Online](https://github.com/koustagh/awake-and-online) <img align="bottom" height="13" src="https://badgen.net/github/stars/koustagh/awake-and-online?style=flat&label=" /> - 让 Mac 保持唤醒，并在事后显示何时睡眠、何时连接检查失败以及何时流量下降。
 - [atst](https://github.com/itaober/atst) <img align="bottom" height="13" src="https://badgen.net/github/stars/itaober/atst?style=flat&label=" /> - 轻量菜单栏翻译器：按下快捷键即可翻译选中文本，内置 Google 和 Microsoft 适配器，并可接入自有模型获得词典与释义能力。
 - [Ballast](https://github.com/bryanmanio/ballast) <img align="bottom" height="13" src="https://badgen.net/github/stars/bryanmanio/ballast?style=flat&label=" /> - 通过 SSH 查看 Synology NAS 上 Docker 容器的运行状态，并可一键在浏览器中打开其 Web 界面。
 - [BannerHither](https://github.com/KJeon10/BannerHither) <img align="bottom" height="13" src="https://badgen.net/github/stars/KJeon10/BannerHither?style=flat&label=" /> - 菜单栏工具，把每条通知横幅移到鼠标所在的屏幕、当前活动窗口所在的屏幕，或你指定的某块显示器上。
