@@ -356,6 +356,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 
 - [Beagle IM](https://github.com/tigase/beagle-im) <img align="bottom" height="13" src="https://badgen.net/github/stars/tigase/beagle-im?style=flat&label=" /> - Dosya aktarımı, VoIP ve uçtan uca şifreleme desteğine sahip güçlü XMPP istemcisi.
 - [CopilotForXcode](https://github.com/github/CopilotForXcode) <img align="bottom" height="13" src="https://badgen.net/github/stars/github/CopilotForXcode?style=flat&label=" /> - GitHub Copilot için Xcode uzantısı
+- [Grock](https://github.com/jaredatch/grock) <img align="bottom" height="13" src="https://badgen.net/github/stars/jaredatch/grock?style=flat&label=" /> - Kısayolla hızlıca soru sormanızı sağlayan ve yanıt hazır olduğunda rozet gösteren gayriresmî grok.com istemcisi.
 - [MessagesHistoryBrowser](https://github.com/glaurent/MessagesHistoryBrowser) <img align="bottom" height="13" src="https://badgen.net/github/stars/glaurent/MessagesHistoryBrowser?style=flat&label=" /> - Messages.app geçmişine göz atın ve arama yapın.
 - [HuggingChat](https://github.com/huggingface/chat-macOS) <img align="bottom" height="13" src="https://badgen.net/github/stars/huggingface/chat-macOS?style=flat&label=" /> - Açık kaynaklı dil modelleri için yerel sohbet arayüzü.
 - [LlamaChat](https://github.com/alexrozanski/LlamaChat) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexrozanski/LlamaChat?style=flat&label=" /> - Favori LLaMA modellerinizle sohbet edin
