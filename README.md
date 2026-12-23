@@ -1666,6 +1666,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Satori](https://github.com/emcee5000/satori) <img align="bottom" height="13" src="https://badgen.net/github/stars/emcee5000/satori?style=flat&label=" /> - Keyboard-first GTD app with a terminal-inspired workflow.
 - [Tempo (Crows-Storm)](https://github.com/Crows-Storm/Tempo) <img align="bottom" height="13" src="https://badgen.net/github/stars/Crows-Storm/Tempo?style=flat&label=" /> - Local-first focus timer with a kanban board and private work history.
 - [Tymbloc](https://github.com/shahriarpshuvo/tymbloc) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahriarpshuvo/tymbloc?style=flat&label=" /> - Time block planner in the menu bar with a Kanban board, a work timer, an AI assistant, and an MCP server for Claude and other AI tools.
+- [Deadline](https://github.com/shahriarpshuvo/menu-bar-deadline) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahriarpshuvo/menu-bar-deadline?style=flat&label=" /> - Countdown to your deadlines in the menu bar, with reminders that come closer together near the end and a spoken alert.
 
 ## Reading
 
