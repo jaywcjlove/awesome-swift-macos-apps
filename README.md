@@ -2262,6 +2262,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [WhereAmIP](https://github.com/frinsen/whereamip) <img align="bottom" height="13" src="https://badgen.net/github/stars/frinsen/whereamip?style=flat&label=" /> - Menu bar flag of your exit IP's country, with VPN and iCloud Private Relay awareness.
 - [unbraid](https://github.com/quiet-crafts/unbraid-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/quiet-crafts/unbraid-mac?style=flat&label=" /> - Per-app VPN client. Each app can use its own exit or skip the VPN, while Tailscale stays on.
 - [Sail](https://github.com/unreadcode/sail) <img align="bottom" height="13" src="https://badgen.net/github/stars/unreadcode/sail?style=flat&label=" /> - Menu bar proxy client powered by sing-box, with TUN mode, subscriptions, and rule-based routing.
+- [URnetwork](https://github.com/urnetwork/apple) <img align="bottom" height="13" src="https://badgen.net/github/stars/urnetwork/apple?style=flat&label=" /> - Decentralized VPN whose traffic exits through members' devices.
 
 ## Video
 
