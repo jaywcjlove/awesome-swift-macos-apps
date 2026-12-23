@@ -1985,6 +1985,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 - [Console](https://github.com/macmade/Console) <img align="bottom" height="13" src="https://badgen.net/github/stars/macmade/Console?style=flat&label=" /> - macOS console application.
 - [CRTerminal](https://github.com/mbcltd/CRTerminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/mbcltd/CRTerminal?style=flat&label=" /> - Opinionated terminal emulator with a modern approach to navigating tabs.
+- [AkiTTY](https://github.com/defai-digital/akitty) <img align="bottom" height="13" src="https://badgen.net/github/stars/defai-digital/akitty?style=flat&label=" /> - Native macOS terminal with detachable local and SSH workspaces.
 - [Aster](https://github.com/rambocode/aster) <img align="bottom" height="13" src="https://badgen.net/github/stars/rambocode/aster?style=flat&label=" /> - Terminal workspace placing Ghostty terminals beside files, editors, and previews with recursive splits.
 - [Aster Terminal](https://github.com/OpenFabrica/aster) <img align="bottom" height="13" src="https://badgen.net/github/stars/OpenFabrica/aster?style=flat&label=" /> - Native macOS workspace for terminals, files, and previews with recursive splits.
 - [Awal Terminal](https://github.com/AwalTerminal/Awal-terminal) <img align="bottom" height="13" src="https://badgen.net/github/stars/AwalTerminal/Awal-terminal?style=flat&label=" /> - LLM-native terminal emulator built for developers working with AI coding agents.
