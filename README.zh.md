@@ -704,6 +704,7 @@
 - [Overmind](https://github.com/tddworks/Overmind) <img align="bottom" height="13" src="https://badgen.net/github/stars/tddworks/Overmind?style=flat&label=" /> - 监控 Cloudflare 用量、费用与额度，并在免费额度耗尽前提醒。
 - [RegExPlus](https://github.com/lexrus/RegExPlus) <img align="bottom" height="13" src="https://badgen.net/github/stars/lexrus/RegExPlus?style=flat&label=" /> - 基于 SwiftUI 的轻量级正则表达式测试工具。
 - [ReqRes](https://github.com/teologov/ReqRes) <img align="bottom" height="13" src="https://badgen.net/github/stars/teologov/ReqRes?style=flat&label=" /> - 用于监视、调试和模拟 HTTP(S) 请求和响应的原生 macOS 应用程序。
+- [RobotLook](https://github.com/liborvyleta/RobotLook) <img align="bottom" height="13" src="https://badgen.net/github/stars/liborvyleta/RobotLook?style=flat&label=" /> - 无需 ROS，即可在访达或窗口中查看 URDF 和 xacro 机器人模型，活动关节并检查文件中的错误。
 - [Sleepwing](https://github.com/lttxzmj/sleepwing) <img align="bottom" height="13" src="https://badgen.net/github/stars/lttxzmj/sleepwing?style=flat&label=" /> - 隐私优先的陪伴式工具，守着本地 AI 编程 Agent 干活并把经过验证的工作时间变成有边界的休息机会，只在需要你输入时才把你叫回来。
 - [Supacode](https://github.com/supabitapp/supacode) <img align="bottom" height="13" src="https://badgen.net/github/stars/supabitapp/supacode?style=flat&label=" /> - 面向终端编码代理的原生命令中心。
 - [Tamok](https://github.com/hardmax-as/tamok) <img align="bottom" height="13" src="https://badgen.net/github/stars/hardmax-as/tamok?style=flat&label=" /> - 面向 Claude Code、Codex 等编码代理的工作区，提供持久终端、分屏和 Git worktree，并配有 iPhone 应用，可远程查看和回复代理。
