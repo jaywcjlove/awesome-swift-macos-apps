@@ -2227,6 +2227,7 @@
 
 ## 网络
 
+- [Culprit](https://github.com/elattariyassine/culprit) <img align="bottom" height="13" src="https://badgen.net/github/stars/elattariyassine/culprit?style=flat&label=" /> - 找出拖慢网络连接的原因，并通过暂停可疑应用来验证。
 - [LanFi](https://github.com/zheltukheen/lanfi) <img align="bottom" height="13" src="https://badgen.net/github/stars/zheltukheen/lanfi?style=flat&label=" /> - 原生 macOS Wi-Fi 分析与网络诊断工具，支持设备扫描和安全检测。
 - [GamePing](https://github.com/ProxedService/gameping-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/gameping-mac?style=flat&label=" /> - 暂停 AWDL 无线功能，减少在线游戏延迟波动的菜单栏工具。
 - [Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeyexz/louisa-wifi?style=flat&label=" /> - 菜单栏应用，自动连接全台任何一家路易莎咖啡的 Wi-Fi，无需手动输入每家店不同的密码。
