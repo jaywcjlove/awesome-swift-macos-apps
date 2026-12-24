@@ -1764,6 +1764,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Streaming
 
+- [Capture Stream](https://github.com/dylenq/capture-stream) <img align="bottom" height="13" src="https://badgen.net/github/stars/dylenq/capture-stream?style=flat&label=" /> - Watch and play a game console through a USB capture card plugged into a Linux machine on the same network.
 - [Plug](https://github.com/wulkano/Plug) <img align="bottom" height="13" src="https://badgen.net/github/stars/wulkano/Plug?style=flat&label=" /> - Discover and listen to music from Hype Machine.
 - [Wianu](https://github.com/timwehrle/wianu) <img align="bottom" height="13" src="https://badgen.net/github/stars/timwehrle/wianu?style=flat&label=" /> - Browse streaming services, search movies and shows, and keep a watchlist in one app.
 
