@@ -1215,6 +1215,7 @@
 - [DatWeatherDoe](https://github.com/inderdhir/DatWeatherDoe) <img align="bottom" height="13" src="https://badgen.net/github/stars/inderdhir/DatWeatherDoe?style=flat&label=" /> - 用 Swift 编写的简单菜单栏天气应用程序。
 - [DeciBar](https://github.com/gostonx/DeciBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/gostonx/DeciBar?style=flat&label=" /> - 环境音量监测菜单栏工具，灵感源自 Apple Watch 噪声应用。
 - [DevSwitcher2](https://github.com/vaspike/DevSwitcher2) <img align="bottom" height="13" src="https://badgen.net/github/stars/vaspike/DevSwitcher2?style=flat&label=" /> - 高效的窗口和应用切换工具，提升工作流体验。
+- [Dilated](https://github.com/CodesWhat/dilated) <img align="bottom" height="13" src="https://badgen.net/github/stars/CodesWhat/dilated?style=flat&label=" /> - 通过定时器、触发条件或命令行让 Mac 保持唤醒，并提供可选的合盖运行模式。
 - [DisplayLatch](https://github.com/Hitesh-Sisara/DisplayLatch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Hitesh-Sisara/DisplayLatch?style=flat&label=" /> - 通过 DDC 调节外接显示器亮度，自动恢复睡眠后黑屏的显示器，无需拔线即可断开显示器。
 - [DisplayMenu](https://github.com/Kwpolska/DisplayMenu) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kwpolska/DisplayMenu?style=flat&label=" /> - 简单（基本）macOS 菜单栏额外工具，用于应用显示预设。
 - [DontSleepMac](https://github.com/seeknull/DontSleepMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/seeknull/DontSleepMac?style=flat&label=" /> - 一键保持 Mac 唤醒的菜单栏开关，可让屏幕常亮或照常休眠。
