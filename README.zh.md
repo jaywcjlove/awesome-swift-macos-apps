@@ -2280,6 +2280,7 @@
 - [CutWord（剪字）](https://github.com/wang-builds/cutword) <img align="bottom" height="13" src="https://badgen.net/github/stars/wang-builds/cutword?style=flat&label=" /> - 通过编辑转写文字剪辑口播视频的 AI 工具。
 - [Datamosh](https://github.com/maelswarm/Datamosh) <img align="bottom" height="13" src="https://badgen.net/github/stars/maelswarm/Datamosh?style=flat&label=" /> - 在 macOS 上对视频进行数据马赛克处理。
 - [Face Data](https://github.com/xiaohk/FaceData) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiaohk/FaceData?style=flat&label=" /> - 用于自动标注视频中地标的 macOS 应用程序。
+- [Facelapse](https://github.com/adamteale/facelapse) <img align="bottom" height="13" src="https://badgen.net/github/stars/adamteale/facelapse?style=flat&label=" /> - 通过本地人脸对齐和变形过渡，将 Apple 照片图库中的照片制作成人脸延时视频。
 - [HookCut](https://github.com/markksantos/HookCut) <img align="bottom" height="13" src="https://badgen.net/github/stars/markksantos/HookCut?style=flat&label=" /> - 借助 GPT-4o 或 Claude 在长播客和视频录音中找出精彩片段，并导出为 FCPXML、Premiere XML 或 EDL 时间线。([Homepage](https://nosleeplab.com/apps/hookcut))
 - [Quick Caption](https://github.com/LumingYin/Caption) <img align="bottom" height="13" src="https://badgen.net/github/stars/LumingYin/Caption?style=flat&label=" /> - 用于将媒体转录为 SRT、ASS 和 FCPXML 字幕的工具。
 - [Roughcut](https://github.com/Bouliw/fcpxml-roughcut) <img align="bottom" height="13" src="https://badgen.net/github/stars/Bouliw/fcpxml-roughcut?style=flat&label=" /> - 把口播素材自动剪成可在 Final Cut Pro 中继续精修的粗剪，使用设备本地的 Whisper 转录，并由你选择的本地或云端模型决定剪辑点。
