@@ -1437,6 +1437,7 @@
 - [iTunes Graphs](https://github.com/Zac-Garby/iTunes-Graphs) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zac-Garby/iTunes-Graphs?style=flat&label=" /> - macOS 应用程序，用于将您的 iTunes 库可视化为图表。
 - [Kaset](https://github.com/sozercan/kaset) <img align="bottom" height="13" src="https://badgen.net/github/stars/sozercan/kaset?style=flat&label=" /> - 原生 macOS YouTube Music 客户端，采用 Liquid Glass UI。
 - [Kumone](https://github.com/missuo/kumone) <img align="bottom" height="13" src="https://badgen.net/github/stars/missuo/kumone?style=flat&label=" /> - 原生网易云音乐客户端，采用 SwiftUI 编写，支持 Sparkle 自动更新。
+- [Longset](https://github.com/jettsba/Longset) <img align="bottom" height="13" src="https://badgen.net/github/stars/jettsba/Longset?style=flat&label=" /> - YouTube 混音迷你播放器，支持根据时间戳生成曲目列表、黑胶唱片视图和连续播放。
 - [lyricsify](https://github.com/mamal72/lyricsify-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/mamal72/lyricsify-mac?style=flat&label=" /> - 用 Swift 编写的简单 Spotify 歌词查看器菜单栏应用程序。
 - [MacAmp](https://github.com/alexrel/macamp) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexrel/macamp?style=flat&label=" /> - 复刻经典 Winamp 2.95 体验的原生 macOS 音乐播放器。
 - [MacMusicPlayer](https://github.com/samzong/macmusicplayer) <img align="bottom" height="13" src="https://badgen.net/github/stars/samzong/macmusicplayer?style=flat&label=" /> - 一款简洁、轻量的 macOS 音乐播放器。
