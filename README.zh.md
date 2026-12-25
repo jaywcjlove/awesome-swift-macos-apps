@@ -2187,6 +2187,7 @@
 - [TimeScroll](https://github.com/XInTheDark/TimeScrollApp) <img align="bottom" height="13" src="https://badgen.net/github/stars/XInTheDark/TimeScrollApp?style=flat&label=" /> - 私密可搜索的屏幕时间线，方便回看和查找曾在 Mac 上见过的内容。
 - [ThenGenerator](https://github.com/87kangsw/ThenGenerator) <img align="bottom" height="13" src="https://badgen.net/github/stars/87kangsw/ThenGenerator?style=flat&label=" /> - Xcode 源代码编辑器扩展，用于 'Then'。
 - [ToTheTop](https://github.com/zenangst/ToTheTop) <img align="bottom" height="13" src="https://badgen.net/github/stars/zenangst/ToTheTop?style=flat&label=" /> - 小型 macOS 应用程序，帮助您快速滚动到顶部。
+- [TouchSnap](https://github.com/usmannoor90/touchsnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/usmannoor90/touchsnap?style=flat&label=" /> - 触控板轻点即点按，轻点拖移在抬起手指时立即放下，并支持在访达中剪切和粘贴文件。
 - [TreeMap](https://github.com/Prithvi-Web/TreeMap-Disk-Visualizer) <img align="bottom" height="13" src="https://badgen.net/github/stars/Prithvi-Web/TreeMap-Disk-Visualizer?style=flat&label=" /> - 磁盘空间可视化工具，以树图展示文件占用并支持打开或删除文件。
 - [TrackNotch](https://github.com/manojacharix/tracknotch) <img align="bottom" height="13" src="https://badgen.net/github/stars/manojacharix/tracknotch?style=flat&label=" /> - 实时追踪 Claude、OpenAI、Cursor、Codex 等 LLM 用量，并在刘海区或菜单栏顶部显示。
 - [TrackWeight](https://github.com/KrishKrosh/TrackWeight) <img align="bottom" height="13" src="https://badgen.net/github/stars/KrishKrosh/TrackWeight?style=flat&label=" /> - 把你的 MacBook 触控板变成精准的数字秤。
