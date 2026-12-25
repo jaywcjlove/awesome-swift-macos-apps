@@ -2248,6 +2248,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Network
 
+- [Culprit](https://github.com/elattariyassine/culprit) <img align="bottom" height="13" src="https://badgen.net/github/stars/elattariyassine/culprit?style=flat&label=" /> - Finds what is slowing your connection, and pauses the suspected app to confirm it.
 - [LanFi](https://github.com/zheltukheen/lanfi) <img align="bottom" height="13" src="https://badgen.net/github/stars/zheltukheen/lanfi?style=flat&label=" /> - Native macOS Wi-Fi analyzer and network diagnostic tool with device scanning and security checks.
 - [GamePing](https://github.com/ProxedService/gameping-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/gameping-mac?style=flat&label=" /> - Menu bar app that pauses AWDL to reduce ping spikes in online games.
 - [Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeyexz/louisa-wifi?style=flat&label=" /> - Menu bar app that connects to any Louisa Coffee's Wi-Fi, handling each store's different password.
