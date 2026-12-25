@@ -723,6 +723,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [SSH Tunnel Manager](https://github.com/0fuz/ssh-tunnel-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/0fuz/ssh-tunnel-manager?style=flat&label=" /> - Menu bar app for managing SSH port forwards (local, remote, SOCKS, jump host) that auto-reconnects when the connection drops.
 - [PortPup](https://github.com/xiaokaRepo/PortPup) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiaokaRepo/PortPup?style=flat&label=" /> - Ultra-lightweight (~650 KB) native AppKit menu bar port manager that inspects listening processes and stops them gracefully.
 - [TricoreKit](https://github.com/winterlzd/tricore-gcc-macos-arm64) <img align="bottom" height="13" src="https://badgen.net/github/stars/winterlzd/tricore-gcc-macos-arm64?style=flat&label=" /> - Native SwiftUI toolkit for building, flashing, and debugging Infineon AURIX firmware on Apple Silicon.
+- [Whatis](https://github.com/Cole-Godfrey/whatis-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/Cole-Godfrey/whatis-mac?style=flat&label=" /> - Explains the value you select in any app, such as a Unix time, cron schedule, exit code, crash code or magic number, without going online.
 
 ### Web Development
 

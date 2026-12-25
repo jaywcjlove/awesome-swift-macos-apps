@@ -699,6 +699,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [SSH Keys Manager](https://github.com/Stmol/ssh-keys-manager-macos-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/Stmol/ssh-keys-manager-macos-app?style=flat&label=" /> - SSH anahtarlarına ve SSH yapılandırma girişlerine tek yerden göz atın, kopyalayın, oluşturun ve düzenleyin.
 - [SSH Tunnel Manager](https://github.com/0fuz/ssh-tunnel-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/0fuz/ssh-tunnel-manager?style=flat&label=" /> - Bağlantı koptuğunda otomatik yeniden bağlanan, SSH port yönlendirmelerini (yerel, uzak, SOCKS, atlama sunucusu) yönetmeye yönelik menü çubuğu uygulaması.
 - [PortPup](https://github.com/xiaokaRepo/PortPup) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiaokaRepo/PortPup?style=flat&label=" /> - Dinleyen süreçleri derinlemesine inceleyen ve güvenli bir şekilde durduran ultra hafif (~650 KB) yerel AppKit menü çubuğu port yöneticisi.
+- [Whatis](https://github.com/Cole-Godfrey/whatis-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/Cole-Godfrey/whatis-mac?style=flat&label=" /> - Herhangi bir uygulamada seçtiğiniz değerin (Unix zamanı, cron ifadesi, çıkış kodu, çökme kodu veya sihirli sayı gibi) ne anlama geldiğini internete bağlanmadan açıklar.
 
 ### Web Geliştirme
 

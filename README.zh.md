@@ -718,6 +718,7 @@
 - [SSH Tunnel Manager](https://github.com/0fuz/ssh-tunnel-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/0fuz/ssh-tunnel-manager?style=flat&label=" /> - 用于管理 SSH 端口转发（本地转发、远程转发、SOCKS 代理、跳板机）的菜单栏应用，连接中断时可自动重连。
 - [PortPup](https://github.com/xiaokaRepo/PortPup) <img align="bottom" height="13" src="https://badgen.net/github/stars/xiaokaRepo/PortPup?style=flat&label=" /> - 极致轻量的纯原生 AppKit 菜单栏端口管理工具（看门狗，仅 ~650 KB），深度识别监听进程并安全关闭端口。
 - [TricoreKit](https://github.com/winterlzd/tricore-gcc-macos-arm64) <img align="bottom" height="13" src="https://badgen.net/github/stars/winterlzd/tricore-gcc-macos-arm64?style=flat&label=" /> - 用于在 Apple Silicon 上构建、烧录和调试英飞凌 AURIX 固件的原生 SwiftUI 开发工具。
+- [Whatis](https://github.com/Cole-Godfrey/whatis-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/Cole-Godfrey/whatis-mac?style=flat&label=" /> - 解释你在任意应用中选中的值，例如 Unix 时间戳、cron 表达式、退出码、崩溃代码或魔数，无需联网。
 
 ### Web 开发
 
