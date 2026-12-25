@@ -2252,6 +2252,7 @@
 - [OpenScreens](https://github.com/burakgon/OpenScreens) <img align="bottom" height="13" src="https://badgen.net/github/stars/burakgon/OpenScreens?style=flat&label=" /> - 远程桌面客户端，可控制 Mac 及启用 VNC 的 Windows、Linux 和树莓派设备。
 - [Paneshare](https://github.com/nexobe/paneshare) <img align="bottom" height="13" src="https://badgen.net/github/stars/nexobe/paneshare?style=flat&label=" /> - 在多台 Mac 之间以原生窗口共享单个窗口。
 - [Ping Warden](https://github.com/oliverames/ping-warden) <img align="bottom" height="13" src="https://badgen.net/github/stars/oliverames/ping-warden?style=flat&label=" /> - 菜单栏 Mac 应用，在游戏和通话期间暂停 Apple Wireless Direct Link，以降低网络延迟。
+- [SharePath](https://github.com/delarc0/sharepath) <img align="bottom" height="13" src="https://badgen.net/github/stars/delarc0/sharepath?style=flat&label=" /> - 在菜单栏或命令行查看 SMB 流量经过哪些网络接口，并检测共享卷挂载路径的变化。
 - [TCP Viewer](https://github.com/ProxymanApp/TCPViewer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxymanApp/TCPViewer?style=flat&label=" /> - macOS 网络数据包捕获与解析工具。
 - [Zapret2Mac](https://github.com/ProxedService/zapret2-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/zapret2-mac?style=flat&label=" /> - 帮助绕过运营商 DPI 封锁、访问 YouTube 和 Discord 等网站的 macOS 网络工具。
 - [DS ByteControl](https://github.com/dstudiolabs/ds-bytecontrol) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-bytecontrol?style=flat&label=" /> - 菜单栏网速与流量监控，显示当前速度及每日、每月用量，使用手机热点流量时给出提醒。
