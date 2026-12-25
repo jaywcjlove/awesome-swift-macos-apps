@@ -614,6 +614,7 @@
 - [littlebrain](https://github.com/smol-ninja/little-brain) <img align="bottom" height="13" src="https://badgen.net/github/stars/smol-ninja/little-brain?style=flat&label=" /> - 在菜单栏追踪本地 Codex 会话和未读回复的工具。
 - [Loom](https://github.com/chaiwithcode/Loom) <img align="bottom" height="13" src="https://badgen.net/github/stars/chaiwithcode/Loom?style=flat&label=" /> - 用于监控本地 Codex、Claude Code 和 Antigravity 会话的只读菜单栏工具。
 - [mcpock](https://github.com/aka-kika/mcpock) <img align="bottom" height="13" src="https://badgen.net/github/stars/aka-kika/mcpock?style=flat&label=" /> - 检查 AI 代理使用的 MCP 服务器是否可用、响应速度及配置是否一致。
+- [Moonglade](https://github.com/ixjosemi/Moonglade) <img align="bottom" height="13" src="https://badgen.net/github/stars/ixjosemi/Moonglade?style=flat&label=" /> - 在刘海中显示 Claude Code、OpenCode、Codex 和 Pi 会话的运行、等待或阻塞状态，并可一键聚焦对应终端。
 - [PandaPal](https://github.com/luffy2095/pandapal) <img align="bottom" height="13" src="https://badgen.net/github/stars/luffy2095/pandapal?style=flat&label=" /> - 桌面熊猫会在编码代理需要你处理时提醒，并提示适时休息。
 - [Resume Bar](https://github.com/porco-rs/resume-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/porco-rs/resume-bar?style=flat&label=" /> - 在菜单栏本地保存并快速恢复 Claude Code 和 Codex 会话。
 - [robosled-menubar](https://github.com/robosled/robosled-menubar) <img align="bottom" height="13" src="https://badgen.net/github/stars/robosled/robosled-menubar?style=flat&label=" /> - 在菜单栏查看 Robosled 为编码代理的构建和测试排的队：哪些在运行、哪些在等待，以及内存都用在了哪里。
