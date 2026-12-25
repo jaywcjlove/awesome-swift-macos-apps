@@ -1289,6 +1289,7 @@
 - [MeowOut](https://github.com/huangy7/MeowOut) <img align="bottom" height="13" src="https://badgen.net/github/stars/huangy7/MeowOut?style=flat&label=" /> - 菜单栏工具箱，附带一个督促你保持健康的像素宠物和轻量 2FA 工具。
 - [Metrune](https://github.com/TREAFREE/Metrune) <img align="bottom" height="13" src="https://badgen.net/github/stars/TREAFREE/Metrune?style=flat&label=" /> - 本地优先的效率工作台，把任务专注、开发活动、设备状态与长期成长数据收进屏幕顶部的一小块空间。
 - [MiniSim](https://github.com/okwasniewski/MiniSim) <img align="bottom" height="13" src="https://badgen.net/github/stars/okwasniewski/MiniSim?style=flat&label=" /> - 用于快速启动 iOS  和 Android 🤖 模拟器的菜单栏工具。
+- [modaBar](https://github.com/ModaInnovation/modabar) <img align="bottom" height="13" src="https://badgen.net/github/stars/ModaInnovation/modabar?style=flat&label=" /> - 隐藏、搜索和整理菜单栏图标，支持刘海屏 MacBook 和外接显示器。
 - [Monitor Bar](https://github.com/tidiemme/monitorbar) <img align="bottom" height="13" src="https://badgen.net/github/stars/tidiemme/monitorbar?style=flat&label=" /> - 用于监控电池、磁盘、内存、CPU、网络和 Wi-Fi 的菜单栏工具。
 - [Mole Widget](https://github.com/bsnkhua/mole-widget) <img align="bottom" height="13" src="https://badgen.net/github/stars/bsnkhua/mole-widget?style=flat&label=" /> - 轻量桌面系统监控小组件，实时显示 CPU、内存、磁盘、网络、电池和进程状态。
 - [MagHue](https://github.com/kamenlevi/MagHue) <img align="bottom" height="13" src="https://badgen.net/github/stars/kamenlevi/MagHue?style=flat&label=" /> - 菜单栏小工具，让 MagSafe 充电器在你设定的电量阈值（如 80%）时指示灯变绿，无需等到 100%。
