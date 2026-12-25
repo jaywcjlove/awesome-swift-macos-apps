@@ -1037,6 +1037,7 @@
 - [Azayaka](https://github.com/Mnpn/Azayaka) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mnpn/Azayaka?style=flat&label=" /> - 常驻菜单栏的屏幕与系统音频录制工具，可录制任意屏幕或应用及其播放的声音，不受当前输出设备与音量影响。
 - [macosrec](https://github.com/xenodium/macosrec) <img align="bottom" height="13" src="https://badgen.net/github/stars/xenodium/macosrec?style=flat&label=" /> - 从命令行截图或录制 macOS 窗口的视频
 - [macshot](https://github.com/sw33tlie/macshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/sw33tlie/macshot?style=flat&label=" /> - 集截图、录屏、标注、OCR 和滚动截图于一体的工具。
+- [modaShot](https://github.com/ModaInnovation/modashot) <img align="bottom" height="13" src="https://badgen.net/github/stars/ModaInnovation/modashot?style=flat&label=" /> - 可冻结屏幕的截图工具，支持滚动截图、标注、OCR 和 GIF／MP4 录屏。
 - [MoliShot](https://github.com/gusibi/MoliShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/gusibi/MoliShot?style=flat&label=" /> - 截图与标注工具，支持 OCR、滚动截图和截图收集架。
 - [MSnip](https://github.com/xy-tuoren/MSnip) <img align="bottom" height="13" src="https://badgen.net/github/stars/xy-tuoren/MSnip?style=flat&label=" /> - 轻量截图与录屏工具，支持标注、贴图、滚动长截图、离线识字与原位翻译。([Homepage](https://msnip.online))
 - [Native Screen](https://github.com/maitrungduc1410/NativeScreen) <img align="bottom" height="13" src="https://badgen.net/github/stars/maitrungduc1410/NativeScreen?style=flat&label=" /> - 带多轨时间线、自动缩放和本地字幕的开源录屏与编辑工具。
