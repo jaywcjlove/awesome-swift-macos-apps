@@ -1657,6 +1657,7 @@
 - [Coverwall](https://github.com/juettner/coverwall) <img align="bottom" height="13" src="https://badgen.net/github/stars/juettner/coverwall?style=flat&label=" /> - 用 Spotify 听歌专辑封面铺满屏幕的屏保，每隔几秒淡入切换一张专辑。
 - [Equinox](https://github.com/rlxone/Equinox) <img align="bottom" height="13" src="https://badgen.net/github/stars/rlxone/Equinox?style=flat&label=" /> - Create dynamic wallpapers for macOS.
 - [Gibson](https://github.com/PerfectoWeb/Gibson) <img align="bottom" height="13" src="https://badgen.net/github/stars/PerfectoWeb/Gibson?style=flat&label=" /> - 黑客电影风格的安全运营屏保，进程表、CPU、内存、磁盘和网络均为本机实时数据。
+- [IdleScreen](https://github.com/CodesWhat/idlescreen) <img align="bottom" height="13" src="https://badgen.net/github/stars/CodesWhat/idlescreen?style=flat&label=" /> - 使用 Metal 将程序生成的场景或实时摄像头画面渲染为动态字符的屏保。
 - [Image-As-Wallpaper](https://github.com/ved62/Image-As-Wallpaper) <img align="bottom" height="13" src="https://badgen.net/github/stars/ved62/Image-As-Wallpaper?style=flat&label=" /> - 用于选择图片作为壁纸或屏保的工具。
 - [Life Saver](https://github.com/amiantos/lifesaver) <img align="bottom" height="13" src="https://badgen.net/github/stars/amiantos/lifesaver?style=flat&label=" /> - 基于 Conway 的生命游戏的抽象屏幕保护程序，使用 SpriteKit 实现。
 - [MinimalClock](https://github.com/mattiarossini/MinimalClock) <img align="bottom" height="13" src="https://badgen.net/github/stars/mattiarossini/MinimalClock?style=flat&label=" /> - 简单而优雅的屏幕保护程序，显示时间。
