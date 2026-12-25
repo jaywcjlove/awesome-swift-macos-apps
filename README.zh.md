@@ -1183,6 +1183,7 @@
 - [AirBattery](https://github.com/lihaoyun6/AirBattery) <img align="bottom" height="13" src="https://badgen.net/github/stars/lihaoyun6/AirBattery?style=flat&label=" /> - 在 Dock、菜单栏或小组件中显示你所有设备的电量。
 - [Alertivity](https://github.com/nobbbbby/Alertivity) <img align="bottom" height="13" src="https://badgen.net/github/stars/nobbbbby/Alertivity?style=flat&label=" /> - 菜单栏中的实时系统健康状态
 - [Aquarium](https://github.com/ZimengXiong/aquarium) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZimengXiong/aquarium?style=flat&label=" /> - 轻量的菜单栏工具，允许在合盖时保持 Mac 处于唤醒状态。
+- [AtoBar](https://github.com/loc-dp/atobar) <img align="bottom" height="13" src="https://badgen.net/github/stars/loc-dp/atobar?style=flat&label=" /> - 菜单栏系统监控工具，支持硬件控制、开发服务管理和悬浮面板。
 - [AutoDockDrive](https://github.com/willyhay22/AutoDockDrive) <img align="bottom" height="13" src="https://badgen.net/github/stars/willyhay22/AutoDockDrive?style=flat&label=" /> - 插入外部硬盘时自动在 Dock 添加快捷方式，弹出后自动移除。
 - [Awake](https://github.com/pistachionet/awake) <img align="bottom" height="13" src="https://badgen.net/github/stars/pistachionet/awake?style=flat&label=" /> - 合盖时保持电脑唤醒，适合长时间运行的后台任务。
 - [Awake & Online](https://github.com/koustagh/awake-and-online) <img align="bottom" height="13" src="https://badgen.net/github/stars/koustagh/awake-and-online?style=flat&label=" /> - 让 Mac 保持唤醒，并在事后显示何时睡眠、何时连接检查失败以及何时流量下降。

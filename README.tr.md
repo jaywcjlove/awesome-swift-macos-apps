@@ -1147,6 +1147,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [AirBattery](https://github.com/lihaoyun6/AirBattery) <img align="bottom" height="13" src="https://badgen.net/github/stars/lihaoyun6/AirBattery?style=flat&label=" /> - Tüm cihazlarınızın pil seviyelerini Dock'ta, menü çubuğunda veya araç takımlarında gösterin.
 - [Alertivity](https://github.com/nobbbbby/Alertivity) <img align="bottom" height="13" src="https://badgen.net/github/stars/nobbbbby/Alertivity?style=flat&label=" /> - Menü çubuğunda gerçek zamanlı sistem sağlığı durumu.
 - [Aquarium](https://github.com/ZimengXiong/aquarium) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZimengXiong/aquarium?style=flat&label=" /> - Kapak kapalıyken Mac'inizi uyanık tutan menü çubuğu aracı.
+- [AtoBar](https://github.com/loc-dp/atobar) <img align="bottom" height="13" src="https://badgen.net/github/stars/loc-dp/atobar?style=flat&label=" /> - Donanım kontrolü, geliştirici servisleri ve yüzen panel sunan menü çubuğu sistem izleyicisi.
 - [AutoDockDrive](https://github.com/willyhay22/AutoDockDrive) <img align="bottom" height="13" src="https://badgen.net/github/stars/willyhay22/AutoDockDrive?style=flat&label=" /> - Harici sürücü kısayollarını otomatik olarak Dock'a ekler ve çıkarıldığında kaldırır.
 - [Awake](https://github.com/pistachionet/awake) <img align="bottom" height="13" src="https://badgen.net/github/stars/pistachionet/awake?style=flat&label=" /> - Uzun süren görevler için dizüstü bilgisayarınızı kapak kapalıyken uyanık tutar.
 - [atst](https://github.com/itaober/atst) <img align="bottom" height="13" src="https://badgen.net/github/stars/itaober/atst?style=flat&label=" /> - Minik menü çubuğu çevirmeni: seçili metni çevirmek için bir kısayola basın; dahili Google/Microsoft bağdaştırıcıları ve isteğe bağlı yapay zeka sözlük açıklamaları içerir.
@@ -1333,6 +1334,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Zonedial](https://github.com/gostonx/Zonedial) <img align="bottom" height="13" src="https://badgen.net/github/stars/gostonx/Zonedial?style=flat&label=" /> - Birden fazla saat dilimindeki zamanı bir bakışta takip etmek için hafif menü çubuğu uygulaması.
 - [AirStats](https://github.com/byrencheema/airstats) <img align="bottom" height="13" src="https://badgen.net/github/stars/byrencheema/airstats?style=flat&label=" /> - CPU, bellek, GPU, ağ, disk, pil, sıcaklık, işlem ve ana bilgisayar istatistikleri için ultra hafif menü çubuğu sistem monitörü.
 - [StandLock](https://github.com/yagizdo/standlock) <img align="bottom" height="13" src="https://badgen.net/github/stars/yagizdo/standlock?style=flat&label=" /> - Toplantılar ve aramalar sırasında molaları atlayarak siz ayağa kalkana kadar ekranı kilitleyen menü çubuğu mola zamanlayıcısı.
+
 ## Çentik Uygulamaları
 
 - [Agent Island](https://github.com/Tiwari1999/Agent-Island) <img align="bottom" height="13" src="https://badgen.net/github/stars/Tiwari1999/Agent-Island?style=flat&label=" /> - Claude Code, Codex ve Cursor gibi kodlama ajanlarını MacBook çentiğinizde gösterir.

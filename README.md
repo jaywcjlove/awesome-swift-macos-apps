@@ -1191,6 +1191,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [AirBattery](https://github.com/lihaoyun6/AirBattery) <img align="bottom" height="13" src="https://badgen.net/github/stars/lihaoyun6/AirBattery?style=flat&label=" /> - Show all your devices' battery levels in the Dock, menu bar, or widgets.
 - [Alertivity](https://github.com/nobbbbby/Alertivity) <img align="bottom" height="13" src="https://badgen.net/github/stars/nobbbbby/Alertivity?style=flat&label=" /> - Real-time system health status in the menu bar
 - [Aquarium](https://github.com/ZimengXiong/aquarium) <img align="bottom" height="13" src="https://badgen.net/github/stars/ZimengXiong/aquarium?style=flat&label=" /> - Menu bar utility that keeps your Mac awake with the lid closed.
+- [AtoBar](https://github.com/loc-dp/atobar) <img align="bottom" height="13" src="https://badgen.net/github/stars/loc-dp/atobar?style=flat&label=" /> - Menu bar system monitor with hardware controls, developer services, and a floating HUD.
 - [AutoDockDrive](https://github.com/willyhay22/AutoDockDrive) <img align="bottom" height="13" src="https://badgen.net/github/stars/willyhay22/AutoDockDrive?style=flat&label=" /> - Automatically adds external drive shortcuts to the Dock and removes them on eject.
 - [Awake](https://github.com/pistachionet/awake) <img align="bottom" height="13" src="https://badgen.net/github/stars/pistachionet/awake?style=flat&label=" /> - Keeps your laptop awake with the lid closed for long-running tasks.
 - [Awake & Online](https://github.com/koustagh/awake-and-online) <img align="bottom" height="13" src="https://badgen.net/github/stars/koustagh/awake-and-online?style=flat&label=" /> - Keeps your Mac awake and shows afterwards when it slept, when a connection check failed and when traffic dropped.
@@ -1385,6 +1386,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [AirStats](https://github.com/byrencheema/airstats) <img align="bottom" height="13" src="https://badgen.net/github/stars/byrencheema/airstats?style=flat&label=" /> - Ultra-lightweight menu bar system monitor for CPU, memory, GPU, network, disk, battery, temperature, process, and host stats.
 - [StandLock](https://github.com/yagizdo/standlock) <img align="bottom" height="13" src="https://badgen.net/github/stars/yagizdo/standlock?style=flat&label=" /> - Menu bar break timer that locks the screen until you stand up, skipping breaks during meetings and calls.
 - [DS NotSleep](https://github.com/dstudiolabs/ds-notsleep) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-notsleep?style=flat&label=" /> - Keeps a MacBook working with the lid closed by disabling system sleep, while the built-in display turns off.
+
 ## Notch App
 
 - [Agent Island](https://github.com/Tiwari1999/Agent-Island) <img align="bottom" height="13" src="https://badgen.net/github/stars/Tiwari1999/Agent-Island?style=flat&label=" /> - Shows coding agents like Claude Code, Codex, and Cursor in your MacBook notch.
