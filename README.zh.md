@@ -585,6 +585,7 @@
 - [Tally](https://github.com/jettoai/tally) <img align="bottom" height="13" src="https://badgen.net/github/stars/jettoai/tally?style=flat&label=" /> - 菜单栏 AI 订阅总览，带智能启动器将每次会话路由至剩余额度最多的账户。
 - [Tally](https://github.com/guokuaile/tally) <img align="bottom" height="13" src="https://badgen.net/github/stars/guokuaile/tally?style=flat&label=" /> - 在刘海处显示 Claude Code 与 Codex 的会话状态和剩余 AI 配额，一眼看清谁在等待、谁已完成、额度还剩多少。
 - [Tendbar](https://github.com/DabuSoft-pl/tendbar) <img align="bottom" height="13" src="https://badgen.net/github/stars/DabuSoft-pl/tendbar?style=flat&label=" /> - 菜单栏工具，监控 Claude Code 会话、权限、用量和活动。
+- [Token Island](https://github.com/Leonezz/token-island) <img align="bottom" height="13" src="https://badgen.net/github/stars/Leonezz/token-island?style=flat&label=" /> - 在 MacBook 刘海区按项目查看 Claude Code、Codex 等编程助手的 Token 用量和预估费用。
 - [TokenGauge](https://github.com/StevenACZ/TokenGauge) <img align="bottom" height="13" src="https://badgen.net/github/stars/StevenACZ/TokenGauge?style=flat&label=" /> - 在菜单栏查看 Claude Code 和 Codex 的剩余额度、重置时间与用量预测，历史记录私密保存在本地。
 - [TokenRemain](https://github.com/Carstin520/token-remain) <img align="bottom" height="13" src="https://badgen.net/github/stars/Carstin520/token-remain?style=flat&label=" /> - 在菜单栏查看 21+ 款 AI 编码工具的剩余额度、重置倒计时与今日成本。
 - [Tokens on Track](https://github.com/gnibu/tokens-on-track) <img align="bottom" height="13" src="https://badgen.net/github/stars/gnibu/tokens-on-track?style=flat&label=" /> - 菜单栏额度追踪工具，显示 Claude Code、Codex、OpenCode Go、OpenRouter 和 Cursor 的用量是否快于各时间窗口的恢复速度。
