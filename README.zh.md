@@ -883,6 +883,7 @@
 
 ## Finder
 
+- [Incognito Island](https://github.com/coconut45666-sudo/IncognitoIsland) <img align="bottom" height="13" src="https://badgen.net/github/stars/coconut45666-sudo/IncognitoIsland?style=flat&label=" /> - 将选中的文件排除出访达「最近使用」，仍可从原路径打开。
 - [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) <img align="bottom" height="13" src="https://badgen.net/github/stars/TursiThePanda/bamboo-files?style=flat&label=" /> - 双栏文件管理器，支持本地文件及 SFTP、S3 等远程服务。
 - [cmdX](https://github.com/YONN2222/cmdX) <img align="bottom" height="13" src="https://badgen.net/github/stars/YONN2222/cmdX?style=flat&label=" /> - 为 Finder 添加 ⌘X 剪切与 ⌘V 移动文件快捷键。
 - [Drop2Read](https://github.com/escapism-commits/Drop2Read) <img align="bottom" height="13" src="https://badgen.net/github/stars/escapism-commits/Drop2Read?style=flat&label=" /> - 通过 Apple 邮件将电子书发送到 Kindle 的访达扩展。
