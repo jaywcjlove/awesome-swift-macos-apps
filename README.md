@@ -2319,6 +2319,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Palmier Pro](https://github.com/palmier-io/palmier-pro) <img align="bottom" height="13" src="https://badgen.net/github/stars/palmier-io/palmier-pro?style=flat&label=" /> - Open source video editor where you and AI agents generate and edit videos together in the timeline.
 - [Takes](https://github.com/marvtub/takes-public) <img align="bottom" height="13" src="https://badgen.net/github/stars/marvtub/takes-public?style=flat&label=" /> - Talking-head video studio with a voice-following teleprompter, recording, and AI-assisted editing.
 - [Toma](https://github.com/felipebasurto/toma) <img align="bottom" height="13" src="https://badgen.net/github/stars/felipebasurto/toma?style=flat&label=" /> - Menu bar screen recorder for capturing regions as MP4, HEVC, or GIF.
+- [Unfeed](https://github.com/lavinialencar/unfeed) <img align="bottom" height="13" src="https://badgen.net/github/stars/lavinialencar/unfeed?style=flat&label=" /> - YouTube in its own window, with a built-in ad blocker, a queue that is saved, and channel groups.
 
 ## Wallpaper
 

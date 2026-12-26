@@ -2239,6 +2239,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Palmier Pro](https://github.com/palmier-io/palmier-pro) <img align="bottom" height="13" src="https://badgen.net/github/stars/palmier-io/palmier-pro?style=flat&label=" /> - Sizin ve yapay zeka ajanlarının zaman çizelgesinde birlikte video oluşturduğu ve düzenlediği açık kaynaklı video düzenleyici.
 - [Takes](https://github.com/marvtub/takes-public) <img align="bottom" height="13" src="https://badgen.net/github/stars/marvtub/takes-public?style=flat&label=" /> - Sesi takip eden bir teleprompter, kayıt ve yapay zeka destekli düzenleme sunan konuşan kafa video stüdyosu.
 - [Toma](https://github.com/felipebasurto/toma) <img align="bottom" height="13" src="https://badgen.net/github/stars/felipebasurto/toma?style=flat&label=" /> - Bölgeleri MP4, HEVC veya GIF olarak yakalamak için menü çubuğu ekran kaydedici.
+- [Unfeed](https://github.com/lavinialencar/unfeed) <img align="bottom" height="13" src="https://badgen.net/github/stars/lavinialencar/unfeed?style=flat&label=" /> - Yerleşik reklam engelleyici, kaydedilen oynatma kuyruğu ve kanal grupları ile YouTube'u kendi penceresinde açar.
 
 ## Duvar Kağıdı
 

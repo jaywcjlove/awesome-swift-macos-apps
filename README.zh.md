@@ -2302,6 +2302,7 @@
 - [Palmier Pro](https://github.com/palmier-io/palmier-pro) <img align="bottom" height="13" src="https://badgen.net/github/stars/palmier-io/palmier-pro?style=flat&label=" /> - 开源视频编辑器，可在时间线中与 AI 代理协同生成和编辑视频。
 - [Takes](https://github.com/marvtub/takes-public) <img align="bottom" height="13" src="https://badgen.net/github/stars/marvtub/takes-public?style=flat&label=" /> - 面向口播视频的录制与剪辑工具，提供语音跟随提词器并支持 AI 代理协作。
 - [Toma](https://github.com/felipebasurto/toma) <img align="bottom" height="13" src="https://badgen.net/github/stars/felipebasurto/toma?style=flat&label=" /> - 菜单栏屏幕录制工具，可将屏幕区域录制为 MP4、HEVC 或 GIF。
+- [Unfeed](https://github.com/lavinialencar/unfeed) <img align="bottom" height="13" src="https://badgen.net/github/stars/lavinialencar/unfeed?style=flat&label=" /> - 在独立窗口中观看 YouTube，内置广告拦截，支持可保存的播放队列和频道分组。
 
 ## 壁纸
 
