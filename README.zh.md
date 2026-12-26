@@ -2396,6 +2396,7 @@
 - [PurelyTab](https://github.com/dengshenkk/purelyTab) <img align="bottom" height="13" src="https://badgen.net/github/stars/dengshenkk/purelyTab?style=flat&label=" /> - 轻量高效的窗口快速切换工具。
 - [Realign](https://github.com/hunterphillips/realign) <img align="bottom" height="13" src="https://badgen.net/github/stars/hunterphillips/realign?style=flat&label=" /> - 保存并一键恢复窗口布局，外接显示器接入或断开时自动套用。
 - [Rectangle](https://github.com/rxhanson/Rectangle) <img align="bottom" height="13" src="https://badgen.net/github/stars/rxhanson/Rectangle?style=flat&label=" /> - Rectangle 是一款基于 Spectacle 的窗口管理器，使用 Swift 编写。
+- [Riffle – window switcher](https://github.com/dorukyksl/riffle) <img align="bottom" height="13" src="https://badgen.net/github/stars/dorukyksl/riffle?style=flat&label=" /> - 窗口切换器，以实时预览显示所有桌面上的每个窗口。
 - [ShortcutCycle](https://github.com/xcv58/ShortcutCycle) <img align="bottom" height="13" src="https://badgen.net/github/stars/xcv58/ShortcutCycle?style=flat&label=" /> - 将应用分组并用单个快捷键循环切换的工具。
 - [Show Bar](https://github.com/rept0rix/show-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/rept0rix/show-bar?style=flat&label=" /> - 支持窗口实时缩略图的 Command-Tab 切换器、程序坞悬停窗口预览、窗口分屏吸附、剪贴板历史和截图浮窗工具。
 - [Show Desktop](https://github.com/stanczykwyatt/show-desktop) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/show-desktop?style=flat&label=" /> - 一键或用 ⌃⇧D 隐藏所有窗口显示桌面，再按一次即可原样恢复。
