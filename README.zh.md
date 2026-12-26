@@ -1938,6 +1938,7 @@
 - [Mini Clipboard](https://github.com/PGshen/mini-clipboard) <img align="bottom" height="13" src="https://badgen.net/github/stars/PGshen/mini-clipboard?style=flat&label=" /> - 剪贴板管理器，支持历史搜索、收藏分组和快速粘贴。
 - [Macboard](https://github.com/saumsy/Macboard) <img align="bottom" height="13" src="https://badgen.net/github/stars/saumsy/Macboard?style=flat&label=" /> - 一款极简的 macOS 剪贴板管理器。
 - [MCGA](https://github.com/jimyag/mcga) <img align="bottom" height="13" src="https://badgen.net/github/stars/jimyag/mcga?style=flat&label=" /> - 剪贴板解析工具，监控剪贴板内容并通过解析器在弹窗和自动弹出窗口中展示结果。
+- [modaPaste](https://github.com/ModaInnovation/modapaste) <img align="bottom" height="13" src="https://badgen.net/github/stars/ModaInnovation/modapaste?style=flat&label=" /> - 本地优先的剪贴板管理器，支持搜索历史、置顶项目和快速粘贴。
 - [Nimclip](https://github.com/hukdoesn/Nimclip) <img align="bottom" height="13" src="https://badgen.net/github/stars/hukdoesn/Nimclip?style=flat&label=" /> - 菜单栏剪贴板历史工具，快捷键查找并粘贴之前复制过的内容。
 - [OneClip](https://github.com/Wcowin/OneClip) <img align="bottom" height="13" src="https://badgen.net/github/stars/Wcowin/OneClip?style=flat&label=" /> - 专业级剪贴板管理工具，支持历史记录、快速粘贴、OCR 与本地隐私保护。
 - [On Hand](https://github.com/coreyhaines31/onhand) <img align="bottom" height="13" src="https://badgen.net/github/stars/coreyhaines31/onhand?style=flat&label=" /> - 本地优先的剪贴板管理器，让复制的文本、链接和图片随手可用。
