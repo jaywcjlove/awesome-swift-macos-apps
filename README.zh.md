@@ -2252,6 +2252,7 @@
 - [Culprit](https://github.com/elattariyassine/culprit) <img align="bottom" height="13" src="https://badgen.net/github/stars/elattariyassine/culprit?style=flat&label=" /> - 找出拖慢网络连接的原因，并通过暂停可疑应用来验证。
 - [LanFi](https://github.com/zheltukheen/lanfi) <img align="bottom" height="13" src="https://badgen.net/github/stars/zheltukheen/lanfi?style=flat&label=" /> - 原生 macOS Wi-Fi 分析与网络诊断工具，支持设备扫描和安全检测。
 - [GamePing](https://github.com/ProxedService/gameping-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/ProxedService/gameping-mac?style=flat&label=" /> - 暂停 AWDL 无线功能，减少在线游戏延迟波动的菜单栏工具。
+- [KVMate](https://github.com/s7i-labs/kvmate) <img align="bottom" height="13" src="https://badgen.net/github/stars/s7i-labs/kvmate?style=flat&label=" /> - 查看和控制支持 Intel AMT 的电脑的屏幕、键盘和电源，包括在 BIOS 设置中。
 - [Louisa Wi-Fi](https://github.com/madeyexz/louisa-wifi) <img align="bottom" height="13" src="https://badgen.net/github/stars/madeyexz/louisa-wifi?style=flat&label=" /> - 菜单栏应用，自动连接全台任何一家路易莎咖啡的 Wi-Fi，无需手动输入每家店不同的密码。
 - [NetMeter](https://github.com/pr4th4meshh/net-meter) <img align="bottom" height="13" src="https://badgen.net/github/stars/pr4th4meshh/net-meter?style=flat&label=" /> - 在菜单栏实时显示上传和下载速度。
 - [NetworkMonitor](https://github.com/kevinabouhanna/NetworkMonitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/kevinabouhanna/NetworkMonitor?style=flat&label=" /> - 在菜单栏实时显示网速和各应用的每日流量。
