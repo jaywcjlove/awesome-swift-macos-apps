@@ -1100,6 +1100,7 @@
 - [MomentStays](https://github.com/LinoFish/MomentStays) <img align="bottom" height="13" src="https://badgen.net/github/stars/LinoFish/MomentStays?style=flat&label=" /> - Android 动态照片与 Apple 实况照片互转工具，不重新编码音视频。
 - [Photo Batch Importer](https://github.com/jianfenglin-git/photo-batch-importer/) <img align="bottom" height="13" src="https://badgen.net/github/stars/jianfenglin-git/photo-batch-importer?style=flat&label=" /> - 按 EXIF 命名规则从 SD/CF 卡批量导入照片。
 - [PhotoMiner](https://github.com/gergelysanta/photominer) <img align="bottom" height="13" src="https://badgen.net/github/stars/gergelysanta/photominer?style=flat&label=" /> - macOS 应用程序，用于查找和恢复您磁盘上遗失的照片。
+- [Pinpast](https://github.com/qwq-qwq/Pinpast) <img align="bottom" height="13" src="https://badgen.net/github/stars/qwq-qwq/Pinpast?style=flat&label=" /> - 根据“照片”图库中的地理标记生成个人旅行地图：行程、去过的国家、热力图，以及逐张照片回放。
 - [Redlamp](https://github.com/pdcgomes/redlamp) <img align="bottom" height="13" src="https://badgen.net/github/stars/pdcgomes/redlamp?style=flat&label=" /> - 适用于 Mac、iPad 和 iPhone 的原生 RAW 照片编辑器，提供熟悉的 Lightroom 式体验。
 - [Refbin](https://github.com/unreadcode/refbin) <img align="bottom" height="13" src="https://badgen.net/github/stars/unreadcode/refbin?style=flat&label=" /> - 就地整理图片、视频、字体等设计参考资料的素材库，支持标签、图中文字识别和按颜色搜索。
 - [Silverphase](https://github.com/akinal5765-byte/Silverphase) <img align="bottom" height="13" src="https://badgen.net/github/stars/akinal5765-byte/Silverphase?style=flat&label=" /> - 数字暗房工具，为数码照片模拟胶片拍摄和暗房冲印效果。
