@@ -1870,6 +1870,7 @@
 - [MacHead](https://github.com/ox01024/MacHead) <img align="bottom" height="13" src="https://badgen.net/github/stars/ox01024/MacHead?style=flat&label=" /> - 将 MacBook 变为无头服务器，合盖后仍可运行并支持远程访问。
 - [MacState](https://github.com/snail007/macstate) <img align="bottom" height="13" src="https://badgen.net/github/stars/snail007/macstate?style=flat&label=" /> - 轻量级菜单栏系统监控工具，将多个关键指标合并到单个状态栏项中。
 - [Maekbak](https://github.com/taeStyle/Maekbak) <img align="bottom" height="13" src="https://badgen.net/github/stars/taeStyle/Maekbak?style=flat&label=" /> - 在菜单栏直观显示 Mac 运行状况及应用资源占用的系统监控工具。
+- [modaNitor](https://github.com/ModaInnovation/modanitor) <img align="bottom" height="13" src="https://badgen.net/github/stars/ModaInnovation/modanitor?style=flat&label=" /> - 系统监控工具，解释 Mac 为什么变慢、无法休眠或供电不足。
 - [NotificationNanny](https://github.com/chessper53/NotificationNanny) <img align="bottom" height="13" src="https://badgen.net/github/stars/chessper53/NotificationNanny?style=flat&label=" /> - 自定义系统通知横幅的位置、大小、颜色和动画。
 - [Overkill](https://github.com/KrauseFx/overkill-for-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/KrauseFx/overkill-for-mac?style=flat&label=" /> - 连接 iPhone 时停止 iTunes 自动打开。
 - [Peek](https://github.com/athlan20/peek) <img align="bottom" height="13" src="https://badgen.net/github/stars/athlan20/peek?style=flat&label=" /> - 集系统监控、磁盘空间分析和应用卸载于一体的菜单栏工具。
