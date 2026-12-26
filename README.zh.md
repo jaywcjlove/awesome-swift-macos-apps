@@ -2368,6 +2368,7 @@
 - [MacsyZones](https://github.com/rohanrhu/MacsyZones) <img align="bottom" height="13" src="https://badgen.net/github/stars/rohanrhu/MacsyZones?style=flat&label=" /> - 轻松整理窗口布局。
 - [mFix](https://github.com/Zingzy/mFix) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zingzy/mFix?style=flat&label=" /> - 窗口管理工具，支持快捷键贴靠、贴靠布局、带实时预览的 Cmd+Tab 窗口切换和 Dock 窗口预览。
 - [miri](https://github.com/maria-rcks/miri) <img align="bottom" height="13" src="https://badgen.net/github/stars/maria-rcks/miri?style=flat&label=" /> - 受 niri 启发的键盘优先平铺窗口管理器。
+- [modaTile](https://github.com/ModaInnovation/modatile) <img align="bottom" height="13" src="https://badgen.net/github/stars/ModaInnovation/modatile?style=flat&label=" /> - 通过拖拽或快捷键排列窗口，支持自定义布局和窗口分组。
 - [MultiScreenDock](https://github.com/fgomsan/MultiScreenDock) <img align="bottom" height="13" src="https://badgen.net/github/stars/fgomsan/MultiScreenDock?style=flat&label=" /> - 在所有连接的外接显示器（包括上下叠放的屏幕）上实时镜像显示 macOS 程序坞。
 - [NanoTab](https://github.com/COD3P4N/NanoTab) <img align="bottom" height="13" src="https://badgen.net/github/stars/COD3P4N/NanoTab?style=flat&label=" /> - 通过菜单栏快速浏览与切换当前桌面窗口。
 - [Nudge](https://github.com/mikusnuz/nudge) <img align="bottom" height="13" src="https://badgen.net/github/stars/mikusnuz/nudge?style=flat&label=" /> - 通过键盘快捷键和拖拽手势管理窗口的工具。
