@@ -9,6 +9,7 @@
 
 - [ ] Updated `README.md`
 - [ ] Updated `README.zh.md`
+- [ ] Updated `README.tr.md`
 - [ ] Category and placement are correct
 - [ ] English and Chinese descriptions are concise and aligned
 - [ ] Reviewed `git diff` and kept only intended changes
