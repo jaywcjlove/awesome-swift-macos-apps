@@ -888,6 +888,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 ## Finder
 
+- [Incognito Island](https://github.com/coconut45666-sudo/IncognitoIsland) <img align="bottom" height="13" src="https://badgen.net/github/stars/coconut45666-sudo/IncognitoIsland?style=flat&label=" /> - Keeps selected files out of Finder Recents while retaining access at their original paths.
 - [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) <img align="bottom" height="13" src="https://badgen.net/github/stars/TursiThePanda/bamboo-files?style=flat&label=" /> - Dual-pane file manager for local files and remote servers, including SFTP and S3.
 - [cmdX](https://github.com/YONN2222/cmdX) <img align="bottom" height="13" src="https://badgen.net/github/stars/YONN2222/cmdX?style=flat&label=" /> - Adds ⌘X and ⌘V shortcuts to cut and move files in Finder.
 - [Drop2Read](https://github.com/escapism-commits/Drop2Read) <img align="bottom" height="13" src="https://badgen.net/github/stars/escapism-commits/Drop2Read?style=flat&label=" /> - Finder extension that sends books to Kindle through Apple Mail.
