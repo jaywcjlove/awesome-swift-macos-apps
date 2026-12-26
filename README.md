@@ -1697,6 +1697,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zer0codestuff/Rapid-Reader?style=flat&label=" /> - Focused reading app with RSVP speed reading and a full-text reader.
 - [Rede](https://github.com/qyangcv/Rede) <img align="bottom" height="13" src="https://badgen.net/github/stars/qyangcv/Rede?style=flat&label=" /> - EPUB reader with a Chinese-only interface and iCloud sync for books, reading progress, and notes.
 - [Rime](https://github.com/Yvsleyen00941/Rime) <img align="bottom" height="13" src="https://badgen.net/github/stars/Yvsleyen00941/Rime?style=flat&label=" /> - Minimal PDF reader that hides distractions and freezes the rest of the screen.
+- [VoxCarrel](https://github.com/gemglobalventures/voxcarrel) <img align="bottom" height="13" src="https://badgen.net/github/stars/gemglobalventures/voxcarrel?style=flat&label=" /> - Library manager for audiobooks, ebooks and comics, with one entry per book, a review before files move, and undo.
 
 ## Screensaver
 
