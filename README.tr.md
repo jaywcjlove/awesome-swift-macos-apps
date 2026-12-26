@@ -1636,6 +1636,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zer0codestuff/Rapid-Reader?style=flat&label=" /> - RSVP hızlı okuma ve tam metin okuyucu sunan odaklanmış okuma uygulaması.
 - [Rede](https://github.com/qyangcv/Rede) <img align="bottom" height="13" src="https://badgen.net/github/stars/qyangcv/Rede?style=flat&label=" /> - Yalnızca Çince arayüze sahip, kitaplar, okuma ilerlemesi ve notlar için iCloud senkronizasyonlu EPUB okuyucu.
 - [Rime](https://github.com/Yvsleyen00941/Rime) <img align="bottom" height="13" src="https://badgen.net/github/stars/Yvsleyen00941/Rime?style=flat&label=" /> - Dikkat dağıtıcı unsurları gizleyen ve ekranın geri kalanını donduran minimal PDF okuyucu.
+- [VoxCarrel](https://github.com/gemglobalventures/voxcarrel) <img align="bottom" height="13" src="https://badgen.net/github/stars/gemglobalventures/voxcarrel?style=flat&label=" /> - Sesli kitaplar, e-kitaplar ve çizgi romanlar için kitaplık yöneticisi: her kitap için tek kayıt, dosyalar taşınmadan önce önizleme ve geri alma.
 
 ## Ekran Koruyucu
 

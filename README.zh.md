@@ -1659,6 +1659,7 @@
 - [Rapid Reader](https://github.com/Zer0codestuff/Rapid-Reader) <img align="bottom" height="13" src="https://badgen.net/github/stars/Zer0codestuff/Rapid-Reader?style=flat&label=" /> - 结合 RSVP 速读与全文阅读的专注阅读应用。
 - [Rede](https://github.com/qyangcv/Rede) <img align="bottom" height="13" src="https://badgen.net/github/stars/qyangcv/Rede?style=flat&label=" /> - 仅提供中文界面的 EPUB 阅读器，可通过 iCloud 同步书籍、阅读进度和笔记。
 - [Rime](https://github.com/Yvsleyen00941/Rime) <img align="bottom" height="13" src="https://badgen.net/github/stars/Yvsleyen00941/Rime?style=flat&label=" /> - 极简 PDF 阅读器，仅显示页面并冻结屏幕其余部分。
+- [VoxCarrel](https://github.com/gemglobalventures/voxcarrel) <img align="bottom" height="13" src="https://badgen.net/github/stars/gemglobalventures/voxcarrel?style=flat&label=" /> - 管理有声书、电子书和漫画的资料库：每本书一个条目，移动文件前先预览，并可撤销。
 
 ## 屏幕保护程序
 
