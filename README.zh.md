@@ -2182,6 +2182,7 @@
 - [Rugby](https://github.com/swiftyfinch/Rugby) <img align="bottom" height="13" src="https://badgen.net/github/stars/swiftyfinch/Rugby?style=flat&label=" /> - 🏈 缓存 CocoaPods 以加速 Xcode 项目的重建和索引。
 - [SATF](https://github.com/tran-minh-khoi/SATF) <img align="bottom" height="13" src="https://badgen.net/github/stars/tran-minh-khoi/SATF?style=flat&label=" /> - 通过径向菜单快速转换文件，支持 macOS 和 Windows。
 - [SDTally](https://github.com/guiselig/sdtally) <img align="bottom" height="13" src="https://badgen.net/github/stars/guiselig/sdtally?style=flat&label=" /> - 只读磁盘分析工具，可查看 macOS「系统数据」的真实文件占用。
+- [Selkie](https://github.com/Yvsleyen00941/Selkie) <img align="bottom" height="13" src="https://badgen.net/github/stars/Yvsleyen00941/Selkie?style=flat&label=" /> - 按住一个键，在触控板边缘滑动即可调节音量和亮度。
 - [SciLook](https://github.com/stanczykwyatt/scilook) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/scilook?style=flat&label=" /> - Quick Look 扩展，预览 NWB、HDF5、MATLAB .mat 和 NumPy 文件的结构和图表。
 - [Screen Loupe](https://github.com/ayenora/screen-loupe) <img align="bottom" height="13" src="https://badgen.net/github/stars/ayenora/screen-loupe?style=flat&label=" /> - 小巧的原生屏幕放大镜，随时放大屏幕任意区域查看细节。
 - [Screencap](https://github.com/yahorbarkouski/screencap) <img align="bottom" height="13" src="https://badgen.net/github/stars/yahorbarkouski/screencap?style=flat&label=" /> - 搜索屏幕历史记录，按 ⌥Space 回到上次工作的地方。
