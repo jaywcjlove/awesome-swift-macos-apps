@@ -613,6 +613,7 @@
 - [Airbag](https://github.com/a1murt/airbag) <img align="bottom" height="13" src="https://badgen.net/github/stars/a1murt/airbag?style=flat&label=" /> - 在 AI 编程代理执行可能修改文件的 shell 命令前为项目创建快照的菜单栏应用和命令行工具，可从菜单栏撤销误删的文件和被清空的 .env。
 - [bodycam](https://github.com/omlahore/bodycam) <img align="bottom" height="13" src="https://badgen.net/github/stars/omlahore/bodycam?style=flat&label=" /> - 记录 AI 编程代理在你的 Mac 上的行为，包括读取的文件和密钥。
 - [Flockbook](https://github.com/minchenlee/flockbook) <img align="bottom" height="13" src="https://badgen.net/github/stars/minchenlee/flockbook?style=flat&label=" /> - Herdr 编码代理的阅读视图，把每个代理的终端显示为对话，并可在卡片上回答权限请求和提问。
+- [Jig Screen](https://github.com/HammaRidgeVentures/jig-ui-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/HammaRidgeVentures/jig-ui-macos?style=flat&label=" /> - Mac 闲置时显示的状态屏幕，列出被阻塞、运行中和已完成的 Claude Code 会话；有会话需要你处理时，背景照片会变为灰色。
 - [littlebrain](https://github.com/smol-ninja/little-brain) <img align="bottom" height="13" src="https://badgen.net/github/stars/smol-ninja/little-brain?style=flat&label=" /> - 在菜单栏追踪本地 Codex 会话和未读回复的工具。
 - [Loom](https://github.com/chaiwithcode/Loom) <img align="bottom" height="13" src="https://badgen.net/github/stars/chaiwithcode/Loom?style=flat&label=" /> - 用于监控本地 Codex、Claude Code 和 Antigravity 会话的只读菜单栏工具。
 - [mcpock](https://github.com/aka-kika/mcpock) <img align="bottom" height="13" src="https://badgen.net/github/stars/aka-kika/mcpock?style=flat&label=" /> - 检查 AI 代理使用的 MCP 服务器是否可用、响应速度及配置是否一致。
