@@ -1559,6 +1559,7 @@
 - [Old-Launchpad](https://github.com/netsvetaev/Old-Launchpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/netsvetaev/Old-Launchpad?style=flat&label=" /> - macOS 26 Tahoe 的经典启动台
 - [QLaunch](https://github.com/qzrzz/QLaunch) <img align="bottom" height="13" src="https://badgen.net/github/stars/qzrzz/QLaunch?style=flat&label=" /> - 带 Metal 渲染、无限画布和拼音搜索的 Launchpad 替代工具。
 - [Tinycast](https://github.com/abue-ammar/tinycast) <img align="bottom" height="13" src="https://badgen.net/github/stars/abue-ammar/tinycast?style=flat&label=" /> - 轻量原生启动器，支持应用搜索、剪贴板管理、窗口控制和自定义快捷键。
+- [Zap](https://github.com/zwsn/Zap) <img align="bottom" height="13" src="https://badgen.net/github/stars/zwsn/Zap?style=flat&label=" /> - 原生应用启动器，支持拼音首字母搜索、剪贴板历史和自定义网页搜索。
 
 ## 生产力
 

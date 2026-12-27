@@ -1526,6 +1526,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Old-Launchpad](https://github.com/netsvetaev/Old-Launchpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/netsvetaev/Old-Launchpad?style=flat&label=" /> - macOS 26 Tahoe için Eski Güzel Launchpad.
 - [QLaunch](https://github.com/qzrzz/QLaunch) <img align="bottom" height="13" src="https://badgen.net/github/stars/qzrzz/QLaunch?style=flat&label=" /> - Metal işleme, sonsuz tuval ve pinyin araması sunan Launchpad alternatifi.
 - [Tinycast](https://github.com/abue-ammar/tinycast) <img align="bottom" height="13" src="https://badgen.net/github/stars/abue-ammar/tinycast?style=flat&label=" /> - Uygulama arama, pano yönetimi, pencere kontrolleri ve özel kısayollar içeren hafif yerel başlatıcı.
+- [Zap](https://github.com/zwsn/Zap) <img align="bottom" height="13" src="https://badgen.net/github/stars/zwsn/Zap?style=flat&label=" /> - Pinyin baş harfleriyle arama, pano geçmişi ve özelleştirilebilir web aramaları sunan yerel uygulama başlatıcısı.
 
 ## Üretkenlik
 

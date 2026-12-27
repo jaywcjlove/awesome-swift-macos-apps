@@ -1594,6 +1594,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Old-Launchpad](https://github.com/netsvetaev/Old-Launchpad) <img align="bottom" height="13" src="https://badgen.net/github/stars/netsvetaev/Old-Launchpad?style=flat&label=" /> - Good Old Launchpad for MacOS 26 Tahoe
 - [QLaunch](https://github.com/qzrzz/QLaunch) <img align="bottom" height="13" src="https://badgen.net/github/stars/qzrzz/QLaunch?style=flat&label=" /> - Launchpad alternative with Metal rendering, an infinite canvas, and pinyin search.
 - [Tinycast](https://github.com/abue-ammar/tinycast) <img align="bottom" height="13" src="https://badgen.net/github/stars/abue-ammar/tinycast?style=flat&label=" /> - Lightweight native launcher with app search, clipboard management, window controls, and custom shortcuts.
+- [Zap](https://github.com/zwsn/Zap) <img align="bottom" height="13" src="https://badgen.net/github/stars/zwsn/Zap?style=flat&label=" /> - Native app launcher with search by Pinyin initials, clipboard history, and custom web searches.
 
 ## Productivity
 
