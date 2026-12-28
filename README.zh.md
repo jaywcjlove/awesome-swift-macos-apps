@@ -2250,6 +2250,7 @@
 - [Kompakt](https://github.com/edinabazi/Kompakt) <img align="bottom" height="13" src="https://badgen.net/github/stars/edinabazi/Kompakt?style=flat&label=" /> - 拖放即用的图片与视频压缩转换工具，只需把文件拖进去即可完成。
 - [LiteZip](https://github.com/gentpan/LiteZip) <img align="bottom" height="13" src="https://badgen.net/github/stars/gentpan/LiteZip?style=flat&label=" /> - 本地文件压缩工具，支持加密、分卷、浏览和解压归档文件。
 - [MacPacker](https://github.com/sarensw/macpacker) <img align="bottom" height="13" src="https://badgen.net/github/stars/sarensw/macpacker?style=flat&label=" /> - 像浏览文件夹一样浏览压缩包，无需解压即可预览文件，拖拽提取所需内容。
+- [modaZip](https://github.com/ModaInnovation/modazip) <img align="bottom" height="13" src="https://badgen.net/github/stars/ModaInnovation/modazip?style=flat&label=" /> - 原生 macOS 压缩包管理工具，支持预览和按需提取 ZIP、7z 与 RAR，原地编辑 ZIP，以及创建加密或分卷 7z 压缩包。
 - [Keka](https://github.com/aonez/Keka) <img align="bottom" height="13" src="https://badgen.net/github/stars/aonez/Keka?style=flat&label=" /> - Keka 是一个功能齐全的文件压缩工具，简单易用。
 - [ShichiZip](https://github.com/idawnlight/ShichiZip) <img align="bottom" height="13" src="https://badgen.net/github/stars/idawnlight/ShichiZip?style=flat&label=" /> - 基于 7-Zip 的压缩归档工具，用于压缩和解压文件。
 - [Squeeze7z](https://github.com/Camponotus-vagus/Squeeze7z) <img align="bottom" height="13" src="https://badgen.net/github/stars/Camponotus-vagus/Squeeze7z?style=flat&label=" /> - 将文件夹和压缩包重新压成更小的 7z 文件，并验证内容与体积。
