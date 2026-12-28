@@ -2224,6 +2224,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [WhereAmIP](https://github.com/frinsen/whereamip) <img align="bottom" height="13" src="https://badgen.net/github/stars/frinsen/whereamip?style=flat&label=" /> - VPN ve iCloud Özel Geçiş (Private Relay) farkındalığına sahip, çıkış IP'nizin ülke bayrağını gösteren menü çubuğu aracı.
 - [unbraid](https://github.com/quiet-crafts/unbraid-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/quiet-crafts/unbraid-mac?style=flat&label=" /> - Uygulama başına VPN istemcisi. Tailscale açık kalırken her uygulama kendi çıkışını kullanabilir veya VPN'i atlayabilir.
 - [URnetwork](https://github.com/urnetwork/apple) <img align="bottom" height="13" src="https://badgen.net/github/stars/urnetwork/apple?style=flat&label=" /> - Trafiği diğer üyelerin cihazlarından çıkan merkeziyetsiz VPN.
+- [Tetherless](https://github.com/seeeeeeong/tetherless) <img align="bottom" height="13" src="https://badgen.net/github/stars/seeeeeeong/tetherless?style=flat&label=" /> - Trafiği Android telefondaki bir uygulama üzerinden göndererek hotspot kotası yerine telefonun kendi verisini kullanır.
 
 ## Video
 

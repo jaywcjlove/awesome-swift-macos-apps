@@ -2301,6 +2301,7 @@
 - [unbraid](https://github.com/quiet-crafts/unbraid-mac) <img align="bottom" height="13" src="https://badgen.net/github/stars/quiet-crafts/unbraid-mac?style=flat&label=" /> - 按应用分流的 VPN 客户端：每个应用可以使用自己的出口或绕过 VPN，同时 Tailscale 保持连接。
 - [Sail](https://github.com/unreadcode/sail) <img align="bottom" height="13" src="https://badgen.net/github/stars/unreadcode/sail?style=flat&label=" /> - 由 sing-box 驱动的菜单栏代理客户端，支持 TUN 模式、订阅管理与规则分流。
 - [URnetwork](https://github.com/urnetwork/apple) <img align="bottom" height="13" src="https://badgen.net/github/stars/urnetwork/apple?style=flat&label=" /> - 去中心化 VPN，流量经由其他成员的设备出口。
+- [Tetherless](https://github.com/seeeeeeong/tetherless) <img align="bottom" height="13" src="https://badgen.net/github/stars/seeeeeeong/tetherless?style=flat&label=" /> - 让流量经由 Android 手机上的应用上网，使用手机自己的流量，而不是热点额度。
 
 ## 视频
 
