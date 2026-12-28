@@ -1332,6 +1332,7 @@
 - [OverflowBar](https://github.com/EvanProgramming/OverflowBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/EvanProgramming/OverflowBar?style=flat&label=" /> - 把不常用的菜单栏图标放到第二排，点击图标就能打开原来的菜单。
 - [PSIBar](https://github.com/nikhilsh/PSIBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/nikhilsh/PSIBar?style=flat&label=" /> - 快速制作的 PSI macOS 状态栏应用程序。
 - [Pareto Security](https://github.com/paretoSecurity/pareto-mac/) <img align="bottom" height="13" src="https://badgen.net/github/stars/paretoSecurity/pareto-mac/?style=flat&label=" /> - 一个菜单栏应用程序，自动审核您的 Mac 以确保基本的安全卫生。
+- [Papiro](https://github.com/jpdominguez/papiro) <img align="bottom" height="13" src="https://badgen.net/github/stars/jpdominguez/papiro?style=flat&label=" /> - 通过色调、灰度和纸张颗粒让屏幕呈现纸质观感，并可按时间段自动切换。
 - [Planet](https://github.com/Planetable/Planet) <img align="bottom" height="13" src="https://badgen.net/github/stars/Planetable/Planet?style=flat&label=" /> - 基于 IPFS 的去中心化发布与内容订阅工具，并支持通过 ENS（.eth）标识进行关注。
 - [PlayStatus](https://github.com/nbolar/PlayStatus) <img align="bottom" height="13" src="https://badgen.net/github/stars/nbolar/PlayStatus?style=flat&label=" /> - Spotify 和 iTunes 菜单栏控制工具。
 - [Podcast Export](https://github.com/stanczykwyatt/podcast-export) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/podcast-export?style=flat&label=" /> - 将 Apple 播客的订阅导出为 OPML，并把收听记录导出为 Markdown 笔记和 CSV。
