@@ -1471,6 +1471,7 @@
 - [PianoFlow](https://github.com/samuelsluiter-cyber/PianoFlow) <img align="bottom" height="13" src="https://badgen.net/github/stars/samuelsluiter-cyber/PianoFlow?style=flat&label=" /> - 零依赖 SwiftUI macOS 钢琴学习应用，提供矢量五线谱排版、瀑布流视图、MIDI 键盘与麦克风 YIN 音高识别以及免费 Mutopia 曲库。
 - [PlayStatus](https://github.com/nbolar/PlayStatus) <img align="bottom" height="13" src="https://badgen.net/github/stars/nbolar/PlayStatus?style=flat&label=" /> - Spotify 和 iTunes 菜单栏控制工具。
 - [Petrichor](https://github.com/kushalpandya/Petrichor) <img align="bottom" height="13" src="https://badgen.net/github/stars/kushalpandya/Petrichor?style=flat&label=" /> - 离线音乐播放器，支持多种音频格式、歌词、播放列表与播放队列管理。
+- [Petunia](https://github.com/TuguiDragos/Petunia) <img align="bottom" height="13" src="https://badgen.net/github/stars/TuguiDragos/Petunia?style=flat&label=" /> - 非官方 YouTube Music 播放器，支持同步歌词和视频，窗口会随正在播放的内容变换颜色。([Homepage](https://petunia.tuguidragos.com/))
 - [Plug](https://github.com/wulkano/Plug) <img align="bottom" height="13" src="https://badgen.net/github/stars/wulkano/Plug?style=flat&label=" /> - 从 Hype Machine 中发现和收听音乐。
 - [RAVE LIVE](https://github.com/jedbrnth-eng/rave-live) <img align="bottom" height="13" src="https://badgen.net/github/stars/jedbrnth-eng/rave-live?style=flat&label=" /> - 跟随正在播放音乐的节拍同步的音乐节灯光秀，包含舞台灯光、激光与 MilkDrop 预设。
 - [Segue](https://github.com/pearcenuk/Segue) <img align="bottom" height="13" src="https://badgen.net/github/stars/pearcenuk/Segue?style=flat&label=" /> - 广播级音频播出工具，面向直播电台、播客和活动制作，支持交叉淡入淡出、裁剪和响度标准化。
