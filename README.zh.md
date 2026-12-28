@@ -1615,6 +1615,7 @@
 - [OpenASO](https://github.com/hubab1/OpenASO) <img align="bottom" height="13" src="https://badgen.net/github/stars/hubab1/OpenASO?style=flat&label=" /> - 追踪你关注应用的 App Store 关键词排名、评分与评论、竞品可见度以及 Apple Ads 关键词热度。
 - [OpenClip](https://github.com/ganeshmshetty/openclip) <img align="bottom" height="13" src="https://badgen.net/github/stars/ganeshmshetty/openclip?style=flat&label=" /> - 针对选中文本的悬浮操作菜单，快速、开源的 PopClip 替代品，支持文本转换、运行脚本与集成 AI。
 - [OpenDisplay](https://github.com/peetzweg/opendisplay) <img align="bottom" height="13" src="https://badgen.net/github/stars/peetzweg/opendisplay?style=flat&label=" /> - 将闲置 Apple 设备变为第二显示器，通过 USB 或 WiFi 实现真正扩展显示。
+- [Tender](https://github.com/seeeeeeong/tender) <img align="bottom" height="13" src="https://badgen.net/github/stars/seeeeeeong/tender?style=flat&label=" /> - 把 Android 手机用作 Mac 的第二块屏幕，支持触控，通过 Wi-Fi 或 USB 加密连接。
 - [OpenFire](https://github.com/Wooden-Robot/OpenFire)<img align="bottom" height="13" src="https://badgen.net/github/stars/Wooden-Robot/OpenFire?style=flat&label=" /> 一个在 macOS 上极致丝滑的"选中即弹出"圆环菜单工具。
 - [OS-intent](https://github.com/vdk888/os-intent) <img align="bottom" height="13" src="https://badgen.net/github/stars/vdk888/os-intent?style=flat&label=" /> - 学习使用习惯并通过快捷键提示下一步操作的 macOS HUD。
 - [Pacer](https://github.com/HMDRAMS-DEV/pacer) <img align="bottom" height="13" src="https://badgen.net/github/stars/HMDRAMS-DEV/pacer?style=flat&label=" /> - 每周用量追踪工具，可按目标节奏监控限额进度。
