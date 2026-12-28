@@ -302,6 +302,7 @@
 - [VoiceFn](https://github.com/relsett/voicefn) <img align="bottom" height="13" src="https://badgen.net/github/stars/relsett/voicefn?style=flat&label=" /> - 按住或按下 Fn 键语音输入，并将文字实时输入到光标位置。
 - [VoiceInput](https://github.com/yetone/voice-input-dist) <img align="bottom" height="13" src="https://badgen.net/github/stars/yetone/voice-input-dist?style=flat&label=" /> - 实时语音转文字工具，可将转写内容直接输入到当前聚焦应用。
 - [VoiceInk](https://github.com/Beingpax/VoiceInk) <img align="bottom" height="13" src="https://badgen.net/github/stars/Beingpax/VoiceInk?style=flat&label=" /> - 实时语音转文字工具。
+- [Whispur](https://github.com/sophiie-ai/whispur) <img align="bottom" height="13" src="https://badgen.net/github/stars/sophiie-ai/whispur?style=flat&label=" /> - macOS 菜单栏语音听写应用，默认本地使用 NVIDIA Parakeet 和 Apple 语音识别，支持可选云端转写与 AI 文本清理。
 - [Voicely](https://github.com/StulkovLD/Voicely) <img align="bottom" height="13" src="https://badgen.net/github/stars/StulkovLD/Voicely?style=flat&label=" /> - 本地离线语音输入，可录制通话并区分说话人、转写音视频文件，并提供供 AI 编码助手使用的本地 MCP 服务器。
 - [VoiceToText](https://github.com/gug007/voice-to-text) <img align="bottom" height="13" src="https://badgen.net/github/stars/gug007/voice-to-text?style=flat&label=" /> - 快捷键触发的离线语音输入工具，可将语音转成文字并粘贴到当前应用。
 - [VolEq](https://github.com/DPatrikI/voleq-community) <img align="bottom" height="13" src="https://badgen.net/github/stars/DPatrikI/voleq-community?style=flat&label=" /> - 自动人声音量均衡，让轻声说话更容易被听清、响亮的说话保持受控，全程本地处理。
