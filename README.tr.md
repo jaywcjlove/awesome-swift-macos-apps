@@ -1713,6 +1713,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [uPic](https://github.com/gee1k/uPic) <img align="bottom" height="13" src="https://badgen.net/github/stars/gee1k/uPic?style=flat&label=" /> - Çoklu sağlayıcı depolama desteği ve otomatik paylaşılabilir bağlantı kopyalama özellikli görsel ve dosya yükleyicisi.
 - [Nearby Drop](https://github.com/arslanbasharat-o-o/NearByDrop) <img align="bottom" height="13" src="https://badgen.net/github/stars/arslanbasharat-o-o/NearByDrop?style=flat&label=" /> - Mac, Android ve uyumlu Windows cihazları arasında Quick Share dosya aktarımı.
 - [NearDrop](https://github.com/grishka/NearDrop) <img align="bottom" height="13" src="https://badgen.net/github/stars/grishka/NearDrop?style=flat&label=" /> - macOS için resmi olmayan bir Google Nearby Share/Quick Share uygulaması.
+- [skiff](https://github.com/seeeeeeong/skiff) <img align="bottom" height="13" src="https://badgen.net/github/stars/seeeeeeong/skiff?style=flat&label=" /> - Yerel Wi-Fi üzerinden Mac ile telefonun tarayıcısı arasında dosya ve metin gönderir; telefona uygulama kurmak gerekmez.
 - [Tethersnap](https://github.com/Luminoid/Tethersnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/Luminoid/Tethersnap?style=flat&label=" /> - Hem uygulama hem de CLI ile USB üzerinden Nintendo Switch 2 ekran görüntülerini ve videolarını dışa aktarın.
 
 ## Sosyal Ağlar

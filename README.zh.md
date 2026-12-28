@@ -1745,6 +1745,7 @@
 - [uPic](https://github.com/gee1k/uPic) <img align="bottom" height="13" src="https://badgen.net/github/stars/gee1k/uPic?style=flat&label=" /> - 支持多图床与对象存储的图片和文件上传工具，可自动复制可分享链接。
 - [Nearby Drop](https://github.com/arslanbasharat-o-o/NearByDrop) <img align="bottom" height="13" src="https://badgen.net/github/stars/arslanbasharat-o-o/NearByDrop?style=flat&label=" /> - 在 Mac、Android 和兼容的 Windows 设备之间通过 Quick Share 传输文件。
 - [NearDrop](https://github.com/grishka/NearDrop) <img align="bottom" height="13" src="https://badgen.net/github/stars/grishka/NearDrop?style=flat&label=" /> - 适用于 macOS 的非官方 Google 附近共享/快速共享应用程序。
+- [skiff](https://github.com/seeeeeeong/skiff) <img align="bottom" height="13" src="https://badgen.net/github/stars/seeeeeeong/skiff?style=flat&label=" /> - 通过本地 Wi-Fi 在 Mac 和手机浏览器之间互传文件和文字，手机上无需安装应用。
 - [Tethersnap](https://github.com/Luminoid/Tethersnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/Luminoid/Tethersnap?style=flat&label=" /> - 用于通过 USB 导出 Nintendo Switch 2 截图和视频的工具，同时提供图形应用与命令行。
 
 ## 社交网络
