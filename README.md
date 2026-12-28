@@ -1789,6 +1789,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [uPic](https://github.com/gee1k/uPic) <img align="bottom" height="13" src="https://badgen.net/github/stars/gee1k/uPic?style=flat&label=" /> - Image and file uploader with multi-provider storage support and automatic shareable link copying.
 - [Nearby Drop](https://github.com/arslanbasharat-o-o/NearByDrop) <img align="bottom" height="13" src="https://badgen.net/github/stars/arslanbasharat-o-o/NearByDrop?style=flat&label=" /> - Quick Share file transfer between Mac, Android, and compatible Windows devices.
 - [NearDrop](https://github.com/grishka/NearDrop) <img align="bottom" height="13" src="https://badgen.net/github/stars/grishka/NearDrop?style=flat&label=" /> - An unofficial Google Nearby Share/Quick Share app for macOS.
+- [skiff](https://github.com/seeeeeeong/skiff) <img align="bottom" height="13" src="https://badgen.net/github/stars/seeeeeeong/skiff?style=flat&label=" /> - Sends files and text between a Mac and a phone's browser over the local Wi-Fi, with nothing to install on the phone.
 - [Tethersnap](https://github.com/Luminoid/Tethersnap) <img align="bottom" height="13" src="https://badgen.net/github/stars/Luminoid/Tethersnap?style=flat&label=" /> - Export Nintendo Switch 2 screenshots and videos over USB, with both an app and a CLI.
 
 ## Social Networking
