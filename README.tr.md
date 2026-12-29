@@ -500,6 +500,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [QDuo](https://github.com/XueshiQiao/qduo) <img align="bottom" height="13" src="https://badgen.net/github/stars/XueshiQiao/qduo?style=flat&label=" /> - Herhangi bir yerde metin seçin ve imleçte kendi eylemlerinizi çalıştırın — çevirin, düzeltin, arayın veya yapay zekaya sorun.
 - [Sorcerer](https://github.com/gbrasil720/sorcerer) <img align="bottom" height="13" src="https://badgen.net/github/stars/gbrasil720/sorcerer?style=flat&label=" /> - Claude Code, Codex CLI veya yerel Ollama üzerinde dallanma, anketler ve raporlarla "ya şöyle olsaydı...?" sorularına yanıt veren bir yapay zeka ajanları topluluğunu simüle eder.
 - [macos-cli](https://github.com/manuaudio/macos-cli) <img align="bottom" height="13" src="https://badgen.net/github/stars/manuaudio/macos-cli?style=flat&label=" /> - Betiklere ve yapay zeka ajanlarına JSON çıktısıyla Takvim, Kişiler, Mail, Notlar, Anımsatıcılar, pencereler ve ekran erişimi sağlayan komut satırı aracı.
+- [HandsFlight](https://github.com/rosasynthesiz/handsflight) <img align="bottom" height="13" src="https://badgen.net/github/stars/rosasynthesiz/handsflight?style=flat&label=" /> - Eller serbest sesli kontrol ve bilgisayar kullanımı için yapay zeka masaüstü ajanı; çevrimdışı yapay zeka veya kendi API anahtarınızla çalışır; göndermeden, ödeme yapmadan veya silmeden önce sorar.
 
 ## Yapay Zeka Kullanımı/Durumu
 
