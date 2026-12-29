@@ -1093,6 +1093,7 @@
 - [Anthora](https://github.com/barryanders/Anthora) <img align="bottom" height="13" src="https://badgen.net/github/stars/barryanders/Anthora?style=flat&label=" /> - 浏览文件夹中的照片和视频，制作照片书并导出 PDF。
 - [Photo Review](https://github.com/danielyaa5/photo-review) <img align="bottom" height="13" src="https://badgen.net/github/stars/danielyaa5/photo-review?style=flat&label=" /> - 查看 iCloud 照片占用空间，压缩大视频或删除不需要的内容。
 - [APNGb](https://github.com/shgodoroja/APNGb) <img align="bottom" height="13" src="https://badgen.net/github/stars/shgodoroja/APNGb?style=flat&label=" /> - macOS 应用程序，用于组装和拆解动画 PNG 文件。
+- [Bamboo Pictures](https://github.com/TursiThePanda/bamboo-pictures) <img align="bottom" height="13" src="https://badgen.net/github/stars/TursiThePanda/bamboo-pictures?style=flat&label=" /> - 照片库应用，图片保留在原文件夹中，支持相册嵌套、搜索、查找重复图片，以及不改动原图的编辑。
 - [BetterAirdrop](https://github.com/MoizAhmedd/betterairdrop) <img align="bottom" height="13" src="https://badgen.net/github/stars/MoizAhmedd/betterairdrop?style=flat&label=" /> - 按日期、地点和内容重命名通过 AirDrop 收到的照片，支持 HEIC 转 JPEG 和撤销。
 - [Clicke](https://github.com/nathbns/clicke) <img align="bottom" height="13" src="https://badgen.net/github/stars/nathbns/clicke?style=flat&label=" /> - 一款用于捕捉和美化截图应用。
 - [Freehand](https://github.com/wddwycc/Freehand) <img align="bottom" height="13" src="https://badgen.net/github/stars/wddwycc/Freehand?style=flat&label=" /> - macOS 状态栏应用程序，用于快速绘图。
