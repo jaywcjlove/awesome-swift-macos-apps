@@ -812,6 +812,7 @@
 - [Pluck](https://github.com/Astrofrogger/pluck) <img align="bottom" height="13" src="https://badgen.net/github/stars/Astrofrogger/pluck?style=flat&label=" /> - 可在 Mac 应用里下载 YouTube、Spotify、Apple Music 链接及几乎所有网站上的视频和音乐。
 - [Reel](https://github.com/shivvaaxx/Reel) <img align="bottom" height="13" src="https://badgen.net/github/stars/shivvaaxx/Reel?style=flat&label=" /> - 原生 macOS 下载管理器，支持从 1000 多个网站下载视频、图片和音频。
 - [闪电全能(Shandian)](https://github.com/chenmozhe008/shandian-download) <img align="bottom" height="13" src="https://badgen.net/github/stars/chenmozhe008/shandian-download?style=flat&label=" /> - 集磁力、种子、直链和主流平台视频下载于一体的 Mac 下载管理器。
+- [Shatl](https://github.com/mamontov-design/Shatl) <img align="bottom" height="13" src="https://badgen.net/github/stars/mamontov-design/Shatl?style=flat&label=" /> - 专为 Mac 打造的原生 BitTorrent 客户端，界面简洁清晰，注重细节。
 - [Swifty Download Manager](https://github.com/Kyle-Ye/SwiftyDownloadManager) <img align="bottom" height="13" src="https://badgen.net/github/stars/Kyle-Ye/SwiftyDownloadManager?style=flat&label=" /> - 适用于 macOS、iOS 和 iPadOS 的原生下载管理器，支持断点续传、详细进度、持久历史与 Safari/Chrome 浏览器接管。
 - [TBD](https://github.com/eliorpom-cmd/to-be-downloaded) <img align="bottom" height="13" src="https://badgen.net/github/stars/eliorpom-cmd/to-be-downloaded?style=flat&label=" /> - 粘贴链接即可下载文件，基于 yt-dlp，还可在自家 Wi-Fi 下用手机远程驱动。
 - [TopOff](https://github.com/ihazgithub/TopOff) <img align="bottom" height="13" src="https://badgen.net/github/stars/ihazgithub/TopOff?style=flat&label=" /> - 在后台检查 Homebrew 过期包，并支持菜单栏一键升级。
