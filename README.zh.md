@@ -851,6 +851,7 @@
 - [Imark](https://github.com/migsilva89/imark) <img align="bottom" height="13" src="https://badgen.net/github/stars/migsilva89/imark?style=flat&label=" /> - Markdown 阅读器，编辑时实时刷新渲染，支持 Quick Look 预览，行内批注直接写回文件。
 - [JustMD](https://github.com/yuraist/just-md) <img align="bottom" height="13" src="https://badgen.net/github/stars/yuraist/just-md?style=flat&label=" /> - 免费开源的 Markdown 编辑器，编辑时自动隐藏非当前行的标记，并提供渲染后的阅读模式与 PDF 导出。
 - [LiteMD](https://github.com/gentpan/LiteMD) <img align="bottom" height="13" src="https://badgen.net/github/stars/gentpan/LiteMD?style=flat&label=" /> - 轻量 Markdown 编辑器，提供实时预览、20 套配色与内置格式转换。
+- [Margin](https://github.com/tayler-id/margin-app) <img align="bottom" height="13" src="https://badgen.net/github/stars/tayler-id/margin-app?style=flat&label=" /> - 菜单栏 Markdown 笔记本，可在笔记中直接运行 SQL、计算和实时 HTML。
 - [Markout](https://github.com/maxmilian/markout) <img align="bottom" height="13" src="https://badgen.net/github/stars/maxmilian/markout?style=flat&label=" /> - 现代 Markdown 编辑器，离线支持语法高亮、数学公式和图表，MacDown 的精神继承者。
 - [MiaoYan](https://github.com/tw93/MiaoYan) <img align="bottom" height="13" src="https://badgen.net/github/stars/tw93/MiaoYan?style=flat&label=" /> - 轻量的 Markdown 笔记本，笔记是你选定文件夹里的普通文件，支持分栏预览、LaTeX、Mermaid 和演示文稿。
 - [Notenik](https://github.com/hbowie/notenik-swift) <img align="bottom" height="13" src="https://badgen.net/github/stars/hbowie/notenik-swift?style=flat&label=" /> - 拥有许多组织选项的笔记应用。
