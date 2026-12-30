@@ -784,6 +784,7 @@
 - [Qampanion](https://github.com/qampanion/qampanion) <img align="bottom" height="13" src="https://badgen.net/github/stars/qampanion/qampanion?style=flat&label=" /> - 通过可视化编辑器、CLI 或 MCP 服务器创建和运行确定性的 iOS 和 Android 端到端测试，支持 UI 操作、API 请求和截图比对。
 - [QuickTranslateMac](https://github.com/nikevdok/QuickTranslateMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/nikevdok/QuickTranslateMac?style=flat&label=" /> - 提供快速语言翻译，直接在菜单栏操作。
 - [Resizr](https://github.com/onurgenes/Resizr) <img align="bottom" height="13" src="https://badgen.net/github/stars/onurgenes/Resizr?style=flat&label=" /> - 用于 iOS 和 Android 应用创建 AppIcon 的 macOS 应用。
+- [Somebody](https://github.com/ivan-magda/somebody) <img align="bottom" height="13" src="https://badgen.net/github/stars/ivan-magda/somebody?style=flat&label=" /> - 为 iOS 模拟器添加照片、联系人等测试数据的命令行工具。
 - [Stringz](https://github.com/mohakapt/Stringz) <img align="bottom" height="13" src="https://badgen.net/github/stars/mohakapt/Stringz?style=flat&label=" /> - 应用字符串本地化编辑器。
 - [swift-dead-code](https://github.com/ivan-magda/swift-dead-code) <img align="bottom" height="13" src="https://badgen.net/github/stars/ivan-magda/swift-dead-code?style=flat&label=" /> - 查找 SwiftPM 包和 Xcode 项目中未使用的代码、导入、依赖、文件和资源的命令行工具。
 - [TapCap](https://github.com/AdeptusAstartes/TapCap) <img align="bottom" height="13" src="https://badgen.net/github/stars/AdeptusAstartes/TapCap?style=flat&label=" /> - 用可自定义的 Metal 着色器特效显示 UI 自动化中的每一次触摸，并录制成 App Store 预览或演示视频。
