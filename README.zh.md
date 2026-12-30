@@ -1963,6 +1963,7 @@
 - [Clipward](https://github.com/ypankovych/clipward) <img align="bottom" height="13" src="https://badgen.net/github/stars/ypankovych/clipward?style=flat&label=" /> - 注重隐私的剪贴板管理器，支持加密历史记录并自动保护复制的敏感信息。
 - [clawpypaste](https://github.com/krisbradley/clawpypaste) <img align="bottom" height="13" src="https://badgen.net/github/stars/krisbradley/clawpypaste?style=flat&label=" /> - 从 Claude Code 会话 JSONL 中提取可一键复制的代码块、工具输出、文件路径、URL、Markdown 表格和整段消息。
 - [CopyWheel](https://github.com/weselski/copywheel) <img align="bottom" height="13" src="https://badgen.net/github/stars/weselski/copywheel?style=flat&label=" /> - 菜单栏片段转盘工具，按下热键在光标处弹出径向菜单，点击扇区即可将该片段复制到剪贴板。
+- [Crono-Copy](https://github.com/tiadiff/Crono-Copy) <img align="bottom" height="13" src="https://badgen.net/github/stars/tiadiff/Crono-Copy?style=flat&label=" /> - 菜单栏剪贴板历史工具，保留最近复制的 20 条文本，单击即可重新复制。
 - [Deck](https://github.com/yuzeguitarist/Deck) <img align="bottom" height="13" src="https://badgen.net/github/stars/yuzeguitarist/Deck?style=flat&label=" /> - 注重隐私的 macOS 剪贴板管理工具
 - [Despacer](https://github.com/MattSenter/despacer) <img align="bottom" height="13" src="https://badgen.net/github/stars/MattSenter/despacer?style=flat&label=" /> - 修正 Claude Code 和 Codex 复制文本中的空白，让终端长命令可完整粘贴。
 - [DualClip](https://github.com/RAKKUNN/DualClip) <img align="bottom" height="13" src="https://badgen.net/github/stars/RAKKUNN/DualClip?style=flat&label=" /> - 用于在两个独立剪贴板之间切换的双剪贴板管理工具。
