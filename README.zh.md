@@ -1689,6 +1689,7 @@
 - [Tempo (Crows-Storm)](https://github.com/Crows-Storm/Tempo) <img align="bottom" height="13" src="https://badgen.net/github/stars/Crows-Storm/Tempo?style=flat&label=" /> - 本地优先的专注计时器，附带看板与私密工作记录。
 - [Tymbloc](https://github.com/shahriarpshuvo/tymbloc) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahriarpshuvo/tymbloc?style=flat&label=" /> - 菜单栏时间块规划工具，提供看板、工作计时和 AI 助手，并内置 MCP 服务器，可与 Claude 等 AI 工具配合使用。
 - [Deadline](https://github.com/shahriarpshuvo/menu-bar-deadline) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahriarpshuvo/menu-bar-deadline?style=flat&label=" /> - 在菜单栏显示截止时间倒计时，越接近截止时间提醒越频繁，到时语音播报。
+- [Focus Trail for SkyDive](https://github.com/yozeg/skydive-focus-trail) <img align="bottom" height="13" src="https://badgen.net/github/stars/yozeg/skydive-focus-trail?style=flat&label=" /> - 在菜单栏面板中显示中断任务的下一步操作，支持一键继续任务。
 
 ## 阅读
 
