@@ -807,6 +807,7 @@
 - [latte](https://github.com/arinltte/latte) <img align="bottom" height="13" src="https://badgen.net/github/stars/arinltte/latte?style=flat&label=" /> - 基于 yt-dlp 的现代音视频下载。
 - [Macabolic](https://github.com/alinuxpengui/Macabolic) <img align="bottom" height="13" src="https://badgen.net/github/stars/alinuxpengui/Macabolic?style=flat&label=" /> - 基于 yt-dlp 的现代视频和音频下载器。
 - [MacYT](https://github.com/sameerbajaj/MacYT) <img align="bottom" height="13" src="https://badgen.net/github/stars/sameerbajaj/MacYT?style=flat&label=" /> - yt-dlp 的原生图形界面，粘贴 YouTube 链接、选择格式即可下载导出。
+- [MacTorrent](https://github.com/tiadiff/MacTorrent) <img align="bottom" height="13" src="https://badgen.net/github/stars/tiadiff/MacTorrent?style=flat&label=" /> - 基于 SwiftUI 的极简 BitTorrent 客户端，一个小窗口，后台使用 Transmission 引擎。
 - [MC Download Manager](https://github.com/mstcvk/mc-download-manager) <img align="bottom" height="13" src="https://badgen.net/github/stars/mstcvk/mc-download-manager?style=flat&label=" /> - 快速的开源 macOS 下载管理器，可接管浏览器下载、以多连接并行加速，并下载网页视频。
 - [Media Downloader](https://github.com/pixel-point/media-downloader) <img align="bottom" height="13" src="https://badgen.net/github/stars/pixel-point/media-downloader?style=flat&label=" /> - 基于 yt-dlp、支持数千网站的视频下载工具。
 - [MediaFetch](https://github.com/jyps1090013-stack/MediaFetch) <img align="bottom" height="13" src="https://badgen.net/github/stars/jyps1090013-stack/MediaFetch?style=flat&label=" /> - 原生 macOS 视频下载与媒体转换应用。
