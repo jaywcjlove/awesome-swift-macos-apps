@@ -1061,6 +1061,7 @@
 - [Himi Recorder](https://github.com/jrainlau/himi-recorder) <img align="bottom" height="13" src="https://badgen.net/github/stars/jrainlau/himi-recorder?style=flat&label=" /> - 支持区域框选与 MP4 导出的隐身录屏工具。
 - [Kyapchar](https://github.com/vishaltelangre/Kyapchar) <img align="bottom" height="13" src="https://badgen.net/github/stars/vishaltelangre/Kyapchar?style=flat&label=" /> - macOS 的简单屏幕和麦克风音频录制工具。
 - [Azayaka](https://github.com/Mnpn/Azayaka) <img align="bottom" height="13" src="https://badgen.net/github/stars/Mnpn/Azayaka?style=flat&label=" /> - 常驻菜单栏的屏幕与系统音频录制工具，可录制任意屏幕或应用及其播放的声音，不受当前输出设备与音量影响。
+- [LucidShot](https://github.com/congxiao9399/LucidShot) <img align="bottom" height="13" src="https://badgen.net/github/stars/congxiao9399/LucidShot?style=flat&label=" /> - 菜单栏截图与点击自动缩放录屏工具，支持本地敏感信息自动脱敏、美化加水印、悬浮贴图、离线 OCR 表格提取与 AI 识图。([Homepage](https://congxiao9399.github.io/LucidShot/))
 - [macosrec](https://github.com/xenodium/macosrec) <img align="bottom" height="13" src="https://badgen.net/github/stars/xenodium/macosrec?style=flat&label=" /> - 从命令行截图或录制 macOS 窗口的视频
 - [macshot](https://github.com/sw33tlie/macshot) <img align="bottom" height="13" src="https://badgen.net/github/stars/sw33tlie/macshot?style=flat&label=" /> - 集截图、录屏、标注、OCR 和滚动截图于一体的工具。
 - [modaShot](https://github.com/ModaInnovation/modashot) <img align="bottom" height="13" src="https://badgen.net/github/stars/ModaInnovation/modashot?style=flat&label=" /> - 可冻结屏幕的截图工具，支持滚动截图、标注、OCR 和 GIF／MP4 录屏。
