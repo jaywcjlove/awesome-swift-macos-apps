@@ -1514,6 +1514,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [IPTVMac](https://github.com/Goelir/IPTVMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/Goelir/IPTVMac?style=flat&label=" /> - Xtream Codes, M3U, altyazı, PiP, geriye dönük izleme (catch-up) ve indirme özelliklerine sahip Mac için yerel IPTV oynatıcısı.
 - [NullPlayer](https://github.com/ad-repo/nullplayer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ad-repo/nullplayer?style=flat&label=" /> - Başsız (headless) CLI, çoklu kaynak oynatma ve Sonos, Chromecast ile UPnP/DLNA cihazlarına yayın aktarma özellikli müzik çalar.
 - [Plug](https://github.com/wulkano/Plug) <img align="bottom" height="13" src="https://badgen.net/github/stars/wulkano/Plug?style=flat&label=" /> - Hype Machine'den müzik keşfedin ve dinleyin.
+- [Vidimus](https://github.com/geragarazagh/vidimus) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/vidimus?style=flat&label=" /> - Resmî olmayan YouTube istemcisi: yerel pencere ve sekmelerde abonelikler, oynatma listeleri, canlı yayınlar ve altyazılar.
 - [Yingxia](https://github.com/jo32/tvbox-silicon) <img align="bottom" height="13" src="https://badgen.net/github/stars/jo32/tvbox-silicon?style=flat&label=" /> - İsteğe bağlı içerik, kaynaklar arası arama ve kullanıcı tarafından sağlanan aboneliklerden canlı TV için yerel TVBox oynatıcısı.
 
 ## Podcast

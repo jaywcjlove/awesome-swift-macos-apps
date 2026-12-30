@@ -1585,6 +1585,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [IPTVMac](https://github.com/Goelir/IPTVMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/Goelir/IPTVMac?style=flat&label=" /> - Native IPTV player for Mac with Xtream Codes, M3U, subtitles, PiP, catch-up, and downloads.
 - [NullPlayer](https://github.com/ad-repo/nullplayer) <img align="bottom" height="13" src="https://badgen.net/github/stars/ad-repo/nullplayer?style=flat&label=" /> - Music player with a headless CLI, multi-source playback, and casting to Sonos, Chromecast, and UPnP/DLNA.
 - [Plug](https://github.com/wulkano/Plug) <img align="bottom" height="13" src="https://badgen.net/github/stars/wulkano/Plug?style=flat&label=" /> - Discover and listen to music from Hype Machine.
+- [Vidimus](https://github.com/geragarazagh/vidimus) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/vidimus?style=flat&label=" /> - Unofficial YouTube client: subscriptions, playlists, streams and subtitles in native windows and tabs.
 - [Yingxia](https://github.com/jo32/tvbox-silicon) <img align="bottom" height="13" src="https://badgen.net/github/stars/jo32/tvbox-silicon?style=flat&label=" /> - Native TVBox player for on-demand content, cross-source search, and live TV from user-provided subscriptions.
 
 ## Podcast
