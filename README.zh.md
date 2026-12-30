@@ -453,6 +453,7 @@
 - [Relaycat](https://github.com/krutikJain/relaycat) <img align="bottom" height="13" src="https://badgen.net/github/stars/krutikJain/relaycat?style=flat&label=" /> - 菜单栏应用，可运行多个 Claude 桌面账号，一键切换并带上聊天记录，同时显示每个账号的会话和每周用量限制。
 - [Ironsmith](https://github.com/Jeidoban/Ironsmith) <img align="bottom" height="13" src="https://badgen.net/github/stars/Jeidoban/Ironsmith?style=flat&label=" /> - 靠 AI 描述需求就能一键生成 SwiftUI 原生小应用。
 - [JustSessions](https://github.com/yangzichao/JustSessions) <img align="bottom" height="13" src="https://badgen.net/github/stars/yangzichao/JustSessions?style=flat&label=" /> - 用于查找、阅读和恢复 Claude Code、Codex 等编程代理会话的原生工作台，保留原有命令行界面。
+- [Kanban Code](https://github.com/langwatch/kanban-code) <img align="bottom" height="13" src="https://badgen.net/github/stars/langwatch/kanban-code?style=flat&label=" /> - 用于并行运行多个 Claude Code 会话的看板，每张卡片关联对应的 Git worktree、终端和拉取请求。
 - [kevMac](https://github.com/arinltte/kevMac) <img align="bottom" height="13" src="https://badgen.net/github/stars/arinltte/kevMac?style=flat&label=" /> - 粘贴文档、以简单表单提问，即可获得带动态概率条的校准答案，全部本地运行。
 - [KeyType](https://github.com/johnbean393/KeyType) <img align="bottom" height="13" src="https://badgen.net/github/stars/johnbean393/KeyType?style=flat&label=" /> - 开源的本地 LLM Tab 自动补全工具，在任意聚焦输入框中提供幽灵文本式行内建议。
 - [Shortcast](https://github.com/mutonby/shortcast) <img align="bottom" height="13" src="https://badgen.net/github/stars/mutonby/shortcast?style=flat&label=" /> - 将长视频自动发现高光、剪辑、加字幕、重构画幅并排程发布为 TikTok、Instagram Reels 和 YouTube Shorts 的短视频。
