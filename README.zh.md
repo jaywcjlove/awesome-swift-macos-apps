@@ -587,6 +587,7 @@
 - [QuotaBar](https://github.com/RoketrP/QuotaBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/RoketrP/QuotaBar?style=flat&label=" /> - 菜单栏 Codex 用量监控工具，每 60 秒自动刷新剩余额度、5 小时与周限制及重置时间，永久免费无广告。
 - [QuotaBar](https://github.com/gentpan/QuotaBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/gentpan/QuotaBar?style=flat&label=" /> - 在菜单栏、刘海、屏幕边缘或桌面显示 23 家 AI 编码服务的配额用量、重置时间与花费估算，全程本地计算。
 - [QuotaView](https://github.com/Duoasa/QuotaView) <img align="bottom" height="13" src="https://badgen.net/github/stars/Duoasa/QuotaView?style=flat&label=" /> - 灵动岛与悬浮胶囊形态的本地 AI 编程工具监控应用，覆盖 Claude Code、Codex、Antigravity、Gemini CLI 等 17 个主流工具，提供实时额度环、刘海内一键审批、53x7 Token 热力图与桌面小组件。
+- [QuotaWake](https://github.com/jeongjin0/quotawake) <img align="bottom" height="13" src="https://badgen.net/github/stars/jeongjin0/quotawake?style=flat&label=" /> - 可选菜单栏应用，配合本地命令行工具在用量窗口重置时为 Claude Code 和 Codex 会话做好准备（开发者预览版）。
 - [Refill](https://github.com/StepanBlaha/Refill) <img align="bottom" height="13" src="https://badgen.net/github/stars/StepanBlaha/Refill?style=flat&label=" /> - 菜单栏 AI 订阅额度监控工具，在额度重置时及时提醒。
 - [Runout Bar](https://github.com/RobinVivant/runout-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/RobinVivant/runout-bar?style=flat&label=" /> - 在菜单栏监控 Claude 和 Codex 的额度、使用速度及剩余时间。
 - [Tally](https://github.com/jettoai/tally) <img align="bottom" height="13" src="https://badgen.net/github/stars/jettoai/tally?style=flat&label=" /> - 菜单栏 AI 订阅总览，带智能启动器将每次会话路由至剩余额度最多的账户。
