@@ -1025,6 +1025,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 
 - [Annotator](https://github.com/dorlugasigal/annotator) <img align="bottom" height="13" src="https://badgen.net/github/stars/dorlugasigal/annotator?style=flat&label=" /> - On-screen annotation app for demos, reviews, and lessons, with editable marks.
 - [CropBatch](https://github.com/Xpycode/CropBatch) <img align="bottom" height="13" src="https://badgen.net/github/stars/Xpycode/CropBatch?style=flat&label=" /> - A macOS application to crop images in batch.
+- [Designer](https://github.com/fayazara/Designer) <img align="bottom" height="13" src="https://badgen.net/github/stars/fayazara/Designer?style=flat&label=" /> - Figma-like UI design tool with a canvas that AI coding agents can edit collaboratively.
 - [ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) <img align="bottom" height="13" src="https://badgen.net/github/stars/chocoford/ExcalidrawZ?style=flat&label=" /> - A virtual whiteboard for sketching hand-drawn-like diagrams with native file management and iCloud sync.
 - [FlowPeek](https://github.com/FlowPeek/flowpeek) <img align="bottom" height="13" src="https://badgen.net/github/stars/FlowPeek/flowpeek?style=flat&label=" /> - Point at Mermaid source text anywhere and see the diagram rendered in place.
 - [ClipZilla](https://github.com/happyjake/ClipZilla) <img align="bottom" height="13" src="https://badgen.net/github/stars/happyjake/ClipZilla?style=flat&label=" /> - Quick screenshot annotation tool for macOS.
