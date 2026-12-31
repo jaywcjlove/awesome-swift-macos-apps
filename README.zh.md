@@ -973,6 +973,7 @@
 - [GameCase](https://github.com/Tiaoge-tou/GameCase) <img align="bottom" height="13" src="https://badgen.net/github/stars/Tiaoge-tou/GameCase?style=flat&label=" /> - 用于侧载、管理和启动 iOS 移植游戏的游戏库容器。
 - [Highball](https://github.com/gauthierpiarrette/highball) <img align="bottom" height="13" src="https://badgen.net/github/stars/gauthierpiarrette/highball?style=flat&label=" /> - 用于配置 Wine、DXMT、D3DMetal 和 DXVK 以运行 Windows 游戏的启动器与兼容性管理工具。
 - [LumaDock](https://github.com/Xc1Ym/LumaDock) <img align="bottom" height="13" src="https://badgen.net/github/stars/Xc1Ym/LumaDock?style=flat&label=" /> - 适用于 Apple Silicon Mac 的 Switch 游戏启动器，可导入自备游戏文件。
+- [Native Tactics](https://github.com/nativetactics/native-tactics) <img align="bottom" height="13" src="https://badgen.net/github/stars/nativetactics/native-tactics?style=flat&label=" /> - 使用 nxnative 将自备的 Switch 1 和 Switch 2 游戏文件构建为独立应用的启动器。
 - [NX2Apple](https://github.com/LNPANDY/NX2Apple) <img align="bottom" height="13" src="https://badgen.net/github/stars/LNPANDY/NX2Apple?style=flat&label=" /> - 将自备的 Switch 游戏文件转换为 Apple 芯片设备上的原生应用并启动。
 - [OpenEmu](https://github.com/OpenEmu/OpenEmu) <img align="bottom" height="13" src="https://badgen.net/github/stars/OpenEmu/OpenEmu?style=flat&label=" /> - 适用于 macOS 的复古视频游戏模拟器
 - [Pause Anything](https://github.com/hollowbit-dev/pause-anything) <img align="bottom" height="13" src="https://badgen.net/github/stars/hollowbit-dev/pause-anything?style=flat&label=" /> - 菜单栏应用，一键暂停任何离线 Mac 或 Wine 游戏，包括过场动画和没有暂停按钮的游戏。
