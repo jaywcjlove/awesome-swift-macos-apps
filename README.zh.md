@@ -1149,6 +1149,7 @@
 - [AquaType](https://github.com/dio7153/AquaType) <img align="bottom" height="13" src="https://badgen.net/github/stars/dio7153/AquaType?style=flat&label=" /> - 可离线使用的注音输入法，能容错纠正按键并推荐正确词语。
 - [CapsNow](https://github.com/fratayaydn/capsnow) <img align="bottom" height="13" src="https://badgen.net/github/stars/fratayaydn/capsnow?style=flat&label=" /> - 移除 Caps Lock 延迟，让快速轻按生效；登录时应用设置后即退出。
 - [ControllerKeys](https://github.com/NSEvent/xbox-controller-mapper) <img align="bottom" height="13" src="https://badgen.net/github/stars/NSEvent/xbox-controller-mapper?style=flat&label=" /> - 全局手柄映射工具，可将手柄输入转换为键盘快捷键、鼠标操作、宏、脚本和系统命令。
+- [DS Control](https://github.com/Lunar13737/ds-control) <img align="bottom" height="13" src="https://badgen.net/github/stars/Lunar13737/ds-control?style=flat&label=" /> - 用 PS5 DualSense 手柄移动鼠标、触发语音输入，并确认 Claude Code、Codex 等代理在电脑上的操作。
 - [FlicKey](https://github.com/alfital2/FlicKey) <img align="bottom" height="13" src="https://badgen.net/github/stars/alfital2/FlicKey?style=flat&label=" /> - 捕捉用错键盘布局输入的内容，自动将其转回正确文本并切换输入源。
 - [Fluor](https://github.com/Pyroh/Fluor) <img align="bottom" height="13" src="https://badgen.net/github/stars/Pyroh/Fluor?style=flat&label=" /> - macOS 方便的工具，根据活动应用程序切换 Fn 键模式。
 - [FnKeyboard](https://github.com/kotique123/FnKeyboard) <img align="bottom" height="13" src="https://badgen.net/github/stars/kotique123/FnKeyboard?style=flat&label=" /> - Mac 功能键（F1–F12）菜单栏快捷工具。
