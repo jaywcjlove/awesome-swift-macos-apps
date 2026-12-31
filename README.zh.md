@@ -1403,6 +1403,7 @@
 - [TuckBar](https://github.com/lelanddutcher/TuckBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/lelanddutcher/TuckBar?style=flat&label=" /> - 在所选显示器上自动隐藏菜单栏，鼠标靠近时立即显示。
 - [Unblock Eject](https://github.com/stanczykwyatt/unblock-eject) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/unblock-eject?style=flat&label=" /> - 显示哪些应用在无法推出的磁盘上打开了文件，正常退出它们后推出磁盘。
 - [VaultBar](https://github.com/roypadina/VaultBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/roypadina/VaultBar?style=flat&label=" /> - 菜单栏加密卷管理工具，可锁定和解锁 AES-256 加密的 APFS 卷，并在睡眠或闲置时自动锁定。
+- [Veil (Menu Bar)](https://github.com/ashenray/Veil) <img align="bottom" height="13" src="https://badgen.net/github/stars/ashenray/Veil?style=flat&label=" /> - 零敏感权限的菜单栏管理工具，可常驻常用图标、切回应用自动收起杂项，并提供演示净屏模式。
 - [WandelBar](https://github.com/alexiosus/WandelBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/alexiosus/WandelBar?style=flat&label=" /> - 菜单栏背景定制工具，可恢复对比度、柔化繁杂的壁纸，或让菜单栏呈现出完全不同的风格。
 - [WeekNumber](https://github.com/BaldrianSector/week-number) <img align="bottom" height="13" src="https://badgen.net/github/stars/BaldrianSector/week-number?style=flat&label=" /> - 简约 macOS 应用，在菜单栏显示当前周数。
 - [Who Stole My Focus](https://github.com/stanczykwyatt/who-stole-my-focus) <img align="bottom" height="13" src="https://badgen.net/github/stars/stanczykwyatt/who-stole-my-focus?style=flat&label=" /> - 菜单栏应用，找出每个抢走焦点的应用（包括打字时突然弹出的），并显示它从哪个应用、在什么时候抢走了焦点。
