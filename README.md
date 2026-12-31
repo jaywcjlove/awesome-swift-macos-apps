@@ -1731,6 +1731,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Tymbloc](https://github.com/shahriarpshuvo/tymbloc) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahriarpshuvo/tymbloc?style=flat&label=" /> - Time block planner in the menu bar with a Kanban board, a work timer, an AI assistant, and an MCP server for Claude and other AI tools.
 - [Deadline](https://github.com/shahriarpshuvo/menu-bar-deadline) <img align="bottom" height="13" src="https://badgen.net/github/stars/shahriarpshuvo/menu-bar-deadline?style=flat&label=" /> - Countdown to your deadlines in the menu bar, with reminders that come closer together near the end and a spoken alert.
 - [Focus Trail for SkyDive](https://github.com/yozeg/skydive-focus-trail) <img align="bottom" height="13" src="https://badgen.net/github/stars/yozeg/skydive-focus-trail?style=flat&label=" /> - Menu bar app that keeps the next step of an interrupted task visible and lets you resume it with one click.
+- [modaTodo](https://github.com/ModaInnovation/modatodo) <img align="bottom" height="13" src="https://badgen.net/github/stars/ModaInnovation/modatodo?style=flat&label=" /> - Captures tasks from the menu bar, plans the day, and keeps one task in view on a floating strip.
 
 ## Reading
 
