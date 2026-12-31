@@ -189,6 +189,7 @@
 - [AUHost](https://github.com/vgorloff/AUHost) <img align="bottom" height="13" src="https://badgen.net/github/stars/vgorloff/AUHost?style=flat&label=" /> - AudioUnits v3 插件托管工具。
 - [AudioAnchor](https://github.com/wata/AudioAnchor) <img align="bottom" height="13" src="https://badgen.net/github/stars/wata/AudioAnchor?style=flat&label=" /> - 将声音输出固定在你选择的设备（如 AirPods）上，被系统切换后自动切回。
 - [AudioMator](https://github.com/ChrisLloydME/AudioMator) <img align="bottom" height="13" src="https://badgen.net/github/stars/ChrisLloydME/AudioMator?style=flat&label=" /> - 音频元数据编辑器，支持标签查阅、批量编辑、封面管理及通过 MusicBrainz 标记发行版。
+- [AudioSmith](https://github.com/hehehai/AudioSmith) <img align="bottom" height="13" src="https://badgen.net/github/stars/hehehai/AudioSmith?style=flat&label=" /> - 语音工作室，支持文字转语音、音色克隆、视频配音、有声书和转写，模型在本机运行。
 - [Audio Priority Bar](https://github.com/camguillory/Audio-Priority-Bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/camguillory/Audio-Priority-Bar?style=flat&label=" /> - 菜单栏应用，自动切换到优先级最高的已连接耳机、扬声器和麦克风。
 - [Audiout](https://github.com/aa-hh/Audiout) <img align="bottom" height="13" src="https://badgen.net/github/stars/aa-hh/Audiout?style=flat&label=" /> - 将 Mac 音频同步到多个 AirPlay 音箱，支持分区音量和保存音箱组。
 - [Aural Player](https://github.com/kartik-venugopal/aural-player) <img align="bottom" height="13" src="https://badgen.net/github/stars/kartik-venugopal/aural-player?style=flat&label=" /> - 类 Winamp 风格音乐播放器。
