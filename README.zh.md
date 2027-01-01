@@ -878,6 +878,7 @@
 - [Save as Markdown](https://github.com/geragarazagh/save-as-markdown) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/save-as-markdown?style=flat&label=" /> - Markdown 剪藏工具：右键即可将 Safari 网页、YouTube 视频及其字幕文本，或任意应用中选中的文本保存为 .md 文件。
 - [SSMV](https://github.com/raeseoklee/ssmv) <img align="bottom" height="13" src="https://badgen.net/github/stars/raeseoklee/ssmv?style=flat&label=" /> - 轻量级 Markdown 阅读器，支持通过大纲跳转章节，并可一键导出 PDF。
 - [Typeset.md](https://github.com/deeflect/typeset) <img align="bottom" height="13" src="https://badgen.net/github/stars/deeflect/typeset?style=flat&label=" /> - 专为阅读 AI 编程助手和 GitHub 仓库生成文档打造的原生 Markdown 阅读器。
+- [Markdown Editor](https://github.com/Chr15t1an/markdown-editor) <img align="bottom" height="13" src="https://badgen.net/github/stars/Chr15t1an/markdown-editor?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Chr15t1an/markdown-editor?style=flat&label=" /> - 原生 Markdown 编辑器，输入时即时渲染格式，并可将任意文件夹作为侧边栏文件树打开。
 
 ### 文本
 

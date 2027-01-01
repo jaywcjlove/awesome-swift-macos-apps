@@ -882,6 +882,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [Save as Markdown](https://github.com/geragarazagh/save-as-markdown) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/save-as-markdown?style=flat&label=" /> - Markdown clipper: a right-click saves a Safari page, a YouTube video with its transcript, or text selected in any app as a .md file.
 - [SSMV](https://github.com/raeseoklee/ssmv) <img align="bottom" height="13" src="https://badgen.net/github/stars/raeseoklee/ssmv?style=flat&label=" /> - Lightweight Markdown viewer with an outline for jumping between sections and one-click PDF export.
 - [Typeset.md](https://github.com/deeflect/typeset) <img align="bottom" height="13" src="https://badgen.net/github/stars/deeflect/typeset?style=flat&label=" /> - Native Markdown reader optimized for AI coding assistant and GitHub docs.
+- [Markdown Editor](https://github.com/Chr15t1an/markdown-editor) <img align="bottom" height="13" src="https://badgen.net/github/stars/Chr15t1an/markdown-editor?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Chr15t1an/markdown-editor?style=flat&label=" /> - Native Markdown editor that renders formatting inline as you type and opens any folder as a sidebar file tree.
 
 ### Text
 
