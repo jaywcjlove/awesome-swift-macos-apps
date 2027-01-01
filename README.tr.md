@@ -391,6 +391,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 ## Yerel LLM
 
 - [apfel](https://github.com/Arthur-Ficial/apfel) <img align="bottom" height="13" src="https://badgen.net/github/stars/Arthur-Ficial/apfel?style=flat&label=" /> - Apple'ın cihaz içi temel modeli için CLI ve OpenAI uyumlu yerel sunucu.
+- [dory2-metal](https://github.com/maralski/dory2-metal) <img align="bottom" height="13" src="https://badgen.net/github/stars/maralski/dory2-metal?style=flat&label=" /> - NVIDIA Dory2.0-4B modelini komut satırında yerel olarak çalıştırın veya DoryKit ile bir Swift uygulamasına entegre edin.
 - [OpenMac](https://github.com/echosoar/openmac) <img align="bottom" height="13" src="https://badgen.net/github/stars/echosoar/openmac?style=flat&label=" /> - Ücretsiz sistem API'leri aracılığıyla yerel OCR, çeviri, TTS ve daha fazlasını sunan yerel HTTP sunucusu.
 - [LlamaBarn](https://github.com/ggml-org/LlamaBarn) <img align="bottom" height="13" src="https://badgen.net/github/stars/ggml-org/LlamaBarn?style=flat&label=" /> - Mac'inizde yerel LLM'leri kolayca kurmak, çalıştırmak ve bunlara erişmek için bir menü çubuğu uygulaması.
 - [LokalBot](https://github.com/stevyhacker/lokalbot) <img align="bottom" height="13" src="https://badgen.net/github/stars/stevyhacker/lokalbot?style=flat&label=" /> - Toplantıları kaydeden, konuşmaları aranabilir belleğe dönüştüren ve hatırlamaya, dikte etmeye, yazmaya ve otomatikleştirmeye yardımcı olan yerel LLM çalışma aracı.

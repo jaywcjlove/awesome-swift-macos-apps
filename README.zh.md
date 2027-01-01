@@ -397,6 +397,7 @@
 ## 本地 LLM
 
 - [apfel](https://github.com/Arthur-Ficial/apfel) <img align="bottom" height="13" src="https://badgen.net/github/stars/Arthur-Ficial/apfel?style=flat&label=" /> - 基于 Apple 设备端基础模型的 CLI 和 OpenAI 兼容本地服务。
+- [dory2-metal](https://github.com/maralski/dory2-metal) <img align="bottom" height="13" src="https://badgen.net/github/stars/maralski/dory2-metal?style=flat&label=" /> - 在命令行中本地运行 NVIDIA Dory2.0-4B，也可通过 DoryKit 将模型集成到 Swift 应用中。
 - [OpenMac](https://github.com/echosoar/openmac) <img align="bottom" height="13" src="https://badgen.net/github/stars/echosoar/openmac?style=flat&label=" /> - 本地 HTTP 服务，通过免费原生系统接口提供 OCR、翻译、TTS 等能力。
 - [LlamaBarn](https://github.com/ggml-org/LlamaBarn) <img align="bottom" height="13" src="https://badgen.net/github/stars/ggml-org/LlamaBarn?style=flat&label=" /> - 菜单栏应用，轻松在 Mac 上安装、运行并访问本地 LLM。
 - [LokalBot](https://github.com/stevyhacker/lokalbot) <img align="bottom" height="13" src="https://badgen.net/github/stars/stevyhacker/lokalbot?style=flat&label=" /> - 本地 LLM 工作引擎，录制会议、将对话转为可搜索记忆，并辅助回忆、口述、写作和自动化。

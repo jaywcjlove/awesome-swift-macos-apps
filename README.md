@@ -400,6 +400,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 ## Local LLM
 
 - [apfel](https://github.com/Arthur-Ficial/apfel) <img align="bottom" height="13" src="https://badgen.net/github/stars/Arthur-Ficial/apfel?style=flat&label=" /> - CLI and OpenAI-compatible local server for Apple's on-device foundation model.
+- [dory2-metal](https://github.com/maralski/dory2-metal) <img align="bottom" height="13" src="https://badgen.net/github/stars/maralski/dory2-metal?style=flat&label=" /> - Run NVIDIA’s Dory2.0-4B locally from the command line or embed it in a Swift app with DoryKit.
 - [OpenMac](https://github.com/echosoar/openmac) <img align="bottom" height="13" src="https://badgen.net/github/stars/echosoar/openmac?style=flat&label=" /> - Local HTTP server exposing native OCR, translation, TTS, and more via free system APIs.
 - [LlamaBarn](https://github.com/ggml-org/LlamaBarn) <img align="bottom" height="13" src="https://badgen.net/github/stars/ggml-org/LlamaBarn?style=flat&label=" /> - A menu bar app to easily install, run, and access local LLMs on your Mac.
 - [LokalBot](https://github.com/stevyhacker/lokalbot) <img align="bottom" height="13" src="https://badgen.net/github/stars/stevyhacker/lokalbot?style=flat&label=" /> - Local LLM workhorse that records meetings, turns conversations into searchable memory, and helps recall, dictate, write, and automate.
