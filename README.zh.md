@@ -1658,6 +1658,7 @@
 - [Pacer](https://github.com/HMDRAMS-DEV/pacer) <img align="bottom" height="13" src="https://badgen.net/github/stars/HMDRAMS-DEV/pacer?style=flat&label=" /> - 每周用量追踪工具，可按目标节奏监控限额进度。
 - [PDF Archiver](https://github.com/PDF-Archiver/PDF-Archiver) <img align="bottom" height="13" src="https://badgen.net/github/stars/PDF-Archiver/PDF-Archiver?style=flat&label=" /> - 用于标记和归档任务的好工具。
 - [ZapPDF](https://github.com/Brkgng/ZapPDF) <img align="bottom" height="13" src="https://badgen.net/github/stars/Brkgng/ZapPDF?style=flat&label=" /> - 本地优先的 PDF 工具箱，支持查看、编辑和转换 PDF。
+- [EasySeal](https://github.com/youyinian288/EasySeal-ios-opensource) <img align="bottom" height="13" src="https://badgen.net/github/stars/youyinian288/EasySeal-ios-opensource?style=flat&label=" /> - 100% 离线运行的开源电子印章制作、实体印章抠图与 PDF 盖章/骑缝章及手写签名应用（支持 Mac Catalyst / iOS）。
 - [Pulse](https://github.com/kean/Pulse) <img align="bottom" height="13" src="https://badgen.net/github/stars/kean/Pulse?style=flat&label=" /> - 用于 Apple 平台的网络日志记录器
 - [Pulse（服务监控）](https://github.com/jsattler/Pulse) <img align="bottom" height="13" src="https://badgen.net/github/stars/jsattler/Pulse?style=flat&label=" /> - 通过刘海区高亮与健康检查监控服务状态的工具。
 - [Repose](https://github.com/fikrikarim/repose) <img align="bottom" height="13" src="https://badgen.net/github/stars/fikrikarim/repose?style=flat&label=" /> - 会在休息时间调暗屏幕并在通话时自动暂停的菜单栏护眼提醒工具。
