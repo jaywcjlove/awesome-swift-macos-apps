@@ -847,6 +847,7 @@ PR aracılığıyla katkılarınızı bekliyorum; uygulamanızı sosyal medya he
 - [Save as Markdown](https://github.com/geragarazagh/save-as-markdown) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/save-as-markdown?style=flat&label=" /> - Markdown kırpıcı: sağ tıklama bir Safari sayfasını, transkriptiyle bir YouTube videosunu veya herhangi bir uygulamada seçilen metni .md dosyası olarak kaydeder.
 - [SSMV](https://github.com/raeseoklee/ssmv) <img align="bottom" height="13" src="https://badgen.net/github/stars/raeseoklee/ssmv?style=flat&label=" /> - Bölümler arasında atlamak için anahat ve tek tıkla PDF dışa aktarma sunan hafif Markdown görüntüleyici.
 - [Typeset.md](https://github.com/deeflect/typeset) <img align="bottom" height="13" src="https://badgen.net/github/stars/deeflect/typeset?style=flat&label=" /> - Yapay zeka kodlama asistanı ve GitHub belgeleri için optimize edilmiş yerel Markdown okuyucu.
+- [Markdown Editor](https://github.com/Chr15t1an/markdown-editor) <img align="bottom" height="13" src="https://badgen.net/github/stars/Chr15t1an/markdown-editor?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/Chr15t1an/markdown-editor?style=flat&label=" /> - Yazarken biçimlendirmeyi satır içinde gösteren ve herhangi bir klasörü kenar çubuğunda dosya ağacı olarak açan yerel Markdown düzenleyici.
 
 ### Metin
 
