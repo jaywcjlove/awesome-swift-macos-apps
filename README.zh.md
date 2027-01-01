@@ -920,6 +920,7 @@
 - [Bamboo Files](https://github.com/TursiThePanda/bamboo-files) <img align="bottom" height="13" src="https://badgen.net/github/stars/TursiThePanda/bamboo-files?style=flat&label=" /> - 双栏文件管理器，支持本地文件及 SFTP、S3 等远程服务。
 - [Circularity](https://github.com/kunal12krishna/Circularity) <img align="bottom" height="13" src="https://badgen.net/github/stars/kunal12krishna/Circularity?style=flat&label=" /> - 拖动文件时在指针周围打开转盘，可转换格式、压缩到指定大小以内或复制其中的文字。
 - [cmdX](https://github.com/YONN2222/cmdX) <img align="bottom" height="13" src="https://badgen.net/github/stars/YONN2222/cmdX?style=flat&label=" /> - 为 Finder 添加 ⌘X 剪切与 ⌘V 移动文件快捷键。
+- [Detours File Manager](https://github.com/detours-app/detours) <img align="bottom" height="13" src="https://badgen.net/github/stars/detours-app/detours?style=flat&label=" /> - 以键盘操作为主的文件管理器，支持双窗格、标签页、文件预览和 SSH 服务器连接。
 - [Drop2Read](https://github.com/escapism-commits/Drop2Read) <img align="bottom" height="13" src="https://badgen.net/github/stars/escapism-commits/Drop2Read?style=flat&label=" /> - 只需点击两次即可通过 Gmail API 或 Apple 邮件将电子书发送到 Kindle 的访达扩展。
 - [Finder Grouping Assistant](https://github.com/myyccccc/Finder-Grouping-Assistant) <img align="bottom" height="13" src="https://badgen.net/github/stars/myyccccc/Finder-Grouping-Assistant?style=flat&label=" /> - 菜单栏小工具，自动为每个 Finder 窗口应用你选的分组和排序。
 - [Gocci](https://github.com/piro0919/gocci) <img align="bottom" height="13" src="https://badgen.net/github/stars/piro0919/gocci?style=flat&label=" /> - 从菜单栏把 Google 云端硬盘挂载到 Finder 的任意位置。
