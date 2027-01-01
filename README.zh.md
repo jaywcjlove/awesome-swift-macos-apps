@@ -2351,7 +2351,7 @@
 - [Vid Quiz Creator](https://github.com/sahil-a/vidquizcreator) <img align="bottom" height="13" src="https://badgen.net/github/stars/sahil-a/vidquizcreator?style=flat&label=" /> - 用于将测验嵌入视频的工具。
 - [MarkerData](https://github.com/TheAcharya/MarkerData) <img align="bottom" height="13" src="https://badgen.net/github/stars/TheAcharya/MarkerData?style=flat&label=" /> - 为 Final Cut Pro 精心打造的先锋 Marker 提取应用。
 - [Tempo](https://github.com/samirpatil2000/Tempo) <img align="bottom" height="13" src="https://badgen.net/github/stars/samirpatil2000/Tempo?style=flat&label=" /> - 视频变速与导出工具，支持多种质量选项。
-- [ShotMap](https://github.com/ixiehao/ShotMap) <img align="bottom" height="13" src="https://badgen.net/github/stars/ixiehao/ShotMap?style=flat&label=" /> - 将视频拼成分镜图，支持智能选帧、手动微调和本地 PNG/JPG 导出。
+- [ClipArray](https://github.com/ixiehao/ClipArray) <img align="bottom" height="13" src="https://badgen.net/github/stars/ixiehao/ClipArray?style=flat&label=" /> - 将视频拼成分镜图，支持智能选帧、手动微调和本地 PNG/JPG 导出。
 - [Swapjutsu](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) <img align="bottom" height="13" src="https://badgen.net/github/stars/jutsuhq/swapjutsu-seedance-character-swap?style=flat&label=" /> - 在视频中替换人物，同时保留原有镜头、动作和时序。
 - [Maya](https://github.com/ronaldo-avalos/Maya) <img align="bottom" height="13" src="https://badgen.net/github/stars/ronaldo-avalos/Maya?style=flat&label=" /> - 将 iPhone 屏幕录制转换为精美视频，支持设备框架与电影级缩放效果。
 - [Mimi](https://github.com/yuxino/mimi) <img align="bottom" height="13" src="https://badgen.net/github/stars/yuxino/mimi?style=flat&label=" /> - 为 Mac 上正在播放的视频实时添加翻译字幕。
