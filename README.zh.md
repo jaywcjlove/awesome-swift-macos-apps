@@ -4,6 +4,15 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/zh?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/zh.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac"><b>Metrix.Bar</b> — 对 Codex 或 Claude Code 说「在菜单栏显示我仓库的 Star 数」。</a ><br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac">免费版可同时启用 3 款工具。结账时输入</a > <code>AWESOME-MAC</code> 享 <b>8 折</b>。
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac" target="_blank" title="Amical - 语音输入，让文字自然呈现。">
     <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>

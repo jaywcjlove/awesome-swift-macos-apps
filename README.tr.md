@@ -4,6 +4,15 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/zh?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/zh.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac"><b>Metrix.Bar</b> — Codex veya Claude Code'a "Depomun yıldız sayısını menü çubuğunda göster." deyin.</a ><br/>
+  <a href="https://metrix.bar/zh?ref=awesome-mac">Ücretsiz sürümde aynı anda 3 araç kullanın. Ödeme sırasında</a > <code>AWESOME-MAC</code> koduyla <b>%20 indirim</b> kazanın.
+  <br/><br/>
+
+
   <a href="https://amical.ai/?utm_source=awesome-mac" target="_blank">
     <img alt="Amical" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
   </a>
