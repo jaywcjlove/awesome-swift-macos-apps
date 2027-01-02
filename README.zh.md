@@ -2386,6 +2386,7 @@
 - [Dayshade](https://github.com/CoachSteff/dayshade) <img align="bottom" height="13" src="https://badgen.net/github/stars/CoachSteff/dayshade?style=flat&label=" /> - 菜单栏应用，绘制随太阳变化的壁纸，显示你自己的徽标，并可隐藏桌面图标。
 - [DeskWeb](https://github.com/FernandoWahl/deskweb) <img align="bottom" height="13" src="https://badgen.net/github/stars/FernandoWahl/deskweb?style=flat&label=" /> - 将网页设为支持小组件的 macOS 动态壁纸。
 - [Haze](https://github.com/adrbn/haze) <img align="bottom" height="13" src="https://badgen.net/github/stars/adrbn/haze?style=flat&label=" /> - 动态壁纸与匹配屏保应用，提供 Metal 动态渐变效果。
+- [Kudzu](https://github.com/G-Lifshitz/kudzu) <img align="bottom" height="13" src="https://badgen.net/github/stars/G-Lifshitz/kudzu?style=flat&label=" /> - 让植物慢慢长满你久未打开的桌面文件，打开文件时便会开花。
 - [Laylakqor](https://github.com/Abbos29/laylakqor) <img align="bottom" height="13" src="https://badgen.net/github/stars/Abbos29/laylakqor?style=flat&label=" /> - 桌面飘雪装饰工具，支持天气联动、雪人互动和专注计时。
 - [Lucid](https://github.com/jedbrnth-eng/lucid-live-wallpaper) <img align="bottom" height="13" src="https://badgen.net/github/stars/jedbrnth-eng/lucid-live-wallpaper?style=flat&label=" /> - 在每个显示器上播放太空、自然与海洋 4K 动态壁纸循环，并支持 Apple Aerials 航拍壁纸。
 - [MagicWall](https://github.com/davidullo/magicwall) <img align="bottom" height="13" src="https://badgen.net/github/stars/davidullo/magicwall?style=flat&label=" /> - 原生 macOS 应用，可将本地视频设为轻量级动态壁纸。
