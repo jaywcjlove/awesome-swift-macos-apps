@@ -1393,6 +1393,7 @@
 - [mysa](https://github.com/alishansnsn/mysa) <img align="bottom" height="13" src="https://badgen.net/github/stars/alishansnsn/mysa?style=flat&label=" /> - 按下快捷键让屏幕雾化变暗，跟随呼吸球稍作休息。
 - [Nightwatch](https://github.com/rsutcliffe/nightwatch) <img align="bottom" height="13" src="https://badgen.net/github/stars/rsutcliffe/nightwatch?style=flat&label=" /> - 天文拍摄菜单栏助手：告诉你今夜是否晴朗、适合长曝光，以及该对准哪些目标。
 - [SaneBar](https://github.com/sane-apps/SaneBar) <img align="bottom" height="13" src="https://badgen.net/github/stars/sane-apps/SaneBar?style=flat&label=" /> - 菜单栏管理工具 — 隐藏与整理图标。
+- [Scout Jobs](https://github.com/Joeal64/scout) <img align="bottom" height="13" src="https://badgen.net/github/stars/Joeal64/scout?style=flat&label=" /> - 在菜单栏中每天检查一次招聘网站，只列出符合你求职条件的新职位。
 - [SoundMax](https://github.com/snap-sites/SoundMax) <img align="bottom" height="13" src="https://badgen.net/github/stars/snap-sites/SoundMax?style=flat&label=" /> - 免费的开源 10 带系统均衡器 (EQ)。
 - [SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) <img align="bottom" height="13" src="https://badgen.net/github/stars/DenisVisualStudio/SpaceGlance?style=flat&label=" /> <img align="bottom" height="13" src="https://img.shields.io/github/last-commit/DenisVisualStudio/SpaceGlance?style=flat&label=" /> - 在菜单栏（圆环、条形或数字）和桌面小组件里显示每块磁盘的已用和剩余空间。
 - [Stargazer Bar](https://github.com/jazzyalex/stargazer-bar) <img align="bottom" height="13" src="https://badgen.net/github/stars/jazzyalex/stargazer-bar?style=flat&label=" /> - 菜单栏小工具，可同时监控多个公开 GitHub 仓库的 Star 和 Release 下载量。
