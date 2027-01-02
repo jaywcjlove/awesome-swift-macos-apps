@@ -335,6 +335,7 @@ Contributions are welcome via PR, and I will feature your app on my social media
 - [STT](https://github.com/geragarazagh/stt) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/stt?style=flat&label=" /> - Dictation app: speech is recognized on the Mac by a local model, and the text appears where the cursor is.
 - [TTS](https://github.com/geragarazagh/tts) <img align="bottom" height="13" src="https://badgen.net/github/stars/geragarazagh/tts?style=flat&label=" /> - Text to speech app that reads text aloud with the voices of macOS, Siri’s included, and saves it as MP3.
 - [DS TalkPrint](https://github.com/dstudiolabs/ds-talkprint) <img align="bottom" height="13" src="https://badgen.net/github/stars/dstudiolabs/ds-talkprint?style=flat&label=" /> - Push-to-talk dictation: hold ⌥, speak, release, and the text is typed at the cursor, with on-device Whisper recognition.
+- [PDF Compressor: Merge & Edit](https://neocortexai.in/pdf-compressor-merge-split) - On-device Apple PDF toolkit with 40+ tools (compress, merge, split, sign, OCR).
 
 ## Backup
 
